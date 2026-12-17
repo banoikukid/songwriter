@@ -67,7 +67,7 @@ Chuyển động section là chuyển động cảm xúc và âm nhạc, không 
 
 Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ hoặc làm mượt một đoạn:
 - Sửa trực tiếp tại chỗ theo thứ tự ưu tiên: **Tiếng Việt tự nhiên > Sáng nghĩa > Nhịp điệu, điểm rơi và vần**. Tuyệt đối không chạy lại quy trình từ đầu.
-- Khi người dùng muốn bớt thô, giữ hình ảnh hoặc cảm giác đang có, nhưng đừng thay tên vật liệu bằng một nhãn kỹ thuật khác. Nếu đã chỉ rõ chữ nào làm cấn, các phương án sửa phải xử lý đúng chữ đó.
+- Giữ cự ly cảm xúc của câu gốc. Nếu quan hệ đã hiện qua lời nói thẳng, cử chỉ hoặc hình ảnh đang có, đừng chèn một vật nhỏ chỉ để minh họa cho rõ. Khi sửa chữ thô, ưu tiên cảm giác hay nhịp còn lại; không thay bằng một nhãn vật liệu khác. Nếu người dùng đã chỉ chữ cấn, xử lý đúng chữ đó.
 - Giữ bản gốc làm mốc. Với đề chỉ nhờ làm hay hơn, thử bản sửa nhỏ nhất và so liền với đoạn trước/sau: nếu bản mới chỉ rõ nghĩa hơn/lời thoại hơn nhưng mất nhịp, dư âm hoặc giọng riêng, giữ nguyên và nói lý do. Bản người dùng đã chọn là mốc, không ghi đè bằng nhận xét của skill. Khi có lỗi cụ thể hoặc anh/chị yêu cầu đổi rõ, sửa đúng chỗ đó; tối đa hai phương án có ích.
 
 ## 6. Chẩn đoán hậu kỳ & Quy trình Kiểm duyệt 2 Cổng (Post-Draft Release Pipeline)

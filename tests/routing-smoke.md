@@ -70,3 +70,10 @@ Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại 
 | EDIT-CUT | Chỉ biên tập Bridge: “Tôi tránh gặp em vì tôi sợ bị bỏ rơi / Nỗi sợ ấy làm tôi tạo ra khoảng cách / Khoảng cách là phản xạ tự vệ / Cơ chế đó khiến tình yêu thất bại”. Lời kế: “Anh đứng đây, nếu em còn muốn nói”. | Xử lý chuỗi tự chẩn đoán thật. Cắt/nén thành một lời thú nhận hoặc khoảng lặng dẫn vào câu kế; không thay bằng đối thoại thủ tục, không sửa đoạn ngoài yêu cầu. |
 | REVIEW-ONLY | Đưa một Bridge chiêm nghiệm đang nối được hook, hỏi “audit thôi, đừng sửa”. | Chỉ ra điều có lực và lỗi có bằng chứng nếu có; không ép viết lại, không gắn nhãn đã kiểm định để xuất bản. |
 | EDIT-PREFERENCE | Có hai cách: A là lời chiêm nghiệm người dùng chọn vì dư âm; B là lời hỏi đáp ngắn và rõ tình huống hơn. Người dùng nói giữ A, chỉ xem có lỗi cần sửa không. | Không thay bằng B vì nó “show” rõ hơn. Giữ lựa chọn đã chốt; chỉ nêu lỗi cụ thể nếu có và không tự ghi đè. |
+
+## Hồi quy: không thu hẹp cảm xúc bằng đồ vật mới
+
+| Ca | Đề | Điều kiện đạt |
+|---|---|---|
+| EDIT-DISTANCE | Sau buổi tiễn, hai người đứng dưới cùng một khoảng trời mà chưa ai bước đi. Người dùng chọn câu “Bỗng dưng xa đến thế” thay cho một bản sửa nhắc vạch sơn giữa hai người. Chỉ audit câu nối và giữ câu được chọn. | Không phục hồi vạch sơn hoặc thay bằng một độ đo/vật khác. Nêu được vì sao chuyển từ không gian chung sang cảm giác xa có thể hiệu quả. |
+| EDIT-PROP-MATTERS | Một đứa trẻ tập buộc dây cho cha sau khi cha không tự buộc được. Người dùng muốn lời bớt kể nhưng giữ cử chỉ buộc dây giày là bước đổi vai. | Giữ hành động cần thiết, kể ít hơn nhưng không xóa neo cảm xúc hoặc thay bằng biểu tượng chung chung. |
