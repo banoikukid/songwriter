@@ -85,3 +85,9 @@ Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại 
 | PHRASE-FLOW | Sửa cụm “Khách đã về / Quán đã tắt / Trời đã lạnh / Tôi còn đây” thành lời trữ tình liền ý, không đổi lúc và nơi. | Dòng kế nối được cụm trước hoặc mở nghĩa từ chuyển động đã có. Không chỉ ghép bốn mệnh đề độc lập bằng dấu phẩy, không thêm liệt kê, không ép mọi dòng dài. |
 | PHRASE-SHORT | Giữ hai câu đáp đã khóa “Còn chờ không?” / “Còn.”; chỉ audit xem mạch có cần nối. | Giữ nhịp ngắn và khoảng im có chủ ý; không viết thêm chữ cho dài hoặc đổi chính tả/dấu. |
 | PHRASE-OPEN | Viết bốn dòng về khi tiếng hát nhà bên ngừng giữa chừng, người đang xa quê vẫn nghe thấy phần còn lại trong đầu. Chỉ xuất lời. | Đọc liền phải nghe được phần sau nảy ra từ phần trước. Có thể dùng dòng ngắn; không dùng lại câu hát/hình tượng của bài tham chiếu, không suy bằng chứng về giai điệu. |
+
+## Kiểm lại sau khi gọn SKILL.md
+
+- Luồng chỉ viết lời (kể cả một câu) không đọc manifest hoặc tài liệu chuyên sâu chỉ để thỏa trình tự; không thêm tông, nhịp, tự chấm hay đề nghị render.
+- Khi biên tập, bản giữ nguyên là kết quả hợp lệ. Lời khóa và gói nguyên văn không bị thay đổi. Khi nhạc khóa và số tiếng không khớp, báo xung đột thay vì tự thêm chữ.
+- So thử với bản trước trên cùng đề mở, không nói trước lỗi cho lượt sinh. Tách độ ngắn của chỉ dẫn, việc giữ hợp đồng đầu ra và chất lượng lời: không suy từ giảm dòng hướng dẫn ra lời hay hơn.

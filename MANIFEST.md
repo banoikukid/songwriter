@@ -33,7 +33,7 @@ upstream_lineage: "TearusVN/songwriting-studio/plugins/songwriting-studio/skills
 
 ### Phân Tầng Tài Nguyên Tham Chiếu (3-Tier Reference Taxonomy — 36 tệp)
 
-Quy tắc phân luồng và khi nào nạp tài liệu nằm ở [SKILL.md](SKILL.md), không định nghĩa lại tại đây.
+[SKILL.md](SKILL.md) là lối vào gọn. Danh mục bên dưới chỉ để tra tiếp khi có nhu cầu chuyên sâu: corpus profile để đánh giá mật độ theo dữ liệu; Suno handoff cho thử cue; dominant analysis cho phân tích hòa âm; Stage Validation và các suite cho audit offline. Không đọc mục lục này để viết FAST.
 
 #### Nhóm 1: Tri thức Cốt lõi & Handoff Sản xuất (Runtime Knowledge — 14 tệp)
 *Chỉ nạp tệp tương ứng khi lane nghiệp vụ cụ thể được kích hoạt (ưu tiên 1 owner chính):*
