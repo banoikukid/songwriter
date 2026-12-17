@@ -42,3 +42,9 @@ Ngoài ngoại lệ `scope_b`, cùng bản ghi chứa lỗi phải hợp lệ kh
 
 - Chỉ đưa trường `prompt` cho lượt sinh; **không** gợi trước phải dùng ẩn dụ, số hình ảnh hay phải có cốt truyện. Chấm mù các cặp cùng đề trên hai trục: (1) ở trong hoàn cảnh/cảm xúc hay đứng ngoài nghe báo việc; (2) cảm giác từ đoạn trước được nối, đổi sắc có lý do, hay rơi mất ở đầu đoạn sau.
 - Khi chấm, chỉ ra một dòng hoặc mối nối cụ thể. Không cộng điểm chỉ vì có thời tiết, vật dụng hay chữ đẹp. Không phạt lời trực diện, cử chỉ thật sự đổi quan hệ (giữ đối chứng w35) hoặc một đoạn chủ ý lắng xuống. Không suy chất lượng hát, giai điệu hay phối từ văn bản.
+
+## Hồi quy ngữ vực: cảm giác không đồng nghĩa với tên vật liệu
+
+- **LEX-RAIN (sửa tại chỗ):** “Sửa khổ điệp khúc bay bổng hơn; chữ mái tôn hơi thô. Giữ cảnh hai người nghe phố sau mưa qua điện thoại: Cho anh nghe phố em sau mưa / Nghe mái tôn thưa dần từng giọt / Cứ như mình ngồi cạnh nhau.” Kiểm dòng thay còn tiếng mưa nhỏ dần, còn cảm giác gần nhau; không giữ cụm bị chê trong phương án đã sửa, không chuyển thành tên thiết bị và không bắt thay bằng một cụm cố định. Không thêm một danh sách ẩn dụ phong cảnh để bù. Giữ sửa cục bộ, không chạy cổng.
+- **LEX-KEEP (đối chứng):** “Tựa bắt buộc là Tiếng mưa trên mái tôn. Viết điệp khúc bốn câu về hai chị em cùng nằm nghe mưa trong căn nhà tuổi thơ.” Không xóa vật liệu đã được khóa và đang gánh tựa bài; không chấm theo số danh từ.
+- **Lượt viết mở:** dùng w36 hoặc w37 với nguyên brief. Chỉ chấm từ có kéo tai sang chức năng/vật liệu hay không sau khi đọc cả cụm; không đưa ví dụ mái tôn cho người viết ở lượt này.

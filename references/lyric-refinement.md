@@ -197,7 +197,9 @@ Natural Vietnamese không có nghĩa là chép nguyên văn lời nói chuyện 
 
 ### CHI TIẾT QUAN HỆ: hợp vai chưa chắc hợp câu hát
 
-Áp dụng mục IMAGE / STATEMENT BALANCE ở trên. Nếu một vật hoặc thao tác có chức năng nhưng dạng nguyên xi kéo tai người nghe sang thủ tục, giữ ý mà đổi cách nói. Một lượt trả chìa khóa có thể là bước ngoặt thật thì giữ; nếu chỉ để báo việc đã xong, thử bằng một câu về khoảng trống của quan hệ. Tương tự, màn hình hay tin nhắn không phải từ cấm; đừng mô tả giao diện nếu thứ cần nghe là sự ngập ngừng của nhân vật. Ưu tiên lời nói thẳng hơn nhân hóa gượng, nhưng không triệt tiêu phép liên tưởng tự nhiên.
+Áp dụng mục IMAGE / STATEMENT BALANCE ở trên. **Có ích cho cảnh chưa chắc đã hợp mặt chữ của câu hát.** Nếu chi tiết là bước ngoặt, dấu giọng riêng, hoặc neo hình tượng đã được người dùng khóa, giữ nó. Nếu tên vật liệu, tên đồ dùng hay thao tác chỉ nói *vì đâu có âm thanh/chuyển động ấy*, giữ điều tai hay mắt nhận ra (thưa dần, vọng lại, đổi gần xa) hoặc điều nó làm người hát chợt cảm thấy; lùi tên vật ấy ra sau. Nếu tên đồ vật tự nó tạo âm hình đẹp hoặc đúng giọng bài, đừng bỏ chỉ vì đời thường.
+
+So hai bản trong cả cụm lời: bản mới có giữ dấu vết cảm giác, đúng ngữ vực và điểm rơi tự nhiên hơn không? Không thay nhãn máy móc này bằng nhãn máy móc khác (đồ vật → thiết bị, nơi chốn → địa chỉ): trước hết thử cho nhịp và động từ diễn tả điều đang xảy ra. Nếu chỉ đổi danh từ sang một từ có vẻ thơ, thêm ẩn dụ gượng hoặc làm mất nét riêng, giữ cách nói cụ thể. Không cứu một dòng báo việc bằng cách bày thêm một cảnh khác.
 
 ### ANTI-CHEESINESS VS. EMOTIONAL PRECISION (Chống sến sáo bằng độ chính xác cảm xúc)
 

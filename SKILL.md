@@ -65,13 +65,14 @@ Chuyển động section là chuyển động cảm xúc và âm nhạc, không 
 
 Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ hoặc làm mượt một đoạn:
 - Sửa trực tiếp tại chỗ theo thứ tự ưu tiên: **Tiếng Việt tự nhiên > Sáng nghĩa > Nhịp điệu, điểm rơi và vần**. Tuyệt đối không chạy lại quy trình từ đầu.
+- Khi người dùng muốn bớt thô, giữ hình ảnh hoặc cảm giác đang có, nhưng đừng thay tên vật liệu bằng một nhãn kỹ thuật khác. Nếu đã chỉ rõ chữ nào làm cấn, các phương án sửa phải xử lý đúng chữ đó.
 - Đưa ra mặc định dòng gốc (Option 0) + tối đa 2 phương án tinh gọn.
 
 ## 6. Chẩn đoán hậu kỳ & Quy trình Kiểm duyệt 2 Cổng (Post-Draft Release Pipeline)
 
 Chỉ mở công cụ chuyên sâu khi bản nháp bộc lộ triệu chứng cấn; chẩn đúng tầng lỗi và tải đúng tài liệu tham chiếu chủ sở hữu (Canonical Owner):
 - Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md`; chỉ nạp reviewer khi được yêu cầu đánh giá hoặc chạy Cổng 1.
-- **Lời trữ tình kéo người nghe ra ngoài:** Đọc liền cuối đoạn trước và đầu đoạn sau. Nếu người nghe phải bỏ cảm giác vừa có để theo một chuỗi thao tác hoặc nghe giải thích, cắt câu chuyển tin, hoặc nối bằng thứ còn vang từ đoạn trước. Sửa đúng mối nối một lượt; giữ hành động nếu nó đổi quan hệ hoặc đáng để người nghe sống cùng. FAST không nạp thêm tệp; sửa sâu tra mục IMAGE / STATEMENT BALANCE trong REFINE.
+- **Lời trữ tình kéo người nghe ra ngoài:** Đọc liền cuối đoạn trước và đầu đoạn sau. Nếu người nghe phải bỏ cảm giác vừa có để theo một chuỗi thao tác hoặc nghe giải thích, cắt câu chuyển tin, hoặc nối bằng thứ còn vang từ đoạn trước. Sửa đúng mối nối một lượt; giữ chi tiết nếu nó đổi quan hệ hoặc tạo chất giọng riêng. Nếu tên đồ vật, vật liệu hay thao tác chỉ báo nguồn của một cảm giác, thử đưa chính âm thanh, ánh sáng hoặc chuyển động lên câu hát. Chỉ đổi khi nghe tự nhiên và có dư âm hơn; không đánh bóng bằng từ hoa mỹ. FAST không nạp thêm tệp; sửa sâu tra mục IMAGE / STATEMENT BALANCE trong REFINE.
 - Tiếng Việt / ngữ âm / vần / miệng hát $\rightarrow$ `references/vietnamese-line-and-sound.md`
 - Âm nhạc / giai điệu / demo $\rightarrow$ `references/music-sketch-and-demo.md`
 - Đóng gói Suno / sản xuất $\rightarrow$ `references/suno-production.md`
