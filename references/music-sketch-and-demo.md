@@ -3,7 +3,7 @@
 ## Mục lục
 
 1. Khi nào đọc
-2. Song System Card
+2. Thử câu lõi và Song System Card
 3. Tạo demo thô
 4. Audit prosody tích hợp
 5. Rewrite và feedback
@@ -11,11 +11,17 @@
 
 ## 1. Khi nào đọc
 
-Đọc khi user yêu cầu sáng tác **ca khúc đầy đủ**, có/đòi melody, chord, groove, track, demo, Suno render hoặc đánh giá bản nghe. Nếu chỉ yêu cầu lời, giữ card âm nhạc ở mức giả định và gắn nhãn `LYRIC DRAFT — music-fit chưa xác nhận`.
+Chỉ mở phần phù hợp khi cần viết trên melody/beat/hòa âm có sẵn, phác nhạc, dựng demo, phối hoặc xem xét bản nghe. **Bài lời dài không đồng nghĩa yêu cầu làm nhạc.** Với lời thuần, không yêu cầu BPM, tông, demo hay bảng nhạc; không suy khớp nhạc từ văn bản.
 
-## 2. Song System Card
+## 2. Thử câu lõi và Song System Card
 
-Nén trước khi viết bản đầu:
+**Thử một câu hoặc 1–2 ô nhịp trước bản dài** nếu người dùng đã đưa nhạc hoặc yêu cầu phác nhạc/demo. Ghi đủ để người khác chơi lại: vị trí trong ô nhịp, tiếng hoặc chỗ nghỉ/ngân, phần được khóa. Chỉ ghi nốt, cao độ, nhịp và tông khi đã được cung cấp, đo được, hoặc rõ ràng là một đề xuất mới. Đừng biến phác thảo thành khẳng định đã nghe.
+
+- **Giữ nhạc trước:** Nếu melody/beat cố định, so chỗ vào, số tiếng, trường độ, nốt ngân và khoảng nghỉ với phần được khóa. Không lén dời nốt, thêm tiếng, đổi dấu câu trong lời nguyên văn, hay giả định được luyến một tiếng qua hai nốt. Nếu các ràng buộc xung đột, chỉ ra đúng vị trí và hỏi phần nào được nới; không gắn nhãn đã khớp.
+- **Rồi chọn cách nói:** Trong phần đã khớp khung, ưu tiên khẩu khí tiếng Việt, trọng âm ý và cảm xúc. Đừng sửa thanh theo công thức cứng. Kiểm bằng bản hát trên chính melody/beat nếu có; bảng đối chiếu chỉ xác nhận khớp vị trí và trường độ, không xác nhận hát tự nhiên.
+- **Khi ghép lời và phối:** Dùng lại một thẻ ngắn cho cả hai: đoạn đang làm nhiệm vụ gì, mốc ô/phách (nếu có), phần phải giữ và phần còn mở. Dữ kiện đã khóa không đổi khi chuyển sang phối; phần chưa có như tông, BPM hay giọng hát ghi chưa chốt, không điền mặc định. Chỉ dùng một câu/đoạn để nghe so một thay đổi khi đang chẩn đoán.
+
+Các mục Song System Card bên dưới dùng khi phát triển bản nhạc hoặc phối; **không** phải biểu mẫu trước khi viết. Chỉ ghi các mục thay đổi quyết định:
 
 - **Goal:** personal, artist release, commercial pop, sync, live, cộng đồng hay demo thử.
 - **Central intent:** một câu; mỗi section ổn định/bất ổn ở mức nào.

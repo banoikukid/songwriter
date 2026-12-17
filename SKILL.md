@@ -28,6 +28,8 @@ Dùng tiếng Việt đúng khẩu khí và có nhịp; có thể tỉnh lược
 
 ## 2. Cửa vào thích nghi & Lối viết nhanh (Adaptive Entry & Fast Path)
 
+Chốt đầu ra trước: **lời**, **lời đặt trên nhạc có sẵn**, hay **phác nhạc/demo**. Một lời ca khúc dài vẫn có thể chỉ là lời. Với lời thuần, giữ FAST nếu đề đơn giản; không điền bảng nhạc. Với melody/beat đã khóa hoặc có yêu cầu demo, dùng [bản thử ngắn](references/music-sketch-and-demo.md#2-thử-câu-lõi-và-song-system-card) trên chính chất liệu gốc trước khi dựng cả bài. Không tự render chỉ vì đã phác hướng.
+
 Bắt đầu từ hạt mầm sống mạnh nhất:
 - **Feeling / Mood-first:** Cảm giác $\rightarrow$ phrase / hook $\rightarrow$ viết ngay để khám phá.
 - **Title / Hook-first:** Hook có sức hút $\rightarrow$ viết core section $\rightarrow$ dệt các đoạn nâng đỡ.

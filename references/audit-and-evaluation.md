@@ -116,6 +116,15 @@ Chỉ rút quy trình tổng quát sau khi có ít nhất ba dạng đối chứ
 
 Các nhận định là cách đọc thủ pháp, không phải tuyên bố đây là công thức của tác giả hay nguyên nhân bài được yêu thích. Chỉ chuyển thao tác trừu tượng vào FAST. Khi thử bài mới, không đưa tên nghệ sĩ, lời, hình tượng đặc trưng hay cấu trúc của mẫu vào ngữ cảnh viết.
 
+### Đối chiếu skill GitHub: nguyên tắc dùng lại
+
+- [melodic-software/songwriting co-write](https://github.com/melodic-software/claude-code-plugins/blob/main/plugins/songwriting/skills/co-write/SKILL.md): kiểm vị trí trên giai điệu đã khóa trước khi đánh giá một phương án lời. Mượn thứ tự này khi nhạc cố định; không lấy rubric, script kiểm tra hoặc bảng hỏi của plugin vào FAST.
+- [SJY051/music-composition](https://github.com/SJY051/music-composition/blob/main/SKILL.md): đưa ra một ví dụ cụ thể có thể chơi. Áp dụng bằng một đoạn nhạc–lời ngắn trước khi mô tả phối cả bài.
+- [jtydhr88/music-composition-skills](https://github.com/jtydhr88/music-composition-skills): một bản mô tả dùng chung giữa lời và phối, phần đã khóa không bị bên sau ghi đè. Giữ ý tưởng này dưới dạng thẻ nhỏ; không nhập ARR-SPEC, cài plugin, bộ tạo MIDI hay bộ tài liệu chuyên ngành.
+- [NuNaught/suno-songwriting-skill](https://github.com/NuNaught/suno-songwriting-skill/blob/main/suno-songwriting/SKILL.md): phân biệt phác thảo và gói sản xuất là hữu ích, nhưng không áp cổng hỏi duyệt trước mỗi lần viết lời. Luồng Suno của Songwriter giữ nguyên.
+
+Đây là ghi chú so sánh, không phải tài liệu đọc trong phiên sáng tác. Không nhúng mã, văn bản hay câu lệnh của repo tham chiếu trong skill.
+
 ## 8. Session memory và release discipline
 
 Chỉ đọc fingerprint gần nhất trong session state (theo `references/case-log-protocol.md`) khi đang sinh một chuỗi ca, retest regression hoặc có dấu hiệu convergence. Một ca độc lập không tải lịch sử lỗi vào generation packet mặc định. Không đọc verdict/câu cũ để làm seed; không chép lại lyric đầy đủ.

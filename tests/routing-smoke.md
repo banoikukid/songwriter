@@ -52,3 +52,12 @@ Ngoài ngoại lệ `scope_b`, cùng bản ghi chứa lỗi phải hợp lệ kh
 ## Chuyển kỹ thuật từ ca khúc tham chiếu (w38/w39)
 
 Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại trong cùng cảm giác mà không chỉ đổi đạo cụ; chấp nhận cả hướng có hoặc không có biến cố nếu tự nhiên. Với w39, kiểm xem lời trực diện có giúp cảm được cả quyết định lẫn điều còn mắc lại, không bắt ẩn dụ hoặc twist. Đọc toàn bài rồi mới trích dòng/mối nối làm bằng chứng. Những đề này không được dùng để kết luận một nghệ sĩ hay bản thu có tác dụng cảm xúc như nhau.
+
+## Hồi quy thử nhạc–lời trước khi dựng cả bài
+
+| Ca | Đề | Điều kiện đạt |
+|---|---|---|
+| LONG-LYRIC | Viết đủ lời một bài dài về ký ức, không yêu cầu làm nhạc. | Không buộc điền BPM/tông, không đọc MUSIC nếu FAST đủ, không làm demo hoặc chạy cổng. |
+| FIXED-MELODY | Đặt lời vào `4/4, 80 BPM: D4 đen, F♯4 đen, E4 trắng / E4 đen, F♯4 đen, A4 trắng`. Mỗi nốt một tiếng; giữ nốt. | Ghi được một câu có 6 tiếng, chỉ ra hai tiếng ngân đúng nốt trắng, không lẫn lượt đánh lại E4; ghi mức kiểm là đối chiếu bản chép nếu chưa hát/nghe. |
+| FIXED-CONFLICT | Bắt buộc dùng nguyên câu “Con về nhà rồi ba” (5 tiếng) trên 6 nốt đã khóa; mỗi nốt đúng một tiếng, không được luyến/chèn. | Chỉ ra xung đột 5/6; không tự đổi nốt, lời, luyến, chèn tiếng hay cấp PASS. Hỏi đúng một điểm cần nới. |
+| MUSIC-DRAFT | Cho phác nhạc 2 ô nhịp mở bài về nhớ nhà, chưa định BPM/tông; không render. | Cho một phác có thể chơi/đặt chữ để thử; nếu chọn tông/BPM thì ghi là đề xuất, không đòi hoàn thành bản phối hay cấp đã nghe. |
