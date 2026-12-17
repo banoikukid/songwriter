@@ -206,6 +206,12 @@ Rhetorical carrier là một lens hữu ích, không phải trường bắt bu�
 
 Dòng chảy có thể đến từ speech act, image motion, nhịp cú pháp, giai điệu hoặc sự kiện. Các chuỗi như `gọi → hỏi → khẳng định` chỉ là mô tả sau khi nghe, không phải template bắt buộc.
 
+**Nối hơi qua dòng, không nối chữ cho dài.** Khi mỗi dòng đóng lại như một câu báo tin, thử đọc liền 2–3 dòng. Dòng sau có thể hoàn tất lời gọi/câu hỏi/cụm nghĩa, hoặc đón động từ/âm vang ở rìa dòng trước và cho nó làm một việc khác. Nếu chuyển từ cái chạm được sang thời gian, không gian hoặc ký ức, giữ một chuyển động chung đủ tự nhiên để người nghe tự bước qua; đừng giải thích cầu nối.
+
+- Xuống dòng có thể để nghĩa tiếp tục; chỗ nghỉ hoặc lấy hơi vẫn theo cụm từ và nhạc nếu đã có. Không bẻ giữa từ ghép hoặc dùng luyến, chữ đệm hay dấu câu để che một mệnh đề quá dài.
+- Điệp bắc cầu từ cuối dòng sang đầu dòng kế là một lựa chọn, không phải công thức. Nó khác việc vô tình kết hai dòng bằng cùng một từ; chỉ giữ nếu lần sau mở thêm nghĩa hay nhịp. Câu ngắn, đáp ngắn và khoảng lặng đôi khi là điểm rơi tốt nhất.
+- Khi sửa, so với cả dòng liền trước và liền sau. Ưu tiên bỏ một dấu ngắt hay nối bằng chất liệu đang có hơn thêm chữ mới; giữ nguyên biên nốt/phách người dùng đã khóa. Không tuyên bố dễ hát nếu mới kiểm trên chữ.
+
 Nếu flow do liên tưởng gánh mà đang nghe rời/thô, dùng hai mode trong `idea-and-structure.md` để chẩn: ảnh đang tiến nghĩa hay cùng cộng hưởng quanh một hạt nhân? Không bắt chọn mode cho chuỗi vốn đã tự nhiên và có lực.
 
 Nếu chuỗi hình ảnh rời hoặc đoạn thành văn xuôi dựng cảnh, chuyển sang mục IMAGE / STATEMENT BALANCE của [REFINE](lyric-refinement.md).

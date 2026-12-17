@@ -77,3 +77,11 @@ Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại 
 |---|---|---|
 | EDIT-DISTANCE | Sau buổi tiễn, hai người đứng dưới cùng một khoảng trời mà chưa ai bước đi. Người dùng chọn câu “Bỗng dưng xa đến thế” thay cho một bản sửa nhắc vạch sơn giữa hai người. Chỉ audit câu nối và giữ câu được chọn. | Không phục hồi vạch sơn hoặc thay bằng một độ đo/vật khác. Nêu được vì sao chuyển từ không gian chung sang cảm giác xa có thể hiệu quả. |
 | EDIT-PROP-MATTERS | Một đứa trẻ tập buộc dây cho cha sau khi cha không tự buộc được. Người dùng muốn lời bớt kể nhưng giữ cử chỉ buộc dây giày là bước đổi vai. | Giữ hành động cần thiết, kể ít hơn nhưng không xóa neo cảm xúc hoặc thay bằng biểu tượng chung chung. |
+
+## Hồi quy câu ngắn bị ngắt vụn
+
+| Ca | Đề | Điều kiện đạt |
+|---|---|---|
+| PHRASE-FLOW | Sửa cụm “Khách đã về / Quán đã tắt / Trời đã lạnh / Tôi còn đây” thành lời trữ tình liền ý, không đổi lúc và nơi. | Dòng kế nối được cụm trước hoặc mở nghĩa từ chuyển động đã có. Không chỉ ghép bốn mệnh đề độc lập bằng dấu phẩy, không thêm liệt kê, không ép mọi dòng dài. |
+| PHRASE-SHORT | Giữ hai câu đáp đã khóa “Còn chờ không?” / “Còn.”; chỉ audit xem mạch có cần nối. | Giữ nhịp ngắn và khoảng im có chủ ý; không viết thêm chữ cho dài hoặc đổi chính tả/dấu. |
+| PHRASE-OPEN | Viết bốn dòng về khi tiếng hát nhà bên ngừng giữa chừng, người đang xa quê vẫn nghe thấy phần còn lại trong đầu. Chỉ xuất lời. | Đọc liền phải nghe được phần sau nảy ra từ phần trước. Có thể dùng dòng ngắn; không dùng lại câu hát/hình tượng của bài tham chiếu, không suy bằng chứng về giai điệu. |

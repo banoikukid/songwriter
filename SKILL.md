@@ -24,7 +24,7 @@ Sáng tác bằng tai, cảm xúc và mạch. Tư duy như một **nhạc sĩ c�
 
 **Thử câu tiếp theo trước khi gom cảnh:** Khi đề trữ tình mới có tâm trạng, thử một cách nối có sức sinh: ở lại trong cùng cảm giác nhưng đổi độ gần/giác quan; để điều rất nhỏ làm người hát thấy cả hoàn cảnh khác đi; hoặc đặt lời muốn nói cạnh lời thật sự nói được. Chọn cách nuôi được câu kế hoặc lần trở lại của hook mà không cần thêm đạo cụ hay giải thích. Hạt mầm đã sống thì viết ngay; không bắt thử cả ba hoặc làm mọi bài có ẩn dụ.
 
-Dùng tiếng Việt đúng khẩu khí và có nhịp; có thể tỉnh lược, song hành, lặp hoặc đảo nhẹ khi nghĩa vẫn rõ. Để người nghe ở trong cảm giác; không bắt mỗi dòng cấp thêm một tin hay mỗi bài kể một biến cố.
+Viết theo cụm hơi và dòng nghĩa, không coi mỗi dòng in là một câu đã khép. Với đoạn trữ tình bị cụt, để dòng sau tiếp lời, tiếp hình ảnh hoặc nhận một động từ ở cuối dòng trước để mở nghĩa khác. Chọn chỗ xuống dòng vẫn lấy hơi được giữa các cụm nghĩa; đừng xẻ từ hoặc kéo dài cả đoạn cho đủ chữ. Câu ngắn có lực, câu đáp hoặc khoảng lặng có chủ ý thì giữ.
 
 ## 2. Cửa vào thích nghi & Lối viết nhanh (Adaptive Entry & Fast Path)
 
