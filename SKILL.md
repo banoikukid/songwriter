@@ -60,7 +60,7 @@ Chuyển động section là chuyển động cảm xúc và âm nhạc, không 
 - **PRE-CHORUS:** Gia tăng áp lực cảm xúc (*lift/momentum*), tạo đà dẫn tự nhiên vào Chorus khi cần.
 - **CHORUS:** Nơi cảm xúc mở ra trọn vẹn nhất; hook và refrain cất lên giàu sức hát, sức nhớ, neo giữ tâm hồn người nghe.
 - **VERSE 2:** Đào sâu lực hút đang sống bằng hệ quả, biến nghĩa, độ gần hoặc một góc nhìn thật sự mở thêm nghĩa; không mặc định cần thêm quá khứ hay vật liệu mới để tạo chiều sâu.
-- **BRIDGE:** Bẻ góc hoặc đổi tải trọng của điều đã sống trong bài — qua mâu thuẫn, lời thú nhận, khoảng lặng hay biến nghĩa hook khi cần; không mặc định nâng Tứ thành kết luận hoặc bài giảng.
+- **BRIDGE:** Có thể bẻ góc, thổ lộ, giữ cảm xúc thêm một nhịp hoặc lược hẳn nếu không giúp bài. Không ép đoạn thành một cảnh mới hay một lời kết luận.
 - **FINAL CHORUS:** Trở về hook với tải trọng đã đổi hoặc sâu hơn; cao trào không cần đến từ việc phóng to quy mô câu chữ.
 
 ## 5. Sửa nhanh / Chỉnh sửa cục bộ (Micro-Rewrite)
@@ -68,13 +68,13 @@ Chuyển động section là chuyển động cảm xúc và âm nhạc, không 
 Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ hoặc làm mượt một đoạn:
 - Sửa trực tiếp tại chỗ theo thứ tự ưu tiên: **Tiếng Việt tự nhiên > Sáng nghĩa > Nhịp điệu, điểm rơi và vần**. Tuyệt đối không chạy lại quy trình từ đầu.
 - Khi người dùng muốn bớt thô, giữ hình ảnh hoặc cảm giác đang có, nhưng đừng thay tên vật liệu bằng một nhãn kỹ thuật khác. Nếu đã chỉ rõ chữ nào làm cấn, các phương án sửa phải xử lý đúng chữ đó.
-- Đưa ra mặc định dòng gốc (Option 0) + tối đa 2 phương án tinh gọn.
+- Giữ bản gốc làm mốc. Với đề chỉ nhờ làm hay hơn, thử bản sửa nhỏ nhất và so liền với đoạn trước/sau: nếu bản mới chỉ rõ nghĩa hơn/lời thoại hơn nhưng mất nhịp, dư âm hoặc giọng riêng, giữ nguyên và nói lý do. Bản người dùng đã chọn là mốc, không ghi đè bằng nhận xét của skill. Khi có lỗi cụ thể hoặc anh/chị yêu cầu đổi rõ, sửa đúng chỗ đó; tối đa hai phương án có ích.
 
 ## 6. Chẩn đoán hậu kỳ & Quy trình Kiểm duyệt 2 Cổng (Post-Draft Release Pipeline)
 
 Chỉ mở công cụ chuyên sâu khi bản nháp bộc lộ triệu chứng cấn; chẩn đúng tầng lỗi và tải đúng tài liệu tham chiếu chủ sở hữu (Canonical Owner):
 - Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md`; chỉ nạp reviewer khi được yêu cầu đánh giá hoặc chạy Cổng 1.
-- **Lời trữ tình kéo người nghe ra ngoài:** Đọc liền cuối đoạn trước và đầu đoạn sau. Nếu người nghe phải bỏ cảm giác vừa có để theo một chuỗi thao tác hoặc nghe giải thích, cắt câu chuyển tin, hoặc nối bằng thứ còn vang từ đoạn trước. Sửa đúng mối nối một lượt; giữ chi tiết nếu nó đổi quan hệ hoặc tạo chất giọng riêng. Nếu tên đồ vật, vật liệu hay thao tác chỉ báo nguồn của một cảm giác, thử đưa chính âm thanh, ánh sáng hoặc chuyển động lên câu hát. Chỉ đổi khi nghe tự nhiên và có dư âm hơn; không đánh bóng bằng từ hoa mỹ. FAST không nạp thêm tệp; sửa sâu tra mục IMAGE / STATEMENT BALANCE trong REFINE.
+- **Lời trữ tình kéo người nghe ra ngoài:** Đọc liền cuối đoạn trước và đầu đoạn sau. Nếu người nghe phải bỏ cảm giác vừa có để theo một chuỗi thao tác hoặc nghe giải thích, cắt câu chuyển tin, hoặc nối bằng thứ còn vang từ đoạn trước. Chỉ giữ phương án sửa nếu mối nối tốt hơn mà vẫn còn nhịp và giọng đã có; nếu chưa hơn, trả về bản gốc. Giữ chi tiết nếu nó đổi quan hệ hoặc tạo chất giọng riêng. Nếu tên đồ vật, vật liệu hay thao tác chỉ báo nguồn của một cảm giác, thử đưa chính âm thanh, ánh sáng hoặc chuyển động lên câu hát. Chỉ đổi khi nghe tự nhiên và có dư âm hơn; không đánh bóng bằng từ hoa mỹ. FAST không nạp thêm tệp; sửa sâu tra mục IMAGE / STATEMENT BALANCE trong REFINE.
 - Tiếng Việt / ngữ âm / vần / miệng hát $\rightarrow$ `references/vietnamese-line-and-sound.md`
 - Âm nhạc / giai điệu / demo $\rightarrow$ `references/music-sketch-and-demo.md`
 - Đóng gói Suno / sản xuất $\rightarrow$ `references/suno-production.md`

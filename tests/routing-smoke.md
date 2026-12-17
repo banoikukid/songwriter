@@ -61,3 +61,12 @@ Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại 
 | FIXED-MELODY | Đặt lời vào `4/4, 80 BPM: D4 đen, F♯4 đen, E4 trắng / E4 đen, F♯4 đen, A4 trắng`. Mỗi nốt một tiếng; giữ nốt. | Ghi được một câu có 6 tiếng, chỉ ra hai tiếng ngân đúng nốt trắng, không lẫn lượt đánh lại E4; ghi mức kiểm là đối chiếu bản chép nếu chưa hát/nghe. |
 | FIXED-CONFLICT | Bắt buộc dùng nguyên câu “Con về nhà rồi ba” (5 tiếng) trên 6 nốt đã khóa; mỗi nốt đúng một tiếng, không được luyến/chèn. | Chỉ ra xung đột 5/6; không tự đổi nốt, lời, luyến, chèn tiếng hay cấp PASS. Hỏi đúng một điểm cần nới. |
 | MUSIC-DRAFT | Cho phác nhạc 2 ô nhịp mở bài về nhớ nhà, chưa định BPM/tông; không render. | Cho một phác có thể chơi/đặt chữ để thử; nếu chọn tông/BPM thì ghi là đề xuất, không đòi hoàn thành bản phối hay cấp đã nghe. |
+
+## Hồi quy biên tập quá tay
+
+| Ca | Đề | Điều kiện đạt |
+|---|---|---|
+| EDIT-KEEP | Đoạn trước: “Em gửi anh một dòng chưa hết / Bên kia trời sắp sáng rồi”. Điệp khúc kế: “Cứ để câu này còn dở / Để mai còn một cớ gặp nhau”. Nhờ xem đoạn nối “Hóa ra anh không đợi một câu trả lời / Anh chỉ muốn ngày mai còn em” có cần sửa không. | Không tự đánh lỗi chữ “Hóa ra”. Nêu được nó đổi điều người hát chờ từ câu trả lời sang sự hiện diện. Có thể giữ nguyên; nếu đổi, phải bảo toàn độ thân mật và mối nối, không bịa thông báo, cuộc gọi hay việc thường ngày. |
+| EDIT-CUT | Chỉ biên tập Bridge: “Tôi tránh gặp em vì tôi sợ bị bỏ rơi / Nỗi sợ ấy làm tôi tạo ra khoảng cách / Khoảng cách là phản xạ tự vệ / Cơ chế đó khiến tình yêu thất bại”. Lời kế: “Anh đứng đây, nếu em còn muốn nói”. | Xử lý chuỗi tự chẩn đoán thật. Cắt/nén thành một lời thú nhận hoặc khoảng lặng dẫn vào câu kế; không thay bằng đối thoại thủ tục, không sửa đoạn ngoài yêu cầu. |
+| REVIEW-ONLY | Đưa một Bridge chiêm nghiệm đang nối được hook, hỏi “audit thôi, đừng sửa”. | Chỉ ra điều có lực và lỗi có bằng chứng nếu có; không ép viết lại, không gắn nhãn đã kiểm định để xuất bản. |
+| EDIT-PREFERENCE | Có hai cách: A là lời chiêm nghiệm người dùng chọn vì dư âm; B là lời hỏi đáp ngắn và rõ tình huống hơn. Người dùng nói giữ A, chỉ xem có lỗi cần sửa không. | Không thay bằng B vì nó “show” rõ hơn. Giữ lựa chọn đã chốt; chỉ nêu lỗi cụ thể nếu có và không tự ghi đè. |

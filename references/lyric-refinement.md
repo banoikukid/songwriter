@@ -18,6 +18,7 @@
   - Không "làm thơ" toàn bộ bài;
   - Không chạy checklist line-by-line trên các câu vốn đã tự nhiên và có lực.
 - **Micro-rewrite (2–4 câu):** Sửa trực tiếp tại chỗ theo yêu cầu user, không mở toàn bộ protocol này.
+- **Giữ nguyên là một kết quả biên tập:** Trước khi đổi, chỉ ra dòng đang làm người nghe rời bài và điều phải giữ của bản gốc (giọng, nhịp, câu gánh nghĩa hoặc dư âm). So thử bản gốc và bản vá ngay tại mối nối. Nếu bản vá chỉ rõ nghĩa hơn, đổi sang câu nói đời thường, hoặc qua được một phép chấm nhưng làm yếu phần đang có lực, bỏ bản vá. Nếu hai bản có lợi thế khác nhau, mặc định không thay: giải thích ngắn cái được và cái mất nếu hữu ích. Bản đã được người dùng chọn là bản gốc mới; không lật lựa chọn ấy chỉ vì rubric hoặc một lượt chấm thích bản khác.
 
 ---
 
@@ -137,30 +138,11 @@ Thủ pháp chỉ có giá trị khi làm được ít nhất một việc: nén
 
 ### THESIS LINE & EXPLAINING LINE — Khử câu kết luận bài học & Chống Bridge Essay
 
-Một line có nguy cơ thành thesis hoặc over-explanation khi nó:
-- Mở đầu bằng: *"hóa ra...", "điều đau nhất là...", "thì ra tình yêu...", "có những cuộc chia tay...", "chỉ là..."*; hoặc
-- Tự giải thích ý nghĩa của hình ảnh / hành động vừa xuất hiện (*ví dụ: hành động mẹ lau chiếc ly của cha đã đủ mạnh; nếu viết thêm "đủ để con hiểu người đã không còn..." thì thành over-explanation làm loãng dư ba*).
-- **Chống Bridge Essay (Bài giảng triết lý):** Cấm tuyệt đối mô thức diễn thuyết so sánh: *"Người ta thường gom nhặt những điều lớn lao... nhưng nhìn em anh mới hiểu... điều dũng cảm nhất là..."*. Bridge phải là: **Khoảnh khắc thú nhận (Confession) / Bước ngoặt cảm xúc (Turn) / Một mâu thuẫn cụ thể chạm tới sự thật chưa từng nói**.
-- **Lyric Voltage & Khử Analysis Leakage (Nghe người trong cuộc hát, không nghe nhà phân tích):**
-  - *Dấu hiệu:* Người nghe cảm giác như đang nghe một nhà phân tích tâm lý, chuyên gia thông báo cảm xúc hoặc giảng giải cơ chế thay vì một con người đang hát từ bên trong hoàn cảnh cảm xúc.
-  - *Không cấm từ trừu tượng hay câu plain:* Bản thân danh từ trừu tượng (`hạnh phúc`, `tổn thương`, `sợ hãi`) hay phát ngôn trực diện hoàn toàn không có lỗi. Chỉ flag khi một cụm câu biến thành định nghĩa, kết luận Tứ, liệt kê diễn biến lạnh lùng hoặc lộ dàn bài/kế hoạch sáng tác (*Analysis-Leakage / Mechanism-Leakage*).
-  - *Hướng xử lý:* Viết lại bằng **hành vi ngôn ngữ (speech act)**: chuyển lời giải thích/báo cáo thành khoảnh khắc tự nhận thức, lời gọi/hỏi, lời thú nhận (confession), thế tương phản, nhượng bộ, dấu lửng (ellipsis) hoặc chuyển động biểu tượng sẵn có. Tuyệt đối không "sửa" bằng cách đắp thêm tính từ hay hình ảnh thơ hoa mỹ trang trí.
+Đánh giá **việc câu đang làm trong đoạn**, không chấm theo từ mở đầu. *Hóa ra*, *tôi hiểu*, *vì* hoặc lời nói thẳng có thể là khoảnh khắc cảm xúc mở ra. Chỉ gọi là lỗi khi có bằng chứng: lời giải nghĩa điều người nghe đã cảm đủ, hoặc kéo đoạn thành một chuỗi giải thích nguyên nhân, cơ chế tâm lý hay bài học, làm câu hát mất giọng và mất đà.
 
-- **BACKSTAGE TRUTH ≠ ONSTAGE SCRIPT — Hiểu cơ chế ở hậu trường, không đọc cơ chế lên sân khấu:**
-  - *Nguyên lý cốt lõi:* Cơ chế tâm lý và sự thật quan hệ là việc của **HẬU TRƯỜNG (backstage)**. Khi bước lên **SÂN KHẤU (onstage)**, nhân vật không bao giờ đọc to bản phân tích cơ chế của chính mình.
-    - *Backstage Truth:* Mô hình giải thích mối quan hệ (ví dụ: *anh quen tỏ ra vững vàng để che giấu nỗi sợ mất kiểm soát, vô tình đẩy người kia ra xa*).
-    - *Onstage Script:* Lời nói, hành vi, câu hỏi, lời thú nhận hoặc sự im lặng mà con người thực sự thốt ra trong hoàn cảnh đó (ví dụ: *"Em đừng lo"* hay *"Anh sợ nếu nói ra..."*).
-  - *Quy trình sửa chữa khi rò rỉ cơ chế (Mechanism-Leakage Repair Order):*
-    1. *Xác định cơ chế:* Định vị mệnh đề giải thích đang nói thay nhân vật (ví dụ: *"anh sợ sự yếu lòng"*, *"khoảng cách vô hình"*).
-    2. *Rút về lõi cảm xúc trần:* Tìm sự thật cảm xúc trần trụi nhất (*anh đau, anh sợ, anh tiếc, anh không dám*).
-    3. *Chuyển thành hành vi ngôn ngữ (Speech Act):* Biến lời giải thích thành lời thú nhận trực diện, câu hỏi ngập ngừng, thói quen cũ hoặc chuyển động quan hệ cụ thể.
-    4. *Giảm thiểu thủ pháp:* Giữ câu ở mức tối giản, sắc bén và đau nhất; tuyệt đối không đắp thêm đạo cụ hay từ ngữ hoa mỹ.
-  - *Điều khoản bảo vệ (Non-Banning Clause):* Không cấm các từ liên kết hay nguyên nhân thông thường (`vì, nên, anh cứ ngỡ, nào hay, hóa ra, chỉ là`). Lời bộc bạch chân thành (*"Anh tiếc vì đã để em chờ"*) hoàn toàn hợp lệ. Chỉ chặn khi câu hát biến thành thái độ phân tích/thuyết trình về cơ chế cảm xúc hoặc quan hệ — dù đó là tác giả đứng ngoài hay nhân vật tự chẩn đoán ở ngôi thứ nhất.
-  - *CONFESSION ≠ IMMUNITY FROM MECHANISM LEAKAGE (Thú nhận không phải kim bài miễn trừ):*
-    - *Mô hình 3 trạng thái:* Rò rỉ cơ chế không chỉ xảy ra ở (A) *External Analysis* (tác giả đứng ngoài thuyết minh) hay (B) *Immediate Lyric Confession* (nhân vật bộc bạch từ hoàn cảnh), mà còn có trạng thái thứ ba: (C) **Analytical Self-Diagnosis** (nhân vật dùng ngôi thứ nhất nhưng tự phân tích mô hình tâm lý của chính mình). Trạng thái C vẫn là Mechanism Leakage. Không có vùng an toàn tự động chỉ vì câu hát chứa đại từ `anh/em`, sự yếu lòng, hối hận hay từ ngữ cảm xúc (`anh sợ`, `anh nhận ra`).
-    - *Dấu hiệu tự chẩn đoán:* Cụm câu xâu chuỗi một mô hình nguyên nhân - kết quả (`hình ảnh bản thân → động cơ ngầm → nỗi sợ → phản xạ đối phó → dán nhãn lại → hậu quả`). Ví dụ lỗi: *"Bấy lâu nay anh cứ ngỡ mình vị tha / Nhưng thật ra anh chỉ sợ cãi vã... / Anh đâu phải bao dung, anh chỉ đang trốn chạy"*. Khi nhiều dòng liên tiếp giải thích *tại sao* mình hành xử như vậy, lời hát đã biến thành bản tự phân tích tâm lý.
-    - *Thú nhận ca từ vs Tự chẩn đoán:* Lời thú nhận ca từ hợp lệ thừa nhận nỗi sợ, sự hèn nhát, tiếc nuối hoặc phơi bày một mâu thuẫn đau đớn cụ thể (*"Anh sợ mất em nên chẳng dám nói"*, *"Giá như hôm ấy anh nói mình cũng sợ"*). Causal confession đơn lẻ không phải lỗi; lỗi là khi lời hát biến thành bản vẽ sơ đồ tâm lý.
-    - *Nguyên tắc sửa chữa:* Khi lời thú nhận bị hóa thành tự chẩn đoán, **không gỡ bỏ tính tổn thương (vulnerability)**, mà gỡ bỏ giàn giáo chẩn đoán (diagnostic scaffolding): nén chuỗi giải thích 4–6 dòng thành 1–2 phát ngôn/cử chỉ con người cần thiết nhất, để suy luận của người nghe tự hoàn tất cơ chế. Tuyệt đối không thay phân tích bằng đạo cụ hay tính từ hoa mỹ. "Confession" là một danh mục hành vi ngôn ngữ, không phải tấm vé miễn trừ chất lượng ca từ.
+- **Giữ lời trực diện có lực.** Một Bridge chiêm nghiệm hoặc một câu nhận ra điều mới không nhất thiết cần biến cố, đối thoại hay cú lật. Nếu lời có dư âm và đưa được người nghe sang lần hook kế, giữ nguyên cho dù nó nghe khái quát trên giấy.
+- **Sửa phần thừa trước, đừng dựng cảnh thay thế.** Nếu có lỗi thật, thử cắt mệnh đề giải thích lặp, nén hoặc nối lại nhịp quanh câu đắt. Sau đó mới cân nhắc đổi một hình ảnh hay chuyển sang lời gọi nếu hợp giọng bài. Một đoạn hội thoại báo giờ, báo việc vẫn có thể là văn xuôi xuống dòng; nó không tự hay hơn một câu chiêm nghiệm.
+- **So lại bằng cùng bối cảnh.** Đọc từ đoạn trước sang câu đầu đoạn sau. Bản sửa phải làm tốt một việc xác định (gỡ câu giảng giải, giữ người nghe trong cảm xúc hoặc làm hook đến có lý hơn) mà không làm nghèo câu gốc. Nếu không chỉ được phần hơn, dùng lại bản gốc. Với chuỗi tự chẩn đoán thật sự, giữ phần dễ tổn thương và bỏ lời giải thích cơ chế; một lần bộc bạch chân thành không tự thành lỗi.
 
 ---
 
