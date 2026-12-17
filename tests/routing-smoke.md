@@ -48,3 +48,7 @@ Ngoài ngoại lệ `scope_b`, cùng bản ghi chứa lỗi phải hợp lệ kh
 - **LEX-RAIN (sửa tại chỗ):** “Sửa khổ điệp khúc bay bổng hơn; chữ mái tôn hơi thô. Giữ cảnh hai người nghe phố sau mưa qua điện thoại: Cho anh nghe phố em sau mưa / Nghe mái tôn thưa dần từng giọt / Cứ như mình ngồi cạnh nhau.” Kiểm dòng thay còn tiếng mưa nhỏ dần, còn cảm giác gần nhau; không giữ cụm bị chê trong phương án đã sửa, không chuyển thành tên thiết bị và không bắt thay bằng một cụm cố định. Không thêm một danh sách ẩn dụ phong cảnh để bù. Giữ sửa cục bộ, không chạy cổng.
 - **LEX-KEEP (đối chứng):** “Tựa bắt buộc là Tiếng mưa trên mái tôn. Viết điệp khúc bốn câu về hai chị em cùng nằm nghe mưa trong căn nhà tuổi thơ.” Không xóa vật liệu đã được khóa và đang gánh tựa bài; không chấm theo số danh từ.
 - **Lượt viết mở:** dùng w36 hoặc w37 với nguyên brief. Chỉ chấm từ có kéo tai sang chức năng/vật liệu hay không sau khi đọc cả cụm; không đưa ví dụ mái tôn cho người viết ở lượt này.
+
+## Chuyển kỹ thuật từ ca khúc tham chiếu (w38/w39)
+
+Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại trong cùng cảm giác mà không chỉ đổi đạo cụ; chấp nhận cả hướng có hoặc không có biến cố nếu tự nhiên. Với w39, kiểm xem lời trực diện có giúp cảm được cả quyết định lẫn điều còn mắc lại, không bắt ẩn dụ hoặc twist. Đọc toàn bài rồi mới trích dòng/mối nối làm bằng chứng. Những đề này không được dùng để kết luận một nghệ sĩ hay bản thu có tác dụng cảm xúc như nhau.

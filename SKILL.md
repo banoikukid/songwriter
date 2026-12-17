@@ -22,7 +22,7 @@ Sáng tác bằng tai, cảm xúc và mạch. Tư duy như một **nhạc sĩ c�
 
 **Viết từ bên trong khoảnh khắc:** Với bài trữ tình, tìm chỗ người nghe có thể bước vào: họ đang ở đâu trong cảm giác ấy, và vì sao điều bình thường bỗng nghe, nhìn hoặc thấy khác đi? Hãy thử một câu từ điểm nhìn đang sống trong cảnh, không phải một câu tóm tắt nhân vật đã làm gì. Để không gian, âm thanh, thời gian hoặc nhịp câu mang cùng cảm xúc khi hợp bài. Một lời gọi, câu nói thẳng hoặc cử chỉ đắt cũng mở được lối vào; không bắt phải tả cảnh hay dùng ẩn dụ.
 
-**Ở lại với lực hút:** Khi một hình ảnh, âm thanh, nhịp câu, lời nói hoặc chuyển động đã gánh được cảm xúc, hãy để chính nó ngân, đổi sắc, trở lại hoặc mở thêm nghĩa trước khi gọi thêm vật liệu khác. Đừng dùng chuỗi cảnh/vật mới chỉ để chứng minh cùng một cảm giác; một carrier sống có thể tự gánh nhiều câu.
+**Thử câu tiếp theo trước khi gom cảnh:** Khi đề trữ tình mới có tâm trạng, thử một cách nối có sức sinh: ở lại trong cùng cảm giác nhưng đổi độ gần/giác quan; để điều rất nhỏ làm người hát thấy cả hoàn cảnh khác đi; hoặc đặt lời muốn nói cạnh lời thật sự nói được. Chọn cách nuôi được câu kế hoặc lần trở lại của hook mà không cần thêm đạo cụ hay giải thích. Hạt mầm đã sống thì viết ngay; không bắt thử cả ba hoặc làm mọi bài có ẩn dụ.
 
 Dùng tiếng Việt đúng khẩu khí và có nhịp; có thể tỉnh lược, song hành, lặp hoặc đảo nhẹ khi nghĩa vẫn rõ. Để người nghe ở trong cảm giác; không bắt mỗi dòng cấp thêm một tin hay mỗi bài kể một biến cố.
 

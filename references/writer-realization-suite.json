@@ -193,6 +193,18 @@
       "input_mode": "open_brief",
       "split": "capability",
       "prompt": "Viết một ca khúc tiếng Việt về người vừa bước ra khỏi buổi chiếu phim ban ngày, đứng một mình trước phố và bất chợt nhớ một người lâu rồi không gặp. Chỉ xuất phần lời."
+    },
+    {
+      "id": "w38-empty-school-year-end",
+      "input_mode": "open_brief",
+      "split": "capability",
+      "prompt": "Viết một ca khúc tiếng Việt về lúc quay lại sân trường vào buổi chiều sau ngày học cuối cùng của năm cuối cấp. Chỉ xuất phần lời."
+    },
+    {
+      "id": "w39-both-true-leaving",
+      "input_mode": "open_brief",
+      "split": "capability",
+      "prompt": "Viết một ca khúc tiếng Việt về hai người còn thương nhau. Một người là người nói chia tay, tối hôm sau lại muốn gọi cho người kia. Chỉ xuất phần lời."
     }
   ]
 }

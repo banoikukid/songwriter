@@ -106,6 +106,16 @@ Kiểm bằng bốn câu hỏi:
 
 Chỉ rút quy trình tổng quát sau khi có ít nhất ba dạng đối chứng khác cơ chế. Đóng reference trước generation; không chuyển tên bài, lyric, hook, đạo cụ, tình tiết đặc trưng, bộ ảnh hoặc skeleton riêng sang arm mới. Forward-test phải dùng brief mới và kiểm cả hai chiều: route phải bắn khi liên tưởng cần sinh bài, và phải `N/A` khi direct/narrative đã đủ.
 
+### Ba ca đối chiếu: học thao tác, không lấy vật liệu
+
+| Nguồn đối chiếu | Cách đọc của audit | Điều có thể chuyển sang bài mới |
+|---|---|---|
+| [Giấc mơ trưa, trao đổi với hai tác giả](https://danviet.vn/tranh-cai-loi-goc-bai-hat-giac-mo-trua-bi-hat-sai-nhac-si-nguyen-vinh-tien-va-giang-son--ai-dung-ai-sai-d1385068.html) | Khi chủ thể ngoài người hát mang chuyển động, cảnh có thể đổi trạng thái mà vẫn thuộc cùng không gian cảm xúc; đây không phải thay các hình ảnh đồng nghĩa. Giai điệu có trước và tác giả lời cân cách phát âm khi đặt chữ. | Với bài lắng: thử biến góc nghe/nhìn hoặc vai của cùng một cảm giác ở câu kế; không lấy nguyên hệ ảnh. Có melody người dùng cung cấp thì dùng đường melody-first sẵn có. |
+| [Bà tôi, phỏng vấn Nguyễn Vĩnh Tiến](https://vnexpress.net/nguyen-vinh-tien-bay-giua-kien-truc-nhac-va-tho-1884982.html) | Một việc chăm sóc cụ thể được nhìn ở tầm cảm nhận của đứa trẻ. Sự mở rộng quy mô bộc lộ quan hệ chứ không tô cho sự vật sang hơn. | Sau một cử chỉ, thử viết người trong cuộc bỗng cảm thế giới khác đi thế nào, không thêm bản kê cử chỉ. |
+| [Sau lời từ khước, bản lời chính thức](https://www.youtube.com/watch?v=Ta6yfXa2mDY) | Có thể khước từ ở hành động mà chưa thôi muốn dõi theo. Độ căng đến từ hai điều cùng thật, không cần chuỗi đạo cụ để chứng minh. | Với lời trực diện: để người hát nói điều có thể nói; cho một câu sau hoặc lần trở lại của hook làm lộ điều chưa buông được. Không buộc phải có twist. |
+
+Các nhận định là cách đọc thủ pháp, không phải tuyên bố đây là công thức của tác giả hay nguyên nhân bài được yêu thích. Chỉ chuyển thao tác trừu tượng vào FAST. Khi thử bài mới, không đưa tên nghệ sĩ, lời, hình tượng đặc trưng hay cấu trúc của mẫu vào ngữ cảnh viết.
+
 ## 8. Session memory và release discipline
 
 Chỉ đọc fingerprint gần nhất trong session state (theo `references/case-log-protocol.md`) khi đang sinh một chuỗi ca, retest regression hoặc có dấu hiệu convergence. Một ca độc lập không tải lịch sử lỗi vào generation packet mặc định. Không đọc verdict/câu cũ để làm seed; không chép lại lyric đầy đủ.
