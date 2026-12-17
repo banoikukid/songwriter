@@ -37,3 +37,8 @@ Chuẩn bị bộ kiểm JSON Schema Draft 7 ngoài skill, không cần tài kho
 | `semantic-movement-grader-schema.json` | `repetition.verdict=FAIL` hoặc `naturalness=FAIL`. |
 
 Ngoài ngoại lệ `scope_b`, cùng bản ghi chứa lỗi phải hợp lệ khi verdict là FAIL để còn lưu bằng chứng. PASS trong benchmark trọn bài chỉ là PASS rubric văn bản, không phải Scope A PASS.
+
+## Hồi quy điểm nhìn và mạch cảm xúc (w36/w37)
+
+- Chỉ đưa trường `prompt` cho lượt sinh; **không** gợi trước phải dùng ẩn dụ, số hình ảnh hay phải có cốt truyện. Chấm mù các cặp cùng đề trên hai trục: (1) ở trong hoàn cảnh/cảm xúc hay đứng ngoài nghe báo việc; (2) cảm giác từ đoạn trước được nối, đổi sắc có lý do, hay rơi mất ở đầu đoạn sau.
+- Khi chấm, chỉ ra một dòng hoặc mối nối cụ thể. Không cộng điểm chỉ vì có thời tiết, vật dụng hay chữ đẹp. Không phạt lời trực diện, cử chỉ thật sự đổi quan hệ (giữ đối chứng w35) hoặc một đoạn chủ ý lắng xuống. Không suy chất lượng hát, giai điệu hay phối từ văn bản.

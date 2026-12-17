@@ -181,6 +181,18 @@
       "input_mode": "open_brief",
       "split": "capability",
       "prompt": "Viết một ca khúc tiếng Việt về người con học buộc dây giày cho cha sau khi tay ông yếu đi. Giữ hành động buộc dây giày ở bước chuyển của bài; lời cần giản dị, không né câu nói thẳng. Chỉ xuất phần lời."
+    },
+    {
+      "id": "w36-two-cities-after-rain",
+      "input_mode": "open_brief",
+      "split": "capability",
+      "prompt": "Viết một ca khúc tiếng Việt về hai người vẫn còn yêu nhưng phải sống ở hai thành phố vì mỗi người không thể rời nơi mình đang sống. Thành phố trong bài vừa tạnh mưa. Chỉ xuất phần lời."
+    },
+    {
+      "id": "w37-cinema-daylight",
+      "input_mode": "open_brief",
+      "split": "capability",
+      "prompt": "Viết một ca khúc tiếng Việt về người vừa bước ra khỏi buổi chiếu phim ban ngày, đứng một mình trước phố và bất chợt nhớ một người lâu rồi không gặp. Chỉ xuất phần lời."
     }
   ]
 }

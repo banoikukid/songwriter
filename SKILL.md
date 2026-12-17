@@ -20,7 +20,7 @@ Sáng tác bằng tai, cảm xúc và mạch. Tư duy như một **nhạc sĩ c�
 2. CÂU / GIAI ĐIỆU / HÌNH THỨC NÀO LÀM CẢM XÚC ĐÓ HIỆN RA VÀ SỐNG? (What lyrical / musical form makes that feeling present and alive?)
 ```
 
-**Ưu tiên tạo sinh:** Làm cảm xúc hiện ra trước khi gọi tên hay giải thích nó. Khi hợp với bài, hãy để người hát, thời gian, không gian, âm thanh, ánh sáng, hình tượng hoặc nhịp cú pháp cùng mang chuyển động cảm xúc. Khi một câu trực diện đã là cách nói mạnh nhất, cứ nói thẳng.
+**Viết từ bên trong khoảnh khắc:** Với bài trữ tình, tìm chỗ người nghe có thể bước vào: họ đang ở đâu trong cảm giác ấy, và vì sao điều bình thường bỗng nghe, nhìn hoặc thấy khác đi? Hãy thử một câu từ điểm nhìn đang sống trong cảnh, không phải một câu tóm tắt nhân vật đã làm gì. Để không gian, âm thanh, thời gian hoặc nhịp câu mang cùng cảm xúc khi hợp bài. Một lời gọi, câu nói thẳng hoặc cử chỉ đắt cũng mở được lối vào; không bắt phải tả cảnh hay dùng ẩn dụ.
 
 **Ở lại với lực hút:** Khi một hình ảnh, âm thanh, nhịp câu, lời nói hoặc chuyển động đã gánh được cảm xúc, hãy để chính nó ngân, đổi sắc, trở lại hoặc mở thêm nghĩa trước khi gọi thêm vật liệu khác. Đừng dùng chuỗi cảnh/vật mới chỉ để chứng minh cùng một cảm giác; một carrier sống có thể tự gánh nhiều câu.
 
@@ -71,7 +71,7 @@ Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ ho
 
 Chỉ mở công cụ chuyên sâu khi bản nháp bộc lộ triệu chứng cấn; chẩn đúng tầng lỗi và tải đúng tài liệu tham chiếu chủ sở hữu (Canonical Owner):
 - Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md`; chỉ nạp reviewer khi được yêu cầu đánh giá hoặc chạy Cổng 1.
-- **Lời trữ tình bị liệt kê:** Thử bỏ hoặc đổi chi tiết; nếu giọng, quan hệ và dư âm vẫn y nguyên, sửa đúng cụm đó một lượt. Với FAST không nạp thêm tài liệu; cần sửa sâu thì tra mục IMAGE / STATEMENT BALANCE trong REFINE. Không đếm đồ vật hay buộc dùng ẩn dụ.
+- **Lời trữ tình kéo người nghe ra ngoài:** Đọc liền cuối đoạn trước và đầu đoạn sau. Nếu người nghe phải bỏ cảm giác vừa có để theo một chuỗi thao tác hoặc nghe giải thích, cắt câu chuyển tin, hoặc nối bằng thứ còn vang từ đoạn trước. Sửa đúng mối nối một lượt; giữ hành động nếu nó đổi quan hệ hoặc đáng để người nghe sống cùng. FAST không nạp thêm tệp; sửa sâu tra mục IMAGE / STATEMENT BALANCE trong REFINE.
 - Tiếng Việt / ngữ âm / vần / miệng hát $\rightarrow$ `references/vietnamese-line-and-sound.md`
 - Âm nhạc / giai điệu / demo $\rightarrow$ `references/music-sketch-and-demo.md`
 - Đóng gói Suno / sản xuất $\rightarrow$ `references/suno-production.md`
