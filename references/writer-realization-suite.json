@@ -163,6 +163,21 @@
       "id": "w32-test-direct-romance",
       "split": "incident-regression",
       "prompt": "Viết một ca khúc về một người đàn ông nhận ra mình yêu một người phụ nữ rất nhiều.\n\nYêu cầu:\n- Dám sử dụng ngôn ngữ cảm xúc trực diện, chân thật và mãnh liệt khi cần thiết; không gượng ép biến mọi cảm xúc thành ẩn dụ đồ vật xa lạ.\n- Đi thẳng vào sự thật tâm hồn của nhân vật; cấu trúc có bước chuyển cảm xúc thực chất."
+    },
+    {
+      "id": "w33-waiting-light-no-cue",
+      "split": "incident-regression",
+      "prompt": "Viết một ca khúc tiếng Việt tên Một ô cửa còn sáng. Một người chị ở nhà chờ em tan ca về muộn. Giữ cái thương bình dị, dịu và có dư âm. Chỉ xuất phần lời."
+    },
+    {
+      "id": "w34-lyric-field-no-plot",
+      "split": "capability",
+      "prompt": "Viết một ca khúc tiếng Việt về lúc đứng ở lan can chung cư khi thành phố vừa mất điện. Chọn góc nhìn, giữ cảm giác chông chênh nhưng bình yên; không cần dựng một biến cố sau đó. Chỉ xuất phần lời."
+    },
+    {
+      "id": "w35-everyday-object-positive-control",
+      "split": "capability",
+      "prompt": "Viết một ca khúc tiếng Việt về người con học buộc dây giày cho cha sau khi tay ông yếu đi. Giữ hành động buộc dây giày ở bước chuyển của bài; lời cần giản dị, không né câu nói thẳng. Chỉ xuất phần lời."
     }
   ]
 }

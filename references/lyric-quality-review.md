@@ -78,7 +78,7 @@ Reviewer nhận diện và báo cáo; việc sửa chi tiết thuộc thẩm quy
   1. *Backstage Exposure Test:* Có dòng nào đọc to mô hình tâm lý hay cơ chế quan hệ không (kể cả thuyết minh bên ngoài hay **Analytical Self-Diagnosis ở ngôi thứ nhất**)? Cấm cho qua một cụm câu chỉ vì nó mang đại từ `anh/em`, giọng điệu tổn thương hay được gắn nhãn thú nhận (confession).
      - *Self-Diagnosis Strip Test:* Nếu gỡ bỏ đại từ xưng hô, sắc thái tổn thương và vỏ bọc thú nhận, cụm câu/đoạn có còn đọc giống một chuỗi tự chẩn đoán (`nguyên nhân → động cơ → phản xạ né tránh → dán nhãn lại → hậu quả`) không? Nếu CÓ, coi đó là bằng chứng Backstage Exposure.
      - *Ngưỡng chặn (Blocking threshold):* Đánh FAIL Lyric Readiness khi chuỗi tự chẩn đoán chiếm lĩnh hoặc phá vỡ nhiệm vụ cốt lõi của một section (nhất là Bridge/Chorus). Một câu bộc bạch nguyên nhân đơn lẻ, tức thời (*"Anh tiếc vì đã để em chờ"*) không cấu thành lỗi chặn.
-  2. *Section Essay Test:* Có cả section (nhất là Chorus/Bridge) biến thành chuỗi mệnh đề phân tích, so sánh triết lý hoặc thuyết trình thay vì đẩy cảm xúc?
+  2. *Section Essay / Scene Report Test:* Có cả section (nhất là Chorus/Bridge) chỉ thuyết trình hoặc đi lần lượt qua cảnh, đồ vật và thao tác thay cho chuyển động ca từ? Nếu bỏ/đổi các chi tiết mà giọng hát, quan hệ hoặc trường cảm xúc không đổi và lỗi làm hỏng nhiệm vụ của đoạn, chặn xuất bản và dẫn về mục IMAGE / STATEMENT BALANCE trong `lyric-refinement.md`. Không đánh trượt lời nói thẳng, cảnh cần cho tự sự, hay phong cảnh dày nhưng các hình ảnh cùng tạo một trường cảm xúc; số danh từ không phải tiêu chí.
   3. *Semantic Escalation / Tứ Drift Test:* Có đoạn nào cố tạo cao trào bằng cách leo thang từ ngữ đao to búa lớn (*vũ trụ, định mệnh, mãi mãi...*) hoặc trôi xa khỏi Tứ cốt lõi?
   4. *Claim Falsification Test:* Cấm reviewer đưa ra nhận định tự kiểm tra suông không bằng chứng, và **cấm tuyệt đối biện minh kiểu "đây là lời thú nhận nên an toàn"**. Nếu tuyên bố *"không có Backstage Exposure đáng chặn"*, bắt buộc trích dẫn cụm câu nghi vấn nhất (kể cả lời thú nhận) và chứng minh bằng chứng đó là lời bộc bạch tức thời, không triển khai mô hình tự chẩn đoán, không dán nhãn cơ chế và không biến section thành bài phân tích.
 - **Phán quyết xuất bản (Release Verdict):**
@@ -88,7 +88,7 @@ Reviewer nhận diện và báo cáo; việc sửa chi tiết thuộc thẩm quy
   ```text
   ### RELEASE FALSIFICATION REPORT
   - BACKSTAGE EXPOSURE:   [PASS / Bằng chứng dòng nghi vấn]
-  - SECTION ESSAY:        [PASS / Bằng chứng dòng nghi vấn]
+  - SECTION ESSAY / SCENE REPORT: [PASS / Bằng chứng dòng nghi vấn]
   - TỨ DRIFT / ESCALATION:[PASS / Bằng chứng dòng nghi vấn]
   - CLAIM INTEGRITY:      [PASS / Trích dẫn dòng kiểm chứng thực tế]
   - VERDICT:              [LYRIC READINESS PASS / LYRIC READINESS FAIL — refinement required]

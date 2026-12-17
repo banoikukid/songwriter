@@ -175,6 +175,10 @@ Một line có nguy cơ thành thesis hoặc over-explanation khi nó:
 - **Cầu nối vật liệu sang cảm xúc (Material-to-Emotion Repair):**
   - Khi câu hát dùng đạo cụ, thao tác hay chi tiết ngoại cảnh, trước hết phải hỏi chi tiết đó phục vụ **chức năng cảm xúc hay quan hệ** nào (chứng minh sự gắn kết, tạo vết hằn ký ức, làm rõ cái giá của sự quan tâm, hoặc tạo bước ngoặt).
   - *Quyết định:* Giữ lại nếu việc bỏ nó làm quan hệ, sức ép hoặc payoff yếu đi; nén hoặc bỏ hẳn nếu nó chỉ đơn thuần tường thuật không gian hay động tác sinh hoạt. Tuyệt đối không thay chi tiết thô bằng hình ảnh thơ mộng hoa mỹ làm dáng; nếu không có chi tiết cụ thể nào làm cảm xúc sáng hơn, dùng ngôn ngữ trực diện.
+- **Sửa đoạn liệt kê mà không biến thành lời hoa mỹ:** Sau bản thô, khoanh đúng đoạn có thể hoán đổi vật/thao tác mà tiếng nói nhân vật và hiệu ứng tình cảm gần như không đổi. Thử một lượt:
+  1. Giữ lại hình ảnh, cử chỉ hoặc tiếng gọi khó thay nhất vì nó chỉ hợp với quan hệ này. Lược chi tiết trùng chức năng; không thay chúng bằng một chùm mưa–mây–gió tương đương.
+  2. Để vật liệu ấy làm một việc khác khi quay lại: từ dấu hiệu chờ sang dấu hiệu được đón, từ nơi chốn hiện tại sang ký ức, hoặc từ câu kể sang câu gọi. Cũng có thể chỉ đổi độ gần, nhịp cú pháp hay cường độ cảm giác; bài duy trì không cần bịa thêm biến cố.
+  3. Đọc cả cụm và nối sang hook: câu nào chỉ chuyển tin thì nén, để chỗ cho điều không nói hết. Nếu câu nói thẳng hoặc cử chỉ đời thường đã làm đúng việc, giữ nguyên. Không ép mọi đoạn lặp cùng một biểu tượng, thêm ẩn dụ hoặc cân số tiếng.
 - **Detail Budget — Chức năng thắng số lượng (Function > Quantity):**
   - Chi tiết đời thường chỉ có giá trị khi: (1) thúc đẩy mối quan hệ/hoàn cảnh; (2) gánh sức nặng cảm xúc; hoặc (3) dẫn tới/quay lại payoff.
   - Không áp quota số lượng cứng; nếu nhiều đạo cụ cùng làm một chức năng (như liệt kê nhiều vật dụng để chứng minh một trạng thái), chỉ giữ lại chi tiết đắt giá nhất, nén hoặc lược bỏ phần còn lại.

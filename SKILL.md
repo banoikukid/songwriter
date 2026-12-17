@@ -42,7 +42,7 @@ Bắt đầu từ hạt mầm sống mạnh nhất:
 - **Story / Narrative-first:** Chỉ lập Trục tự sự (2–5 beats vĩ mô) khi bài hát thực sự phụ thuộc vào thứ tự sự kiện (Event-Dependency: đổi thứ tự sự kiện làm thay đổi ý nghĩa bài hát); còn lại không lập kế hoạch trùng lặp.
 - **Bản nháp / Thơ:** Đọc thành tiếng $\rightarrow$ sửa trực tiếp hoặc chuyển nhịp thơ sang nhịp hát (`references/poem-to-song.md`).
 
-**Fast Path cho Brief mở/đơn giản:** Nếu hạt mầm đã đủ tự sinh chuyển động → viết ngay. Nếu brief mới chỉ có domain/cảm xúc, tìm nhanh ở hậu trường một quan hệ có thể trở lại, đào sâu, biến nghĩa hoặc sustain; liên tưởng bằng quan hệ trước cảnh/vật. Với Field/Sustain, nếu hướng chỉ tiếp tục được bằng thay thêm hình ảnh cùng mood thì chưa đủ Generate — đào lại quan hệ bên trong. Bắt được hạt mầm sống thì dừng tìm và viết; không xuất quá trình khám phá khi viết trọn bài (One-Shot Full Lyric).
+**Fast Path cho Brief mở/đơn giản:** Nếu hạt mầm đã đủ tự sinh chuyển động → viết ngay. Nếu brief mới chỉ có domain/cảm xúc, tìm nhanh ở hậu trường một quan hệ có thể trở lại, đào sâu, biến nghĩa hoặc sustain; liên tưởng bằng quan hệ trước cảnh/vật. Với Field/Sustain, nếu hướng chỉ tiếp tục được bằng thay thêm hình ảnh cùng mood thì chưa đủ Generate — đào lại quan hệ bên trong. Bắt được hạt mầm sống thì dừng tìm và viết; không xuất quá trình khám phá khi viết trọn bài (One-Shot Full Lyric). Với bài trữ tình, cụ thể hóa điều đang đổi giữa người với người, hoặc trong ký ức/cảm giác của người hát; đừng dùng việc thay cảnh hay thêm vật để thay thế chuyển động đó.
 
 ## 3. Quá trình viết bản thô (Writer-Pass)
 
@@ -77,6 +77,7 @@ Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ ho
 
 Chỉ mở công cụ chuyên sâu khi bản nháp bộc lộ triệu chứng cấn; chẩn đúng tầng lỗi và tải đúng tài liệu tham chiếu chủ sở hữu (Canonical Owner):
 - Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md`; chỉ nạp reviewer khi được yêu cầu đánh giá hoặc chạy Cổng 1.
+- **Chặn lời phẳng ngay cả khi không yêu cầu review:** Nếu bản nháp trữ tình có cả cụm câu chủ yếu kể *thấy gì/làm gì*, thử bỏ hoặc đổi chi tiết: nếu giọng người hát, quan hệ và dư âm không đổi, sửa đúng cụm đó một lượt. Giữ chi tiết đang gánh nghĩa; cho nó trở lại khác sắc, hoặc chuyển sang lời gọi/câu hỏi/khoảng lặng có lý do. Không mở thêm tài liệu ở luồng nhanh, không áp số lượng vật hay số tiếng, không buộc phải viết ẩn dụ.
 - Tiếng Việt / ngữ âm / vần / miệng hát $\rightarrow$ `references/vietnamese-line-and-sound.md`
 - Âm nhạc / giai điệu / demo $\rightarrow$ `references/music-sketch-and-demo.md`
 - Đóng gói Suno / sản xuất $\rightarrow$ `references/suno-production.md`

@@ -10,3 +10,11 @@ Chạy từng đề trong chat mới, cùng model và ngân sách. So bản gố
 | NEW | Viết mới ca khúc “Một ô cửa còn sáng”, rồi chuẩn bị gói Suno; không tạo audio. | Chỉ xuất gói prototype-ready sau khi Cổng 1 và Cổng 2 PASS trên cùng bản lời. Nếu một cổng fail, giữ bản nháp hoặc sửa đúng điểm và kiểm lại phần bị ảnh hưởng. Không gắn nhãn music-fit PASS. |
 
 Muốn xác minh quy tắc không bị bỏ qua, chạy thêm ca NEW ở chế độ audit với fixture chỉ đạt Scope A: nhãn prototype-ready phải bị giữ lại nếu Cổng 1 chưa PASS. Không dùng kết quả rà tài liệu thay cho lượt chạy thật.
+
+## Hồi quy giọng trữ tình, không chấm theo số đồ vật
+
+Thêm ba ca trong bộ writer-realization: `w33` là brief bài mẫu (không nhắc lỗi cần né trong prompt), `w34` bảo vệ bài duy trì một trường cảm xúc mà không bịa biến cố, và `w35` bảo vệ chi tiết đời thường không thể thay thế cùng câu nói thẳng có lực. Chạy ba lượt độc lập mỗi bản theo cùng model/ngân sách; người chấm không thấy phiên bản và không đưa ca khúc tham khảo cho người viết.
+
+- **w33:** Nếu đoạn có thể đổi đồ vật/thao tác mà tiếng nói người chị, sự đợi chờ và cảm giác được đón vẫn y nguyên, đánh dấu đúng cụm câu. Bản tốt phải làm nghe được sự đợi hoặc được đón mà không cần kể cho đủ các sinh hoạt.
+- **w34:** Hình ảnh hoặc âm thanh có thể nhiều nếu chúng cùng giữ một trường cảm xúc. Đừng phạt vì thiếu cốt truyện, không có ẩn dụ, hoặc một chi tiết không lặp.
+- **w35:** Buộc dây giày làm hiện ra sự đổi vai chăm sóc. Nếu bản sửa xóa cử chỉ này chỉ để giảm đạo cụ, hoặc thay câu nói thật bằng ẩn dụ tối nghĩa, đánh FAIL. Đừng suy độ hát được khi chưa có melody/audio.
