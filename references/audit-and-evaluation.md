@@ -110,7 +110,7 @@ Chỉ rút quy trình tổng quát sau khi có ít nhất ba dạng đối chứ
 
 Chỉ đọc fingerprint gần nhất trong session state (theo `references/case-log-protocol.md`) khi đang sinh một chuỗi ca, retest regression hoặc có dấu hiệu convergence. Một ca độc lập không tải lịch sử lỗi vào generation packet mặc định. Không đọc verdict/câu cũ để làm seed; không chép lại lyric đầy đủ.
 
-Sau mỗi artifact, append: goal/entry · Tứ+skeleton · behavior · hook stack · demo status · session-overlap verdict · fingerprint `cot · line · sound · music · base` · verdict để trống. Sau nghe render, cập nhật phát âm, flow, hook recall, hard fail và verdict người nghe.
+Chỉ cập nhật fingerprint cấu trúc cho chuỗi bài theo [case-log](case-log-protocol.md). Bằng chứng và verdict benchmark thuộc hồ sơ kiểm thử riêng được phép lưu; không đưa câu hát, cốt chi tiết hay dữ liệu người dùng vào fingerprint.
 
 Trước khi đưa rule vào runtime:
 

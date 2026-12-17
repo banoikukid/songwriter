@@ -39,18 +39,7 @@ Mỗi nhạc cụ phải có vai nghe được; không liệt kê kho nhạc c�
 - Viết mô tả descriptive-only; không dùng tên nghệ sĩ hoặc tên bài làm style target.
 - Ưu tiên một câu hoặc cụm câu rõ về genre, groove, vocal, instrumentation, dynamics và production.
 - Có thể dùng prose hoặc cụm từ ngắn; không tuyên bố một cú pháp luôn thắng mọi model/version.
-- Kết bằng `All lyrics in Vietnamese.` khi handoff tiếng Việt.
-- Chỉ thêm tối đa một cue riêng ở đầu section nếu cue giúp A/B arrangement; không chèn cue giữa câu mặc định.
-
-## Guard Suno
-
-- Style, lyrics và section tags là tín hiệu xác suất, không khóa melody, key, BPM, meter hay arrangement chính xác.
-- Không dùng mật độ âm tiết hoặc số chữ như núm ép tempo/melody. Phrase density chỉ là một constraint phrasing cần nghe lại.
-- Không hứa CAPS, dấu chấm, dấu gạch, slash hoặc tag mở rộng sẽ tạo cao độ/trường độ chính xác.
-- Cần melody riêng: dùng hum/audio upload, composer hoặc DAW; text-only giữ `music-fit UNKNOWN`.
-- Sau render, chẩn lyric, performance, arrangement và engine variance riêng; sửa đúng tầng rồi re-render.
-
-Thông tin tính năng có thể đổi theo thời gian. Khi user hỏi tên model, giới hạn, slider, quyền sử dụng hoặc thao tác UI hiện hành, kiểm tài liệu Suno chính thức trước khi trả lời.
+- Với Suno: chuyển mô tả âm nhạc đã chọn sang [adapter](suno-production.md) để định dạng; tệp này không thiết lập cue, giới hạn, phát âm hay quyền dùng tính năng.
 
 ## Preset: NOSTALGIC-ROMANTIC-RNB-SYNTHPOP
 

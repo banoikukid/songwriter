@@ -18,11 +18,11 @@
 
 ```text
 CREATIVE BRAIN (Tứ, Cốt, Hook, Cảm xúc) → WRITER (Viết rough pass mạch lạc, tự nhiên)
-                                               ↓ (Chỉ kích hoạt khi có yêu cầu audit/review)
+                                               ↓ (Khi có review hoặc chạy Cổng 1)
                                       [SIDECAR] REVIEWER (Soi triệu chứng, phân loại, điều hướng)
 ```
 
-- **Reviewer là một Sidecar (Không nằm trên đường đi mặc định):** Reviewer chỉ được kích hoạt khi: (1) người dùng yêu cầu đánh giá, thẩm định hoặc phản biện (Audit / Critique / QA); hoặc (2) chạy formal audit trước release candidate. Tuyệt đối không tự động chèn vào giữa flow viết thông thường gây ức chế sáng tạo.
+- **Reviewer là một Sidecar (Không nằm trên đường đi mặc định):** Reviewer chỉ được kích hoạt khi: (1) người dùng yêu cầu đánh giá, thẩm định hoặc phản biện (Audit / Critique / QA); hoặc (2) chạy Cổng 1 theo SKILL (gồm handoff lời mới/đã sửa) hoặc formal audit trước release candidate. Tuyệt đối không tự động chèn vào giữa flow viết thông thường gây ức chế sáng tạo.
 - **Không ngắt lời Writer:** Reviewer chỉ vào cuộc sau khi bản nháp hoặc section đã được viết trọn vẹn; định vị chính xác vị trí lỗi, không xóa bài để viết lại theo gu cá nhân.
 - **Kích hoạt tối thiểu & Quy tắc dừng (Stop After 1–2 Issues):**
   - Reviewer **không tự động quét toàn bộ** các lăng kính hay checklist.
@@ -72,7 +72,7 @@ Reviewer nhận diện và báo cáo; việc sửa chi tiết thuộc thẩm quy
 
 ### Chế Độ Phản Biện Xuất Bản (Release Falsification Mode)
 
-- **Kích hoạt:** Kích hoạt khi chạy formal audit trước release candidate hoặc chuẩn bị handoff ca từ mới/biên tập sâu sang đóng gói Suno. (Trong flow review/critique thông thường theo yêu cầu user, reviewer vẫn tuân thủ quy tắc dừng sau 1–2 vấn đề).
+- **Kích hoạt:** Kích hoạt khi chạy formal audit trước release candidate hoặc chuẩn bị handoff Suno cho bản ca từ do skill viết hoặc đã chỉnh, theo [SKILL](../SKILL.md). (Trong flow review/critique thông thường theo yêu cầu user, reviewer vẫn tuân thủ quy tắc dừng sau 1–2 vấn đề).
 - **Mục tiêu phản biện (Adversarial Objective):** Không tìm kiếm sự xác nhận (confirmation bias) để tự khen; mục tiêu là tích cực tìm kiếm bằng chứng nhằm **BÁC BỎ (falsify)** tính sẵn sàng release của bản nháp.
 - **4 bài test phản biện bắt buộc:**
   1. *Backstage Exposure Test:* Có dòng nào đọc to mô hình tâm lý hay cơ chế quan hệ không (kể cả thuyết minh bên ngoài hay **Analytical Self-Diagnosis ở ngôi thứ nhất**)? Cấm cho qua một cụm câu chỉ vì nó mang đại từ `anh/em`, giọng điệu tổn thương hay được gắn nhãn thú nhận (confession).

@@ -12,7 +12,7 @@ Nếu môi trường host (Hermes, OpenClaw, Claude Code, Codex, Antigravity) h�
 - **Nội dung cấm:** Không lưu toàn bộ lyric, câu ví dụ, danh sách hình ảnh, title nổi tiếng hay nhận xét cảm tính dài;
 - **Mục đích duy nhất:** Fingerprint chỉ mô tả cấu trúc tối thiểu (entry, engine, form, phrase, style, diagnostic) nhằm phục vụ việc khử trùng lặp (decontamination) giữa các bài trong cùng phiên;
 - **Cấm làm seed:** Tuyệt đối không dùng fingerprint của bài cũ làm seed câu hoặc Tứ cho ca mới;
-- **Vòng đời:** Khi kết thúc phiên làm việc hoặc người dùng yêu cầu làm bài hoàn toàn mới, reset session state về rỗng.
+- **Vòng đời:** Khi kết thúc chuỗi bài/phiên, đổi dự án, hoặc người dùng yêu cầu bắt đầu sạch, reset. Một bài mới trong cùng chuỗi không tự xóa fingerprint trước đó. Với tác vụ độc lập, không tạo log khử trùng lặp.
 
 ---
 

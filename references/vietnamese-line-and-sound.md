@@ -61,21 +61,7 @@ Nếu câu plain nói đúng hơn, giữ plain.
 
 Với declaration mainstream, không bắt material quota. Câu hỏi, lời xác nhận, so sánh, lời hứa và parallelism có thể gánh. Concrete chỉ vào khi làm mệnh đề rõ hoặc ấm hơn, không để chứng minh bài “có hình”.
 
-### MATERIAL-TO-EMOTION BRIDGE — chọn chức năng trước vật thể
-
-Tuyển chọn nguyên liệu và thẩm định vật liệu ở khâu pre-Tứ thuộc quyền sở hữu chính của **`references/idea-and-structure.md`** (`MATERIAL AFFORDANCE AUDITION`). Việc tinh chỉnh chức năng cảm xúc của vật liệu sau rough pass, đánh giá xem chi tiết cụ thể có xứng đáng đứng ở bề mặt ca từ (material lyric-fit) hay cần chuyển hóa nâng cấp (nhân hóa nhẹ, trừu tượng hóa, phát ngôn trực diện) thuộc quyền sở hữu chính của **`references/lyric-refinement.md`** (`IMAGE / STATEMENT BALANCE` / `Material Lyric-Fit`).
-
-LANGUAGE/SOUND không quyết định xem vật thể có thuộc về mặt ý niệm hay không. Sau khi REFINE đã tạo ra một ứng viên câu hát (candidate line), LANGUAGE/SOUND thẩm định tính tự nhiên từ vựng (lexical naturalness), ngữ vực (register), kết hợp từ (collocation), trật tự cú pháp tiếng Việt, và đánh giá xem phép nhân hóa được chọn nghe tự nhiên hay bị gượng gạo, làm dáng thơ (*writerly / forced personification*).
-
-*Phân định chuẩn:*
-- **REFINE:** *"Vật thể/chi tiết nguyên xi này có nên xuất hiện ở bề mặt câu hát không?"*
-- **LANGUAGE/SOUND:** *"Nếu đã chuyển đổi, câu tiếng Việt kết quả nghe có tự nhiên, đúng ngữ vực và chuẩn kết hợp từ không?"*
-
-### DETAIL BUDGET — chi tiết phục vụ chức năng, không liệt kê đạo cụ
-
-Thẩm định tính tất yếu của chi tiết đời thường và tinh giản mật độ đạo cụ (function > quantity, chống liệt kê đồ vật) thuộc quyền sở hữu chính của **`references/lyric-refinement.md`** (`IMAGE / STATEMENT BALANCE` / `Detail Budget`).
-
-LANGUAGE/SOUND chỉ đánh giá tính tự nhiên, ngữ vực và kết hợp từ của các chi tiết được giữ lại.
+Nếu vướng chọn hình ảnh trước bản nháp, xem IDEA; nếu đoạn đã viết chỉ liệt kê chi tiết, sửa tại mục IMAGE / STATEMENT BALANCE trong [REFINE](lyric-refinement.md). Tệp này chỉ xử lý khi từ, kết hợp từ, phát âm hoặc nhịp của câu gây cấn.
 
 ## 3. Ngữ pháp lời hát
 
@@ -205,15 +191,7 @@ Thẩm định và xử lý lỗi phân tích cảm xúc, định nghĩa tâm l�
 
 LANGUAGE/SOUND chỉ can thiệp trở lại khi câu sau khi viết lại bằng speech act vẫn còn gặp các vấn đề về cú pháp, kết hợp từ (collocation), tính tự nhiên từ vựng (lexical naturalness), vần, ngữ âm, điểm rơi (Line Landing), hoặc ngắt câu/hơi thở (breath / phrase boundary).
 
-### AGENCY-BALANCE — chỉ mở khi bài bị khóa trong một loại chủ thể
-
-Phân định chủ thể ngữ nghĩa (semantic agency distribution: cân bằng giữa người hát, người nghe, quan hệ và ngoại cảnh theo các mode DIRECT, MIXED hoặc FIELD-DOMINANT) thuộc quyền sở hữu chính của **`references/idea-and-structure.md`** (`AGENCY-BALANCE — post-rough semantic diagnostic`). LANGUAGE/SOUND không quyết định phương thức ngoại hiện cảm xúc hay tỷ lệ xuất hiện của đại từ.
-
-Sau khi hoàn tất phân bố chủ thể ở tầng ý niệm, LANGUAGE/SOUND chỉ can thiệp ở khâu hiện thực hóa ngôn ngữ hạ nguồn:
-- Kiểm tra tính tương hợp chủ ngữ–vị ngữ (subject–verb collocation) và trật tự cú pháp tự nhiên;
-- Thẩm định độ tự nhiên từ vựng và ngữ vực (register);
-- Thẩm định âm thanh, điểm rơi và nhạc tính của câu hát;
-- **Ranh giới nhân hóa (Personification Boundary):** Quyết định *"cảnh vật có được phép mang agency cảm xúc hay không"* thuộc về `IDEA / STRUCTURE`; trong khi thẩm định *"động từ/kết hợp từ gán cho cảnh vật nghe tự nhiên hay khiên cưỡng trong tiếng Việt"* thuộc về quyền phủ quyết của `LANGUAGE/SOUND`.
+Với vấn đề ai/vật gì mang chuyển động cảm xúc hoặc lộ giọng phân tích, xem [IDEA](idea-and-structure.md) hoặc [REFINE](lyric-refinement.md); không xử lý bằng đổi từ đơn thuần.
 
 ## 4. Dòng chảy tu từ
 
@@ -230,17 +208,7 @@ Dòng chảy có thể đến từ speech act, image motion, nhịp cú pháp, g
 
 Nếu flow do liên tưởng gánh mà đang nghe rời/thô, dùng hai mode trong `idea-and-structure.md` để chẩn: ảnh đang tiến nghĩa hay cùng cộng hưởng quanh một hạt nhân? Không bắt chọn mode cho chuỗi vốn đã tự nhiên và có lực.
 
-### ASSOCIATION-CARRIER — chỉ mở khi chuỗi ảnh rời hoặc thô
-
-Kiến trúc liên tưởng, sự gắn kết của hệ hình tượng (association coherence: Progressive Chain / Affective Constellation) và quyết định việc có cần dựng carrier hay không thuộc quyền sở hữu chính của **`references/idea-and-structure.md`** (`Kiến trúc liên tưởng`). Tuyệt đối không kích hoạt công cụ liên tưởng cho các ca khúc vốn vận hành hiệu quả bằng lời trực tiếp, tự sự hoặc tuyên ngôn cảm xúc.
-
-LANGUAGE/SOUND chỉ can thiệp trở lại nếu các câu chứa hình tượng phát sinh lỗi về cú pháp, kết hợp từ (collocation) hoặc âm thanh lời hát.
-
-### Gate chống văn xuôi dựng cảnh
-
-Thẩm định và xử lý lỗi đoạn ca từ sa vào biên bản báo cáo bối cảnh (scene-report failure: liệt kê giờ giấc, nơi chốn, thao tác, âm nền mà thiếu chuyển động quan hệ hay giọng hát) thuộc quyền sở hữu chính của **`references/lyric-refinement.md`** (`IMAGE / STATEMENT BALANCE & CHỐNG CAMERA SWEEP` / `Chống văn xuôi dựng cảnh`).
-
-LANGUAGE/SOUND chỉ can thiệp trở lại khi giải pháp viết lại nén cảnh làm nảy sinh lỗi cú pháp, collocation, ngữ vực hoặc âm điệu.
+Nếu chuỗi hình ảnh rời hoặc đoạn thành văn xuôi dựng cảnh, chuyển sang mục IMAGE / STATEMENT BALANCE của [REFINE](lyric-refinement.md).
 
 ### SURFACE-OVERLAP SWEEP — sau rough pass khi có tín hiệu trùng
 
@@ -306,7 +274,7 @@ Scope A không chứng minh lời khớp một melody chưa tồn tại, nhưng 
 
 1. Đánh dấu biên phrase, điểm lấy hơi, cụm mang trọng âm nghĩa và điểm rơi dự kiến.
 2. So các dòng cùng vị trí theo policy. `REUSE` giữ biên phrase/hơi/slot nhấn tương thích; `VARIATION` phải nghe rõ chỗ co/kéo chủ ý; `NEW BEHAVIOR` không bị kéo về khung cũ chỉ để cân số. Cho phép đổi số âm tiết khi phrasing còn tự nhiên; flag chênh lệch khiến một lượt phải nhồi chữ, kéo sai từ hoặc đổi điểm lấy hơi ngoài policy.
-3. Đọc to toàn section trên một pulse đều. Flag cụm phụ âm vấp, nhiều hư từ dồn, từ ghép bị xẻ, câu văn xuôi phải tăng tốc để kịp và câu quá ngắn không đủ lực so với frame quanh nó.
+3. Đọc to toàn section trên một pulse đều, hoặc dùng xác nhận đọc thử cụ thể của người dùng trên đúng bản lời và section. Flag cụm phụ âm vấp, nhiều hư từ dồn, từ ghép bị xẻ, câu văn xuôi phải tăng tốc để kịp và câu quá ngắn không đủ lực so với frame quanh nó.
 4. Kiểm cadence/rhyme: rhyme-mode phải nhận ra được ở section; nghĩa vẫn thắng vần; chạy `TERMINAL-REPEAT`; không coi lặp đúng từ cuối là hiệp vần.
 5. Kiểm điểm rơi có xác suất ngân và Hook Vocal Affordance: ưu tiên nguyên âm mở/sonorant khi có phương án tự nhiên; checked-coda không tự động fail nếu chưa có melody; kiểm tra rủi ro vocal affordance ở hook/payoff chính (thuận miệng, thoáng hơi, giảm gánh nặng lặp lại trên pulse; music-fit UNKNOWN).
 6. Đọc nối từ câu trước qua câu sau và toàn lượt Chorus. Hook phải nói được trong một hơi hợp lý; câu dài nhất phải có chỗ chia không phá nghĩa.
@@ -316,6 +284,7 @@ Kết quả:
 
 - **PASS:** không còn lỗi Scope A mô tả được; ghi `Scope A PASS` cho Cổng 2. Không tự cấp `SUNO PROTOTYPE-READY`: tên trạng thái này còn đòi hỏi Cổng 1 PASS trên cùng bản lời.
 - **FAIL:** còn nhồi chữ, vấp, cadence/vần vô tình, terminal-repeat hoặc phrase-map xung đột; giữ nhãn lyric draft và rewrite.
+- **UNVERIFIED:** chưa thực hiện bước đọc thử bắt buộc trên đúng bản lời. Ghi những gì đã kiểm trên văn bản; không tự nâng thành Scope A PASS hay prototype-ready.
 - **UNKNOWN:** tone–note, syllable–note, groove pocket, sustain thật, range, hook recall và music-fit cho tới khi có audio.
 
 Không dùng đếm âm tiết như luật cân dòng. Nó là detector để buộc giải thích phrasing, không phải mục tiêu biên tập.
@@ -369,7 +338,7 @@ thì phrase cần sửa. Phrase behavior > raw syllable equality.
 
 ### PRE-RELEASE MOUTH-FEEL SPOT CHECK
 
-Không rà soát toàn bộ bài. Chỉ kiểm tra các line có rủi ro cao trước khi hoàn thiện:
+Đây là bước rà nhanh ngoài Cổng 2, không thay được kiểm toàn bộ các đoạn ở Scope A. Chỉ rà các dòng rủi ro cao:
 - line dài bất thường;
 - line chứa nhiều mệnh đề;
 - hook và payoff chính của Chorus;

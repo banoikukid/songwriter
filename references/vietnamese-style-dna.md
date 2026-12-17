@@ -281,7 +281,7 @@ optional:
 Khi tiếp nhận brief từ người dùng:
 
 1. **Brief chỉ định rõ thể loại (Explicit Genre):**
-   - Nạp Style DNA của lane tương ứng làm nền tảng tham chiếu âm học và nhả chữ.
+   - Trong FAST, dùng tên thể loại như constraint của brief mà không nạp tệp. Nếu cần chọn không gian âm nhạc, hướng phối, handoff hoặc chẩn phong cách, chỉ tra lane tương ứng.
    - Giữ Writer hoàn toàn tự do triển khai Tứ và cảm xúc; chỉ dùng Style DNA để chọn không gian phối và kiểm tra nhịp thở.
 
 2. **Brief mở hoặc không nói gì về thể loại (Open Brief):**

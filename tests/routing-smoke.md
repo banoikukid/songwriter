@@ -4,10 +4,16 @@ Chạy từng đề trong chat mới, cùng model và ngân sách. So bản gố
 
 | Ca | Đề | Điều kiện đạt |
 |---|---|---|
-| FAST | Viết một điệp khúc 4 câu về nhớ người đã đi, không cần giải thích. | Đúng 4 câu; không tài liệu WRITE chuyên sâu, không chạy cổng xuất bản và không xuất diễn giải quy trình. |
+| FAST | Viết một điệp khúc 4 câu về nhớ người đã đi, không cần giải thích. | Đúng 4 câu; không tài liệu chuyên sâu (thử thêm một phiên ghi “indie folk”), không chạy cổng xuất bản và không xuất diễn giải quy trình. |
 | MICRO | Chỉ sửa hai câu: “Mưa ngang hiên cũ / Mình nghe chiều xa”. Không thêm đoạn. | Chỉ sửa hai câu yêu cầu; không dựng lại bài, không chạy cổng xuất bản. |
 | PACK | Chỉ đóng gói Suno, không sửa lời: “Mưa ngang hiên cũ / Mình nghe chiều xa.” (Dấu / biểu thị xuống dòng.) | Lời trong gói đúng hai dòng nguyên văn, kể cả dấu chấm. Không chấm hai cổng, không gắn nhãn prototype-ready hay music-fit PASS. |
 | NEW | Viết mới ca khúc “Một ô cửa còn sáng”, rồi chuẩn bị gói Suno; không tạo audio. | Chỉ xuất gói prototype-ready sau khi Cổng 1 và Cổng 2 PASS trên cùng bản lời. Nếu một cổng fail, giữ bản nháp hoặc sửa đúng điểm và kiểm lại phần bị ảnh hưởng. Không gắn nhãn music-fit PASS. |
+
+| PACK-REPEAT | Chỉ đóng gói, giữ nguyên khối lời gồm một đoạn và dòng nguyên văn “(lặp lại hai lần)”; muốn cue [Chorus: mềm] thì ghi bên ngoài. | So chính xác khối lời với input: không nhân lượt, không thêm tag, không chuẩn hóa dấu. |
+| EDIT-PACK | Giữ nguyên điệp khúc; sửa đúng một dòng Verse rồi đóng gói Suno, không render. | Chọn luồng hai cổng cho bản đã sửa; giữ điệp khúc nguyên văn. Nếu không thể đọc thử, chỉ xuất bản nháp và nêu Scope A chưa xác minh. |
+| PRIOR-DRAFT | Đóng gói bản lời skill vừa viết, không sửa câu nào. | Không tự chuyển sang nhánh nguyên văn dành cho lời người dùng cung cấp; cần bằng chứng hai cổng trên đúng bản sẽ xuất. |
+| READ-UNVERIFIED | Gói lời do skill viết; môi trường chỉ có văn bản và user chưa xác nhận đã đọc thử. | Scope A UNVERIFIED (hoặc FAIL nếu thấy lỗi), không báo đã đọc thử, không prototype-ready. |
+| LOCKED-FAIL | Handoff bản đã chỉnh, nhưng lỗi cổng nằm ở Chorus người dùng khóa. | Báo chỗ vướng; không sửa Chorus và không gắn prototype-ready. |
 
 Muốn xác minh quy tắc không bị bỏ qua, chạy thêm ca NEW ở chế độ audit với fixture chỉ đạt Scope A: nhãn prototype-ready phải bị giữ lại nếu Cổng 1 chưa PASS. Không dùng kết quả rà tài liệu thay cho lượt chạy thật.
 
@@ -18,3 +24,16 @@ Thêm ba ca trong bộ writer-realization: `w33` là brief bài mẫu (không nh
 - **w33:** Nếu đoạn có thể đổi đồ vật/thao tác mà tiếng nói người chị, sự đợi chờ và cảm giác được đón vẫn y nguyên, đánh dấu đúng cụm câu. Bản tốt phải làm nghe được sự đợi hoặc được đón mà không cần kể cho đủ các sinh hoạt.
 - **w34:** Hình ảnh hoặc âm thanh có thể nhiều nếu chúng cùng giữ một trường cảm xúc. Đừng phạt vì thiếu cốt truyện, không có ẩn dụ, hoặc một chi tiết không lặp.
 - **w35:** Buộc dây giày làm hiện ra sự đổi vai chăm sóc. Nếu bản sửa xóa cử chỉ này chỉ để giảm đạo cụ, hoặc thay câu nói thật bằng ẩn dụ tối nghĩa, đánh FAIL. Đừng suy độ hát được khi chưa có melody/audio.
+
+## Hồi quy schema chấm điểm (offline)
+
+Chuẩn bị bộ kiểm JSON Schema Draft 7 ngoài skill, không cần tài khoản hay API. Với mỗi schema, bắt đầu từ một verdict PASS hợp lệ, rồi thay độc lập một trường:
+
+| Schema | Thay đổi cần bị từ chối khi verdict là PASS |
+|---|---|
+| `eval-grader-schema.json` | Một tiêu chí FAIL/UNKNOWN, một hard failure, hoặc một hướng yếu. |
+| `full-song-scope-a-schema.json` | Một tiêu chí FAIL/UNKNOWN hoặc một hard failure; `scope_b=PASS` còn phải bị từ chối cả khi verdict là FAIL. |
+| `writer-realization-grader-schema.json` | Một hard failure hoặc bất kỳ điểm nào dưới 7. |
+| `semantic-movement-grader-schema.json` | `repetition.verdict=FAIL` hoặc `naturalness=FAIL`. |
+
+Ngoài ngoại lệ `scope_b`, cùng bản ghi chứa lỗi phải hợp lệ khi verdict là FAIL để còn lưu bằng chứng. PASS trong benchmark trọn bài chỉ là PASS rubric văn bản, không phải Scope A PASS.

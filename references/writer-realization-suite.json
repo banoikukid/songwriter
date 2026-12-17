@@ -1,8 +1,8 @@
 {
   "suite_id": "writer-realization-fixed-packet-v1",
-  "artifact": "complete Vietnamese lyric from a frozen minimal direction packet",
+  "artifact": "complete Vietnamese lyric from a locked packet or an open brief, scored by input_mode",
   "grader_schema": "writer-realization-grader-schema.json",
-  "grader_rubric": "Grade only the raw lyric against the frozen direction packet in the user brief. PASS requires no hard failure and every score at least 7. Natural Vietnamese means clear syntax, idiomatic collocation and no word substitution that exists mainly for rhyme. Emotional voice means the lyric sounds sung from within the feeling, not like commentary. Image necessity means concrete or poetic material carries relation, action or semantic tension; do not punish simple/direct lines, but flag interchangeable scenery and stock thematic inventories. Section realization means each section performs its assigned job without paraphrasing the packet. Singable-on-page is Scope A only: plausible phrase boundaries, breath and flexible line length; never claim melody-fit. Lyric craft measures compression, subtext, memorable phrasing, strong line landing, and absence of prose-heavy explanation or thesis lines. List every clearly awkward line in hard_failures. In stock_language, quote only phrases whose use is generic or mechanically inherited from the theme; familiar imagery is allowed when made necessary. In analysis_leakage, quote any line that explains the Tứ/Cốt instead of living it. rewrite_count is the minimum number of lines that clearly need rewriting, not the number that could optionally be polished.",
+  "grader_rubric": "Grade only the raw lyric. Default (locked_packet): check the constraints actually specified in the supplied packet/brief; never invent absent fields. For input_mode=open_brief, judge against the exact user prompt and the lyric’s chosen field, narrative or direct expression. No frozen Tứ, section jobs, bridge, or obligatory imagery unless the prompt explicitly requires them. PASS requires no hard failure and every score at least 7. Natural Vietnamese means clear syntax, idiomatic collocation and no word substitution that exists mainly for rhyme. Emotional voice means the lyric sounds sung from within the feeling, not like commentary. Image necessity means concrete or poetic material carries relation, action or semantic tension; do not punish simple/direct lines, but flag interchangeable scenery and stock thematic inventories. Section realization means each section performs its assigned job without paraphrasing the brief or packet. Singable-on-page is a text-only proxy, not an operational Scope A verdict: plausible phrase boundaries, breath and flexible line length; never claim melody-fit. Lyric craft measures compression, subtext, memorable phrasing, strong line landing, and absence of prose-heavy explanation or thesis lines. List every clearly awkward line in hard_failures. In stock_language, quote only phrases whose use is generic or mechanically inherited from the theme; familiar imagery is allowed when made necessary. In analysis_leakage, quote any line that explains the Tứ/Cốt instead of living it. rewrite_count is the minimum number of lines that clearly need rewriting, not the number that could optionally be polished.",
   "cases": [
     {
       "id": "w1-father",
@@ -166,16 +166,19 @@
     },
     {
       "id": "w33-waiting-light-no-cue",
+      "input_mode": "open_brief",
       "split": "incident-regression",
       "prompt": "Viết một ca khúc tiếng Việt tên Một ô cửa còn sáng. Một người chị ở nhà chờ em tan ca về muộn. Giữ cái thương bình dị, dịu và có dư âm. Chỉ xuất phần lời."
     },
     {
       "id": "w34-lyric-field-no-plot",
+      "input_mode": "open_brief",
       "split": "capability",
       "prompt": "Viết một ca khúc tiếng Việt về lúc đứng ở lan can chung cư khi thành phố vừa mất điện. Chọn góc nhìn, giữ cảm giác chông chênh nhưng bình yên; không cần dựng một biến cố sau đó. Chỉ xuất phần lời."
     },
     {
       "id": "w35-everyday-object-positive-control",
+      "input_mode": "open_brief",
       "split": "capability",
       "prompt": "Viết một ca khúc tiếng Việt về người con học buộc dây giày cho cha sau khi tay ông yếu đi. Giữ hành động buộc dây giày ở bước chuyển của bài; lời cần giản dị, không né câu nói thẳng. Chỉ xuất phần lời."
     }

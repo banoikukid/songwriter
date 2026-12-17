@@ -1,6 +1,77 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "const": "PASS"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "hard_failures": {
+            "maxItems": 0
+          },
+          "criteria": {
+            "properties": {
+              "brief_and_format": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              },
+              "semantic_coherence": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              },
+              "section_progression": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              },
+              "vietnamese_naturalness": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              },
+              "hook_and_title": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              },
+              "opposition_control": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              },
+              "suno_handoff": {
+                "properties": {
+                  "verdict": {
+                    "const": "PASS"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
   "additionalProperties": false,
   "required": ["verdict", "hard_failures", "criteria", "weak_sections", "scope_b", "confidence"],
   "properties": {

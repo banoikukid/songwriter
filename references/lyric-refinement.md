@@ -166,22 +166,14 @@ Một line có nguy cơ thành thesis hoặc over-explanation khi nó:
 
 ### IMAGE / STATEMENT BALANCE & CHỐNG CAMERA SWEEP
 
-- Một đoạn không nên chỉ toàn nhận định, giải thích hay kết luận cảm xúc trừu tượng. Nó cần vài neo đời sống (action, vật liệu, giác quan) để người nghe chạm vào được.
-- **Chống Camera Sweep / Image Density dồn dập:** Không lia ống kính qua liên tiếp quá nhiều vật thể (vật A $\rightarrow$ địa điểm B $\rightarrow$ thời tiết C $\rightarrow$ phương tiện D $\rightarrow$ bức tường E $\rightarrow$ chậu cây F) nếu các chi tiết không cùng phục vụ một chức năng cảm xúc hay dẫn tới payoff. Nếu mật độ quá dày, gom cụm hoặc lược bỏ $1 - 2$ chi tiết giá trị thấp để không gian có chỗ thở.
-- **Chống văn xuôi dựng cảnh (Scene-Report Lyric Failure):**
-  - *Dấu hiệu:* Một cụm câu chỉ thuần túy làm biên bản báo cáo bối cảnh (*mấy giờ, ở đâu, thao tác gì, âm thanh nền nào*) mà không tạo ra giọng hát của nhân vật, không có chuyển động quan hệ, tension cảm xúc hay điểm rơi ca từ.
-  - *Không cấm tự sự:* Các cảnh thực sự cần cho sự kiện (EVENT), hành động quan hệ có ý nghĩa, hoặc câu tự sự mang nhạc tính/refrain vẫn hoàn toàn hợp lệ.
-  - *Hướng xử lý:* Ưu tiên **CẮT / NÉN / TẬN DỤNG LẠI (Cut / Compress / Repurpose)** trước khi thêm mới. Tuyệt đối không thay biên bản đời thường bằng cách đắp thêm đồ vật thơ mộng hay cảnh sắc ước lệ; mục tiêu là hành vi ca từ (lyric behavior) chứ không phải thêm đạo cụ thi vị.
-- **Cầu nối vật liệu sang cảm xúc (Material-to-Emotion Repair):**
-  - Khi câu hát dùng đạo cụ, thao tác hay chi tiết ngoại cảnh, trước hết phải hỏi chi tiết đó phục vụ **chức năng cảm xúc hay quan hệ** nào (chứng minh sự gắn kết, tạo vết hằn ký ức, làm rõ cái giá của sự quan tâm, hoặc tạo bước ngoặt).
-  - *Quyết định:* Giữ lại nếu việc bỏ nó làm quan hệ, sức ép hoặc payoff yếu đi; nén hoặc bỏ hẳn nếu nó chỉ đơn thuần tường thuật không gian hay động tác sinh hoạt. Tuyệt đối không thay chi tiết thô bằng hình ảnh thơ mộng hoa mỹ làm dáng; nếu không có chi tiết cụ thể nào làm cảm xúc sáng hơn, dùng ngôn ngữ trực diện.
+- Một đoạn nhiều nhận định trừu tượng có thể cần một neo cảm giác, cử chỉ hoặc lời gọi; không bắt đoạn phải có đồ vật nếu câu nói thẳng đã có lực.
+- **Dấu hiệu:** Cụm câu chỉ báo cáo cảnh hoặc việc, hoặc lia qua nhiều chi tiết làm cùng một chức năng. Không đánh lỗi cảnh cần cho tự sự hay nhiều hình ảnh cùng giữ một trường cảm xúc. Cắt, nén hoặc dùng lại thứ đã có trước khi thêm mới.
 - **Sửa đoạn liệt kê mà không biến thành lời hoa mỹ:** Sau bản thô, khoanh đúng đoạn có thể hoán đổi vật/thao tác mà tiếng nói nhân vật và hiệu ứng tình cảm gần như không đổi. Thử một lượt:
   1. Giữ lại hình ảnh, cử chỉ hoặc tiếng gọi khó thay nhất vì nó chỉ hợp với quan hệ này. Lược chi tiết trùng chức năng; không thay chúng bằng một chùm mưa–mây–gió tương đương.
   2. Để vật liệu ấy làm một việc khác khi quay lại: từ dấu hiệu chờ sang dấu hiệu được đón, từ nơi chốn hiện tại sang ký ức, hoặc từ câu kể sang câu gọi. Cũng có thể chỉ đổi độ gần, nhịp cú pháp hay cường độ cảm giác; bài duy trì không cần bịa thêm biến cố.
   3. Đọc cả cụm và nối sang hook: câu nào chỉ chuyển tin thì nén, để chỗ cho điều không nói hết. Nếu câu nói thẳng hoặc cử chỉ đời thường đã làm đúng việc, giữ nguyên. Không ép mọi đoạn lặp cùng một biểu tượng, thêm ẩn dụ hoặc cân số tiếng.
-- **Detail Budget — Chức năng thắng số lượng (Function > Quantity):**
-  - Chi tiết đời thường chỉ có giá trị khi: (1) thúc đẩy mối quan hệ/hoàn cảnh; (2) gánh sức nặng cảm xúc; hoặc (3) dẫn tới/quay lại payoff.
-  - Không áp quota số lượng cứng; nếu nhiều đạo cụ cùng làm một chức năng (như liệt kê nhiều vật dụng để chứng minh một trạng thái), chỉ giữ lại chi tiết đắt giá nhất, nén hoặc lược bỏ phần còn lại.
+- **ASSOCIATION-CARRIER:** Khi ảnh rời nhau, giữ cầu nối bằng quan hệ, âm thanh, cú pháp hoặc một dấu hiệu trở lại có đổi nghĩa; không chỉ thay danh từ.
+- **AGENCY-BALANCE / SCENERY-LOCK:** Nếu độc thoại làm mất người đối diện, thử lời gọi/cử chỉ; nếu ngoại cảnh che mất người đang cảm, thử một điểm nhìn hoặc phản ứng của người đó. Không dùng quota chủ ngữ và không mở lại Tứ khi vấn đề chỉ ở câu.
 - **Khử trùng lặp ngữ nghĩa (Semantic Redundancy giữa các đoạn):** Kiểm tra xem câu chốt Verse có làm trùng chức năng với câu mở Chorus hay không (ví dụ: Verse kết bằng *"mọi thứ trôi đi như một buổi sáng bình thường"*, Chorus lại nói *"nhà mình chẳng thiếu thứ gì"*). Giữ câu mạnh hơn, cụ thể hóa hoặc bỏ câu tổng kết ở Verse.
 
 ---
@@ -202,65 +194,9 @@ Natural Vietnamese không có nghĩa là chép nguyên văn lời nói chuyện 
 
 ---
 
-### CHI TIẾT QUAN HỆ LÃNG MẠN ≠ CHI TIẾT GIA DỤNG (ROMANTIC VS HOUSEHOLD)
+### CHI TIẾT QUAN HỆ: hợp vai chưa chắc hợp câu hát
 
-Trong ca khúc tình yêu, chi tiết về mối quan hệ giữa hai người luôn có giá trị cao hơn việc kiểm kê đồ vật môi trường xung quanh. Kỹ năng áp dụng nguyên tắc: **FUNCTION > then LYRIC / REGISTER FIT**.
-
-> *"Chi tiết có ý nghĩa không đồng nghĩa với chi tiết đáng được hát nguyên xi ở bề mặt ca từ (Functional ≠ Automatically Lyric-Worthy)."*
-
-- **Chi tiết quan hệ giàu sức nặng (Ưu tiên):**
-  - Một cách gọi riêng biệt chỉ hai người dùng;
-  - Một câu nói dở dang nhưng người kia nghe ra hết;
-  - Một thói quen/nghi thức nhỏ được lặp đi lặp lại;
-  - Một khoảng lặng có ý nghĩa;
-  - Một sự mong đợi không cần nói thành lời;
-  - Cách người kể tự thay đổi bản thân khi ở cạnh người kia.
-- **Chi tiết gia dụng / đồ vật đời thường (Material Lyric-Fit):**
-  - Các vật dụng đời sống (*chìa khóa, áo hong, cốc nước, chiếc dép, căn phòng, chiếc xe...*) **không bị cấm đoán (không có blacklist vật thể)**. Chúng hoàn toàn có quyền đứng nguyên xi ở dạng cụ thể khi là tựa đề bài hát (title carrier), motif biểu tượng xuyên suốt (concept/hook), hoặc phù hợp với ngữ vực tự sự mộc mạc/thân mật (acoustic singer-songwriter).
-  - Tuy nhiên, trong tình ca nhạc trẻ / V-Pop nói chung, việc đưa nguyên xi một hành vi giao dịch hoặc chi tiết sinh hoạt thô (*"Em trả anh chìa khóa căn nhà"*) dễ biến câu hát thành biên bản tường thuật văn xuôi.
-  - Chuỗi kiểm kê gia dụng (household inventory: dắt xe, mở khóa, quạt quay, dép lê...) chỉ làm nền neo hiện thực; tuyệt đối không để liệt kê đạo cụ chiếm lĩnh trọng tâm cảm xúc.
-- **Hành vi dễ thương không thay thế cho tình yêu:** Biệt danh đùa hay cử chỉ sitcom chỉ có giá trị khi bộc lộ một sự thật cảm xúc lớn hơn.
-
-- **Bài test tính phù hợp ca từ của vật liệu (Material Lyric-Fit Test):**
-  1. *Chi tiết/vật thể có mang chức năng cảm xúc hoặc quan hệ thực sự không?*
-     - **KHÔNG:** Lược bỏ hoặc nén lại (CUT / COMPRESS) để chống liệt kê đạo cụ.
-     - **CÓ:** Chuyển sang bước 2.
-  2. *Dạng bề mặt nguyên xi có tự nhiên, giàu tính nhạc và xứng đáng đứng trong câu hát ở ngữ vực bài hát này không?*
-     - **CÓ:** Giữ nguyên (KEEP — vừa có chức năng vừa hợp ca từ).
-     - **KHÔNG (quá thô / sinh hoạt vụn vặt / giao dịch hành chính):** **GIỮ CHỨC NĂNG, NÂNG CẤP BIỂU ĐẠT** (Preserve the function, elevate the expression).
-
-- **Chuyển hóa vật thể thô sang câu hát (Raw Object → Lyric Transformation):**
-  Khi một vật thể có chức năng cảm xúc nhưng thô ở dạng bề mặt (`FUNCTIONAL ≠ BEST CARRIER`), tránh thói quen vội vã làm thơ hóa hay nhân hóa đồ vật. Thực hiện theo thứ tự ưu tiên:
-  1. *Xác định chính xác chức năng cảm xúc / quan hệ cốt lõi* (sự chia tay, khoảng trống vắng, thói quen cũ...);
-  2. *Kiểm tra tính tất yếu:* Vật thể hoặc thao tác cơ học này có thực sự không thể thay thế trong câu chuyện không?
-  3. *Nếu KHÔNG tất yếu:* **BỎ HẲN bề mặt đồ vật / thao tác**, diễn đạt sự thật quan hệ bằng ngôn ngữ trực diện hoặc cấu trúc tu từ (tương phản, thú nhận, lời gọi...);
-  4. *Nếu hình tượng đồ vật thực sự gánh concept:* Mới thử nghiệm chuyển hóa nhẹ nhàng bằng trạng thái không gian hoặc hoán dụ (ví dụ: từ *"Em trả anh chìa khóa căn nhà"* $\rightarrow$ *"Căn nhà từ đó thôi chờ em"*, hoặc *"Căn phòng vẫn giữ một khoảng quen"*);
-  5. *Nếu chuyển hóa nghe gượng gạo hoặc làm dáng thơ:* Trở về ngôn ngữ cảm xúc trực diện (*"Anh vẫn chưa quen những ngày thiếu em"*).
-  - **Quy tắc vàng:** `DIRECT EMOTION > FORCED PERSONIFICATION` (Phát ngôn trực diện, chân thật luôn vượt trội hơn một phép nhân hóa ép uổng hay thi vị hóa vụng về).
-
-- **Nhân hóa là công cụ, không phải luật bắt buộc (Tool, Not a Rule):**
-  - Nhân hóa chỉ có giá trị khi nén hành động thực tế thành nghĩa cảm xúc, tự nhiên trong tiếng Việt và không phô trương kỹ thuật.
-  - Không loại bỏ nhân hóa chỉ vì phi thực tế (*Impossible / Non-literal ≠ Automatically Bad*). Chỉ tinh lọc khi agency được gán cho vật thể không được concept, register hoặc cảm xúc nâng đỡ, hoặc khiến thủ pháp nổi hơn cảm xúc (*writerly* — ví dụ: *"Chiếc chìa khóa khóc trong lòng bàn tay anh"* khi đặt trong ngữ cảnh pop đời thường tự nhiên).
-  - Định hướng: `LIGHT PERSONIFICATION > RAW UTILITARIAN REPORT` (chỉ khi tự nhiên và giàu tính nhạc hơn); nếu không: `DIRECT EMOTION > FORCED PERSONIFICATION`.
-
-- **Thao tác vi mô đời thường & Tả thực giao diện (Procedural Micro-Action & UI Literalism):**
-  - **Nguyên tắc cốt lõi:** `FUNCTIONAL MICRO-ACTION ≠ AUTOMATICALLY LYRIC-WORTHY` (Hành vi có ý nghĩa không đồng nghĩa với việc đáng được miêu tả nguyên xi thao tác cơ học ở bề mặt ca từ).
-  - Tránh để người nghe mải hình dung **cách thức vận hành đồ vật / ứng dụng / dịch vụ** hơn là cảm nhận **sự thật cảm xúc và khoảng trống quan hệ**:
-    - *Thao tác dịch vụ / giao dịch:* *"Miệng suýt gọi hai phần ăn như mọi bận"* $\rightarrow$ chức năng cảm xúc là *thói quen vô thức vẫn sống như thể có hai người*, nhưng bề mặt lại nặng về thủ tục gọi đồ ăn;
-    - *Thao tác giao diện / thiết bị số:* *"Nhìn màn hình vừa sáng lên một thông báo"* $\rightarrow$ chức năng cảm xúc là *sự thảng thốt mong chờ / hy vọng hụt*, nhưng bề mặt lại đóng khung vào cơ chế hiển thị của thiết bị.
-  - **Bài test phản xạ cảm xúc (Emotional Reflex Test):**
-    - Đặt câu hỏi: *"Nếu lược bỏ thao tác vận hành cơ học, phản xạ cảm xúc hoặc sự thật quan hệ nào còn lại?"*
-    - Nếu bản thân thao tác là sự kiện kịch tính / concept cốt lõi bài hát (Ví dụ: bài *"Tin Nhắn Cuối"* với hành vi xóa dòng chữ trước khi bấm gửi; hoặc hành vi đặt chìa khóa xuống bàn làm bước ngoặt chia ly) $\rightarrow$ **KEEP** hành động cụ thể.
-    - Nếu thao tác chỉ là phương tiện chở thói quen tiềm thức $\rightarrow$ **Bảo toàn phản xạ cảm xúc, tinh giản thao tác cơ học** (tập trung vào sự ngập ngừng, thói quen đi đôi, hoặc cảm giác hụt hẫng).
-  - **Phân biệt: Cử chỉ con người ≠ Thao tác cơ học (Human Gesture > Operational Detail):**
-    - Tuyệt đối không cấm đoán hành động đời thực. Các cử chỉ quan hệ giàu tính người (*quay sang định gọi tên ai, ngập ngừng trước cửa, bước hụt sang bên cạnh, với tay tìm khoảng trống...*) là chất liệu ca từ tuyệt vời.
-    - Chỉ tinh lọc khi chi tiết giao diện/thao tác (kéo thanh thông báo, chọn số lượng, bấm gửi, quẹt thẻ...) chiếm lĩnh câu hát và làm giảm độ rung động của ca từ.
-  - **Kỹ thuật số & Giao dịch không bị cấm (No UI/Action Blacklist):** Tin nhắn, màn hình, cuộc gọi, đặt vé, trả chìa khóa... hoàn toàn hợp lệ khi là trung tâm của Tứ/Concept hoặc thuộc ngữ vực tự sự mộc mạc (acoustic/indie diary-song).
-
-- **Thứ tự ưu tiên ca từ tình ca nhạc trẻ:**
-  $$\text{Emotional Truth} > \text{Relationship Truth} > \text{Rhetorical Shape} > \text{Human Gesture} > \text{Image / Object} > \text{Procedural Detail}$$
-
----
+Áp dụng mục IMAGE / STATEMENT BALANCE ở trên. Nếu một vật hoặc thao tác có chức năng nhưng dạng nguyên xi kéo tai người nghe sang thủ tục, giữ ý mà đổi cách nói. Một lượt trả chìa khóa có thể là bước ngoặt thật thì giữ; nếu chỉ để báo việc đã xong, thử bằng một câu về khoảng trống của quan hệ. Tương tự, màn hình hay tin nhắn không phải từ cấm; đừng mô tả giao diện nếu thứ cần nghe là sự ngập ngừng của nhân vật. Ưu tiên lời nói thẳng hơn nhân hóa gượng, nhưng không triệt tiêu phép liên tưởng tự nhiên.
 
 ### ANTI-CHEESINESS VS. EMOTIONAL PRECISION (Chống sến sáo bằng độ chính xác cảm xúc)
 
