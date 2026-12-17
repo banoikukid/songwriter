@@ -76,13 +76,13 @@ Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ ho
 ## 6. Chẩn đoán hậu kỳ & Quy trình Kiểm duyệt 2 Cổng (Post-Draft Release Pipeline)
 
 Chỉ mở công cụ chuyên sâu khi bản nháp bộc lộ triệu chứng cấn; chẩn đúng tầng lỗi và tải đúng tài liệu tham chiếu chủ sở hữu (Canonical Owner):
-- Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md` & `references/lyric-quality-review.md`
+- Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md`; chỉ nạp reviewer khi được yêu cầu đánh giá hoặc chạy Cổng 1.
 - Tiếng Việt / ngữ âm / vần / miệng hát $\rightarrow$ `references/vietnamese-line-and-sound.md`
 - Âm nhạc / giai điệu / demo $\rightarrow$ `references/music-sketch-and-demo.md`
 - Đóng gói Suno / sản xuất $\rightarrow$ `references/suno-production.md`
 
 ### Quy trình Kiểm Duyệt Xuất Bản 2 Cổng (Two-Gate Release Pipeline):
-Trước khi tự cấp `LYRIC READINESS PASS` hoặc `SUNO PROTOTYPE-READY` cho ca từ mới sáng tác hoặc biên tập sâu, tác phẩm phải đi qua hai cổng độc lập (không đưa vào Writer-pass):
+Chỉ chạy kiểm tra xuất bản sau bản nháp, không đưa vào Writer-pass. Với lời mới hoặc biên tập sâu để handoff Suno: chạy Cổng 1 rồi Cổng 2; chỉ khi cả hai PASS mới xuất gói prototype-ready. Nếu sửa nội dung sau khi kiểm tra, xác nhận lại các kết quả bị ảnh hưởng trên bản lời mới nhất.
 
 ```text
 BẢN NHÁP (Draft)
@@ -94,11 +94,14 @@ CỔNG 2: Scope A Sound Gate (references/vietnamese-line-and-sound.md) ──[FA
 SUNO PROTOTYPE-READY (references/suno-production.md)
 ```
 
+**Chỉ đóng gói lời có sẵn do người dùng cung cấp:** giữ nguyên từng dòng và dấu câu; không tự sửa, không chạy hai cổng. Có thể trình bày yêu cầu kỹ thuật ngoài ca từ và cảnh báo riêng nếu cần. Gói này không được gắn nhãn đã kiểm định. Không gửi sang Suno hoặc render chỉ vì đã soạn gói.
+
 ## 7. Trạng thái Handoff & UX
 
 - `[LYRIC DRAFT]` — Chưa qua Release Falsification hoặc Scope A.
 - `[LYRIC READY]` — Đã qua Cổng 1 (Lyric Readiness PASS), chưa qua Cổng 2.
 - `[SUNO PROTOTYPE-READY]` — Đã qua Cổng 1 và Cổng 2 (Scope A PASS); music-fit UNKNOWN.
+- `[USER-SUPPLIED LYRICS — Suno packaged; internal gates bypassed]` — Chỉ đóng gói nguyên văn, chưa kiểm định.
 - `[PROSODY PASS]` — Scope B (sau demo âm nhạc).
 - `[PRODUCTION CANDIDATE]` — Sau Scope B, performance và feedback.
 
@@ -116,17 +119,17 @@ SUNO PROTOTYPE-READY (references/suno-production.md)
 
 > [!IMPORTANT]
 > **Nguyên tắc điều hướng Runtime:**
-> - Chỉ nạp tài liệu tham chiếu khi người dùng yêu cầu năng lực chuyên sâu hoặc xuất hiện triệu chứng cấn thực tế. Với sáng tác mở/đơn giản thông thường, **không nạp bất kỳ tài liệu tham chiếu WRITE chuyên biệt nào là hoàn toàn chuẩn mực (zero specialized WRITE references is valid)**.
+> - Chỉ nạp tài liệu tham chiếu khi người dùng yêu cầu năng lực chuyên sâu hoặc xuất hiện triệu chứng cấn thực tế. Với sáng tác mở/đơn giản thông thường, không nạp tài liệu tham chiếu WRITE. Với tác vụ chuyên sâu, tra mục hoặc tiêu đề được chỉ định trước; chỉ mở rộng khi vấn đề thực tế cần thêm ngữ cảnh.
 > - **AUDIT là lane riêng (opt-in / failure-driven):** Mặc định chỉ bật khi người dùng yêu cầu review/audit hoặc có failure artifact. **Ngoại lệ duy nhất:** Cổng 1 Release Falsification trong `references/lyric-quality-review.md` bắt buộc nạp sau khi viết xong bản nháp trước khi tự cấp `LYRIC READINESS PASS` hoặc `SUNO PROTOTYPE-READY`.
 > - Tuyệt đối không load `stage-validation-loop.md`, eval suites, historical audits hoặc `dominant-analysis.md` vào normal writer-pass hay release pass.
 
 | Lane | Nhu cầu chuyên sâu | Tài liệu tham chiếu |
 |---|---|---|
 | **WRITE — FAST** | Brief mở/đơn giản, sáng tác trọn bài thông thường từ hạt mầm sống | **SKILL.md built-in Fast Path** (mặc định không nạp tham chiếu ngoài) |
-| **WRITE — DEEP** | Concept phức tạp, cần dựng Trục tự sự, nhiều Tứ, kiến trúc liên tưởng chuyên sâu | `references/idea-and-structure.md` |
+| **WRITE — DEEP** | Concept phức tạp | `references/idea-and-structure.md`: §3 chọn Tứ, §4 liên tưởng, §6 hook/form, §7 Trục tự sự; chọn mục theo brief |
 | **WRITE** | Phổ thơ sang ca khúc | `references/poem-to-song.md` (+ `references/folk-prosody.md`) |
-| **LANGUAGE** | Tiếng Việt, ngữ âm, vần điệu, dấu thanh, thanh điệu ca từ | `references/vietnamese-line-and-sound.md` |
-| **REFINE** | Tinh lọc ca từ, nén nghĩa, điểm rơi, subtext, sonic craft | `references/lyric-refinement.md` |
+| **LANGUAGE** | Tiếng Việt, ngữ âm, vần điệu | `references/vietnamese-line-and-sound.md`: §3 câu chữ, §5 vần/điểm rơi và Scope A, §6 prosody |
+| **REFINE** | Tinh lọc ca từ | `references/lyric-refinement.md`: §3 nén nghĩa và hàm ý, §4 lựa chọn ngôn ngữ; đọc mục tương ứng với lỗi |
 | **MUSIC** | Giai điệu, hòa âm, groove, demo mộc, feedback | `references/music-sketch-and-demo.md` |
 | **MUSIC** | Định tuyến ca từ theo thể loại âm nhạc | `references/genre-and-lyric-routing.md` |
 | **STYLE** | Vietnamese Style DNA (12 lanes nhạc Việt & soundscape) | `references/vietnamese-style-dna.md` |
@@ -136,7 +139,7 @@ SUNO PROTOTYPE-READY (references/suno-production.md)
 | **PRONUNCIATION** | Định hướng giọng hát (Vocal Realization) & vocal prosody | `references/vocal-realization.md` |
 | **SUNO** | Suno 3-block production, character budgets & ma trận lỗi | `references/suno-production.md` (Primary Owner của Suno production) |
 | **SUNO** | Suno Handoff & thẻ lệnh xuất | `references/suno-handoff.md` (Sidecar tùy chọn — không tự động nạp cùng) |
-| **AUDIT** *(Lane riêng)* | Reviewer độc lập (Evidence discipline, 6 lenses + music-fit) | `references/lyric-quality-review.md` |
+| **AUDIT** *(Lane riêng)* | Reviewer độc lập | `references/lyric-quality-review.md`: chỉ mục Release Falsification cho Cổng 1; các mục khác khi review theo yêu cầu |
 | **AUDIT** *(Lane riêng)* | Audit / failure tracing xuyên tầng | `references/stage-validation-loop.md` (Chỉ nạp khi audit failure/opt-in) |
 | **AUDIT** *(Lane riêng)* | Phân tích hợp âm, hòa thanh & trục cảm xúc | `references/dominant-analysis.md` (Analysis-only / không nạp khi viết) |
 | **AUDIT** *(Lane riêng)* | Bộ dữ liệu kiểm thử & hồi quy (Eval & Regression Suite) | `references/audit-and-evaluation.md` (Tier 3 - không nạp khi viết) |

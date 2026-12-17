@@ -63,8 +63,8 @@ Lyrics-first chưa có demo chỉ chạy được Scope A. Không tuyên bố `m
 
 Phân biệt trạng thái artifact:
 
-- `LYRIC DRAFT — Scope A chưa qua; music-fit UNKNOWN`: chưa đủ sạch để handoff.
-- `SUNO PROTOTYPE-READY — Scope A PASS; music-fit UNKNOWN`: đủ để thử gen; không phải xác nhận prosody âm nhạc.
+- `LYRIC DRAFT`: bản lời nháp chưa đủ điều kiện cấp nhãn prototype-ready.
+- `SUNO PROTOTYPE-READY — Lyric Readiness PASS & Scope A PASS; music-fit UNKNOWN`: đủ để thử prototype theo [quy trình hai cổng](../SKILL.md); không xác nhận prosody âm nhạc.
 - `PROSODY PASS — Scope B`: đã nghe melody-demo có lời và pass stress/phrase/breath/range.
 - `PRODUCTION CANDIDATE`: đã qua Scope B, performance và feedback gate.
 

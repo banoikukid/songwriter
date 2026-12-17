@@ -6,11 +6,10 @@
 
 > **Lưu ý kiến trúc quan trọng:**  
 > Khối định dạng `STYLE PROMPT` – `LYRICS BLOCK` – `CONTROLS / SETTINGS` chỉ là **hợp đồng định dạng xuất ra (Output Contract)** của **Suno Adapter**.  
-> Đây **tuyệt đối KHÔNG phải mô hình tư duy nội tại (internal cognitive model)** của người viết ca khúc. Quá trình sáng tác của Songwriter luôn bắt đầu từ:  
-> `Tứ → Central Intent → Hook → Image System → Form → Lyric`.  
+> Đây **tuyệt đối KHÔNG phải mô hình tư duy nội tại (internal cognitive model)** của người viết ca khúc. Điểm bắt đầu khi viết phụ thuộc brief và không bị adapter áp đặt; xem Fast Path trong `SKILL.md`.
 > Chỉ khi người dùng yêu cầu đóng gói sang Suno, Suno Adapter mới ánh xạ kết quả vào 3 khối này.
 
-> **HỢP ĐỒNG HANDOFF 2 CỔNG TRƯỚC KHI XUẤT 3-BLOCK (Two-Gate Handoff Contract):**
+> **HỢP ĐỒNG HANDOFF 2 CỔNG TRƯỚC KHI XUẤT 3-BLOCK (Two-Gate Handoff Contract):** theo [quy trình chính trong SKILL.md](../SKILL.md).
 > - Với ca từ do skill sáng tác mới hoặc biên tập sâu: bắt buộc hoàn thành tuần tự cả hai cổng kiểm duyệt độc lập:
 >   1. *Cổng 1 (Lyric Craft):* Đạt phán quyết `LYRIC READINESS PASS` qua quy trình Release Falsification tại `references/lyric-quality-review.md`.
 >   2. *Cổng 2 (Sound & Prosody):* Đạt phán quyết `Scope A PASS` tại `references/vietnamese-line-and-sound.md` (rà soát rủi ro phát âm mô tả được trên văn bản: biên phrase, hơi thở, và Hook Vocal Affordance).
@@ -197,7 +196,7 @@ TRIỆU CHỨNG (ví dụ: Ngân chữ cuối quá dài)
 ## 4. Quy Trình Vòng Lặp Sản Xuất (Production Loop)
 
 1. **Pass 1 — Prototype Test:**
-   - Handoff với nhãn `[SUNO PROTOTYPE-READY — Scope A PASS; music-fit UNKNOWN]`.
+   - Handoff với nhãn `[SUNO PROTOTYPE-READY — Lyric Readiness PASS & Scope A PASS; music-fit UNKNOWN]`.
    - Sinh $1 - 2$ biến thể để kiểm tra: (a) Giọng hát có đúng tính cách không; (b) Phát âm tiếng Việt có rõ dấu không; (c) Nhịp điệu và năng lượng có nâng đỡ ca từ không.
 2. **Pass 2 — Targeted Patching:**
    - Chỉ khi phát hiện lỗi lặp lại có bằng chứng qua quan sát thực tế (User report / Audio), áp dụng Targeted Patch ở Mục 3.

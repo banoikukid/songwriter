@@ -302,7 +302,7 @@ Không cần rhyme scheme cứng. Tuyệt đối không đổi nghĩa hay bẻ c
 
 ### SCOPE-A RELEASE GATE — trước handoff lyrics-first/Suno
 
-Scope A không chứng minh lời khớp một melody chưa tồn tại, nhưng phải loại lỗi thấy được ngay trên lyric sheet. Trước khi gắn `SUNO PROTOTYPE-READY`, làm một phrase-map cho từng section, ưu tiên Chorus, Pre-Chorus và các lượt dự kiến dùng lại melody. Ghi policy đã chọn: `REUSE`, `VARIATION` hoặc `NEW BEHAVIOR`.
+Scope A không chứng minh lời khớp một melody chưa tồn tại, nhưng phải loại lỗi thấy được ngay trên lyric sheet. Để chấm Cổng 2 của [quy trình handoff trong SKILL.md](../SKILL.md), làm một phrase-map cho từng section, ưu tiên Chorus, Pre-Chorus và các lượt dự kiến dùng lại melody. Ghi policy đã chọn: `REUSE`, `VARIATION` hoặc `NEW BEHAVIOR`.
 
 1. Đánh dấu biên phrase, điểm lấy hơi, cụm mang trọng âm nghĩa và điểm rơi dự kiến.
 2. So các dòng cùng vị trí theo policy. `REUSE` giữ biên phrase/hơi/slot nhấn tương thích; `VARIATION` phải nghe rõ chỗ co/kéo chủ ý; `NEW BEHAVIOR` không bị kéo về khung cũ chỉ để cân số. Cho phép đổi số âm tiết khi phrasing còn tự nhiên; flag chênh lệch khiến một lượt phải nhồi chữ, kéo sai từ hoặc đổi điểm lấy hơi ngoài policy.
@@ -314,7 +314,7 @@ Scope A không chứng minh lời khớp một melody chưa tồn tại, nhưng 
 
 Kết quả:
 
-- **PASS:** không còn lỗi Scope A mô tả được; được gắn `SUNO PROTOTYPE-READY — Scope A PASS; music-fit UNKNOWN`.
+- **PASS:** không còn lỗi Scope A mô tả được; ghi `Scope A PASS` cho Cổng 2. Không tự cấp `SUNO PROTOTYPE-READY`: tên trạng thái này còn đòi hỏi Cổng 1 PASS trên cùng bản lời.
 - **FAIL:** còn nhồi chữ, vấp, cadence/vần vô tình, terminal-repeat hoặc phrase-map xung đột; giữ nhãn lyric draft và rewrite.
 - **UNKNOWN:** tone–note, syllable–note, groove pocket, sustain thật, range, hook recall và music-fit cho tới khi có audio.
 

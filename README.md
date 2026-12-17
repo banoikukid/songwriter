@@ -49,9 +49,9 @@
  task đã đạt chuẩn]       bộc lộ sau bản nháp]     Suno prototype handoff]
         │                        │                        │
         ▼                        ▼                        ▼
-  DELIVER / STOP        Nạp primary Canonical    SCOPE-A RELEASE GATE
- (Không gọi diagnostic   Owner cần thiết:         (Kiểm tra phrasing, hơi thở,
-  không cần thiết)       - REFINE (Nén ca từ)     vần, mouth-feel trên lyric)
+  DELIVER / STOP        Nạp primary Canonical    CỔNG LỜI → SCOPE A
+ (Không gọi diagnostic   Owner cần thiết:         (Kiểm chất lượng lời,
+  không cần thiết)       - REFINE (Nén ca từ)     rồi kiểm nhịp/hơi trên lời)
                          - LANGUAGE/SOUND (Vần,           │
                            ngữ âm, từ vựng)               ▼
                          - IDEA (Tứ/Cốt gãy)      SUNO PRODUCTION HANDOFF
@@ -62,14 +62,14 @@
 
 ---
 
-## 📂 Cấu Trúc Thư Mục Repository (Pure Agent Skill — v1.4.0)
+## 📂 Cấu Trúc Thư Mục Repository (Pure Agent Skill — v1.5.0)
 
 ```
 songwriter/
 ├── LICENSE                                # Giấy phép mã nguồn mở MIT License
 ├── README.md                              # Giới thiệu tổng quan & hướng dẫn sử dụng
 ├── SKILL.md                               # Runtime Constitution, Fast/Deep Routing, 4 Phanh Writer, Micro-Rewrite, Điều hướng Chẩn đoán & Điều kiện dừng
-├── MANIFEST.md                            # Danh mục tài liệu tham chiếu & version registry (v1.4.0 Stable)
+├── MANIFEST.md                            # Danh mục tài liệu tham chiếu & version registry (v1.5.0 Stable)
 ├── agents/
 │   └── openai.yaml                        # Cấu hình interface agent
 └── references/                            # 36 tệp tri thức chuyên sâu (Phân tầng 3-Tier)
@@ -110,8 +110,11 @@ songwriter/
 
 ## 🏷️ Quy Chuẩn Nhãn Trạng Thái (Status Tags)
 
-- `[SUNO PROTOTYPE-READY — Scope A PASS; music-fit UNKNOWN]`: Bản lời đã qua kiểm định Scope A (lyrics-first verification) về phrasing, điểm lấy hơi, cadence/rhyme và các rủi ro mouth-feel nhìn thấy trên lyric sheet, đủ sạch để thử nghiệm prototype trên Suno AI; trạng thái này **không yêu cầu** ROUGH-LYRIC SEMANTIC GATE, **không chứng minh** melody/prosody/music-fit thực tế, và duy trì `music-fit UNKNOWN` cho đến khi có audio/melody kiểm chứng.
-- `[LYRIC DRAFT — Scope A chưa qua; music-fit UNKNOWN]`: Bản nháp đang trong quá trình hiệu chỉnh, cần sửa ở tầng chỉ định trước khi demo.
+Nguồn chuẩn: [quy trình và nhãn trong SKILL.md](SKILL.md).
+
+- `[SUNO PROTOTYPE-READY]`: Chỉ dùng với lời mới hoặc biên tập sâu sau **Cổng 1 Lyric Readiness PASS + Cổng 2 Scope A PASS**. `music-fit UNKNOWN` cho đến khi có audio/melody để kiểm chứng.
+- `[USER-SUPPLIED LYRICS — Suno packaged; internal gates bypassed]`: Chỉ đóng gói lời người dùng cung cấp; giữ nguyên lời và không tuyên bố đã kiểm định.
+- `[LYRIC DRAFT]`: Bản nháp, chưa đủ điều kiện prototype-ready.
 
 ---
 

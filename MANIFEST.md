@@ -8,10 +8,10 @@
 
 ```yaml
 skill: songwriting-min
-version: 1.4.0
+version: 1.5.0
 release_date: 2026-08-11
 last_updated: 2026-09-24
-purpose: "Writer-First Vietnamese Songwriting Skill with Fast/Deep adaptive routing, 4 canonical Writer Brakes, symptom-triggered domain diagnostics, Reviewer sidecar, Suno production ownership, and isolated audit/evaluation lanes (v1.4.0 Stable)"
+purpose: "Writer-First Vietnamese Songwriting Skill with Fast/Deep adaptive routing, 4 canonical Writer Brakes, symptom-triggered domain diagnostics, Reviewer sidecar, Suno production ownership, and isolated audit/evaluation lanes (v1.5.0 Stable)"
 repository: "https://github.com/banoikukid/songwriter"
 source_canonical: "https://github.com/banoikukid/songwriter"
 upstream_lineage: "TearusVN/songwriting-studio/plugins/songwriting-studio/skills/songwriting-min (Internal Origin)"
@@ -25,7 +25,7 @@ upstream_lineage: "TearusVN/songwriting-studio/plugins/songwriting-studio/skills
 | :--- | :--- | :--- |
 | `LICENSE` | Giấy phép mã nguồn mở MIT License | ✅ Active |
 | `README.md` | Giới thiệu tổng quan & hướng dẫn nạp vào Agent | ✅ Active |
-| `SKILL.md` | Hiến pháp sáng tác cốt lõi (Return to Roots), 4 Phanh Writer, Flow khám phá thích nghi & Điều kiện dừng (v1.4.0) | ✅ Active |
+| `SKILL.md` | Hiến pháp sáng tác cốt lõi (Return to Roots), 4 Phanh Writer, Flow khám phá thích nghi & Điều kiện dừng (v1.5.0) | ✅ Active |
 | `MANIFEST.md` | Bảng kê khai tài nguyên và phiên bản | ✅ Active |
 | `agents/openai.yaml` | Cấu hình interface cho agent | ✅ Active |
 
