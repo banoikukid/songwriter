@@ -6,18 +6,10 @@
 
 > **Lưu ý kiến trúc quan trọng:**  
 > Khối định dạng `STYLE PROMPT` – `LYRICS BLOCK` – `CONTROLS / SETTINGS` chỉ là **hợp đồng định dạng xuất ra (Output Contract)** của **Suno Adapter**.  
-> Đây **tuyệt đối KHÔNG phải mô hình tư duy nội tại (internal cognitive model)** của người viết ca khúc. Quá trình sáng tác của Songwriter luôn bắt đầu từ:  
-> `Tứ → Central Intent → Hook → Image System → Form → Lyric`.  
+> Đây **tuyệt đối KHÔNG phải mô hình tư duy nội tại (internal cognitive model)** của người viết ca khúc. Điểm bắt đầu khi viết phụ thuộc brief và không bị adapter áp đặt; xem Fast Path trong `SKILL.md`.
 > Chỉ khi người dùng yêu cầu đóng gói sang Suno, Suno Adapter mới ánh xạ kết quả vào 3 khối này.
 
-> **HỢP ĐỒNG HANDOFF 2 CỔNG TRƯỚC KHI XUẤT 3-BLOCK (Two-Gate Handoff Contract):**
-> - Với ca từ do skill sáng tác mới hoặc biên tập sâu: bắt buộc hoàn thành tuần tự cả hai cổng kiểm duyệt độc lập:
->   1. *Cổng 1 (Lyric Craft):* Đạt phán quyết `LYRIC READINESS PASS` qua quy trình Release Falsification tại `references/lyric-quality-review.md`.
->   2. *Cổng 2 (Sound & Prosody):* Đạt phán quyết `Scope A PASS` tại `references/vietnamese-line-and-sound.md` (rà soát rủi ro phát âm mô tả được trên văn bản: biên phrase, hơi thở, và Hook Vocal Affordance).
->   Chỉ khi **cả hai cổng cùng PASS**, Suno Adapter mới đóng gói trọn vẹn sang 3-block và gắn nhãn `SUNO PROTOTYPE-READY — Lyric Readiness PASS & Scope A PASS; music-fit UNKNOWN`.
-> - Tuyệt đối không khẳng định về độ cộng hưởng, vang ngân hay khớp giai điệu thực tế khi chưa có audio/melody (`actual music-fit UNKNOWN`).
-> - Với ca từ do người dùng cung cấp sẵn chỉ để đóng gói sang Suno: không tự ý viết lại (no silent rewrite) hay ép qua các cổng thẩm định nội bộ; xuất 3-block trực tiếp theo yêu cầu và gắn trạng thái `USER-SUPPLIED LYRICS — Suno packaged; internal gates bypassed`. Trạng thái này xác lập nguyên tắc **PACKAGED ≠ VALIDATED** (tuyệt đối không hàm ý Lyric Readiness PASS, Scope A PASS hay music-fit PASS). Nếu phát hiện rủi ro hiển hiện trên bản lời (như quá tải phân đoạn, phát âm ngoại lai chưa rõ, hoặc định dạng có nguy cơ metatag bleed), adapter được phép cảnh báo ngắn gọn (`WARN`) mà không tự ý sửa lời của người dùng.
-> - Suno Adapter không tự định nghĩa hay lặp lại các bộ kiểm tra ca từ/ngữ âm; vai trò là thực thi nghiêm ngặt hợp đồng handoff 2 cổng.
+> Áp dụng [quy trình hai cổng trong SKILL.md](../SKILL.md). Việc gắn nhãn và điều kiện giữ nguyên khối lời thuộc SKILL; ở đây chỉ định dạng artifact. Với đóng gói nguyên văn, đặt mọi tag, lượt lặp đề xuất, cue và cảnh báo ngoài khối lời. Với lời mới hoặc đã sửa, chuẩn bị đủ lượt lặp/cue trước khi kiểm bản sẽ đem đi; không sửa lời sau khi chấm mà vẫn giữ PASS.
 
 ---
 
@@ -42,10 +34,10 @@
 - **Section Tags chuẩn:** `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Outro]`.
 - **Combined-bracket cues (Tối giản):** Có thể kèm định hướng biểu diễn ngắn gọn ở đầu section: `[Chorus: Soaring vocal, full band entrance]` hoặc `[Verse 1: Soft acoustic fingerpicking]`.
 - **Cảnh báo Metatag Bleed:** Không chèn cues dày đặc giữa các dòng thơ; Suno có thể hiểu nhầm và hát luôn cả tag vào ca từ.
-- **Viết đủ các lượt lặp:** Viết trọn vẹn mọi lần xuất hiện của Chorus, không dùng ghi chú `"Lặp lại Chorus 2 lần"`.
+- **Bản lời mới/đã sửa: viết đủ các lượt lặp:** Viết trọn vẹn mọi lần xuất hiện của Chorus, không dùng ghi chú `"Lặp lại Chorus 2 lần"`.
 
 ### Khối 3: CONTROL PARAMETERS
-- **Model Profile & Selection:** Sử dụng model production hiện hành (`v6` flagship / default production model) làm mặc định về tính biểu cảm, linh hoạt và độ kiểm soát; dùng `v6-wild` khi muốn thể nghiệm âm thanh và lai tạo phong cách (genre-blending); dùng `v6-mini` khi cần lặp nhanh prototype.
+- **Model Profile & Selection:** Tra bảng theo gói ngay dưới. Chưa biết gói hoặc chưa xác nhận model khả dụng thì ghi lựa chọn có điều kiện, không mặc định gói trả phí.
 - **Vocal Controls & Platform Capabilities:**
   - `Vocal Gender`: Chọn Male / Female toggle trong Advanced Options ở Custom Mode (thay vì chỉ trông chờ vào Style prompt).
   - `VOICE_PROFILE` (Voices / Personas): Lớp cá nhân hóa giọng hát (Voice Personalization) giúp giữ màu giọng và âm sắc nhất quán giữa các bài/lần gen.
@@ -59,18 +51,17 @@
 
 Để phân định rạch ròi giữa **giới hạn kỹ thuật của nền tảng (Platform Limits)** và **kinh nghiệm tối ưu nội bộ (Recommended Heuristics)**:
 
-```yaml
-platform: suno
-model_profile:
-  family: current
-  preferred: "v6"                # Current flagship / default production model
-  experimental: "v6-wild"        # Cho phép unexpected choices, genre-blending, thử nghiệm âm thanh
-  fast_iteration: "v6-mini"      # Model nhẹ, nhanh cho prototype
-  voice_profiles: "supported"    # Tách biệt: Voices / Personas (cá nhân hóa âm sắc giọng hát)
-  custom_models: "supported"     # Tách biệt: Custom Models (model riêng tạo từ tracks)
-  remaster: "supported"          # Tái xử lý âm thanh giữ cấu trúc/lời để nâng clarity & mix
-  verify_official_docs: true     # Luôn đối chiếu tài liệu và giao diện thực tế tại thời điểm chạy
+**Model theo gói** — đối chiếu [Suno Help](https://help.suno.com/en/articles/13924737) ngày 2026-12-17:
 
+| Gói đã biết | Gợi ý theo nhu cầu |
+|---|---|
+| Free | `v6-mini` |
+| Pro, Premier hoặc Platinum | `v6.1` để thử bản chính; `v6.1-wild` để khám phá; `v6-mini` để thử nhanh. Dùng `v6`/`v6-wild` khi người dùng chọn hoặc cần tái hiện bản cũ. |
+| Không rõ | Kiểm danh sách model trong Create hoặc ghi lựa chọn có điều kiện; không hứa một lựa chọn trả phí dùng được. |
+
+Tính năng và hạn mức có thể đổi; kiểm tài liệu chính thức hoặc giao diện trước khi khẳng định. Voices, Personas, Custom Models và Remaster không phải tên model trong bảng; chỉ đề xuất khi gói/giao diện hỗ trợ.
+
+```yaml
 budget_policy:
   style_prompt:
     platform_limit:
@@ -88,7 +79,7 @@ budget_policy:
     recommended_budget:
       value: 1200-2500 ký tự
       type: INTERNAL_HEURISTIC   # Độ dài tiêu chuẩn cho ca khúc hoàn chỉnh có đầy đủ section lặp
-      guideline: "Viết đầy đủ các section lặp; đảm bảo tính toàn vẹn của cấu trúc bài."
+      guideline: "Chỉ đề xuất đủ lượt lặp ở lời mới/đã sửa; không đổi khối lời nguyên văn."
 
   section_cue:
     platform_limit:
@@ -197,7 +188,7 @@ TRIỆU CHỨNG (ví dụ: Ngân chữ cuối quá dài)
 ## 4. Quy Trình Vòng Lặp Sản Xuất (Production Loop)
 
 1. **Pass 1 — Prototype Test:**
-   - Handoff với nhãn `[SUNO PROTOTYPE-READY — Scope A PASS; music-fit UNKNOWN]`.
+   - Handoff với nhãn `[SUNO PROTOTYPE-READY — Lyric Readiness PASS & Scope A PASS; music-fit UNKNOWN]`.
    - Sinh $1 - 2$ biến thể để kiểm tra: (a) Giọng hát có đúng tính cách không; (b) Phát âm tiếng Việt có rõ dấu không; (c) Nhịp điệu và năng lượng có nâng đỡ ca từ không.
 2. **Pass 2 — Targeted Patching:**
    - Chỉ khi phát hiện lỗi lặp lại có bằng chứng qua quan sát thực tế (User report / Audio), áp dụng Targeted Patch ở Mục 3.

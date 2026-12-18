@@ -18,23 +18,23 @@
 
 ```text
 CREATIVE BRAIN (Tứ, Cốt, Hook, Cảm xúc) → WRITER (Viết rough pass mạch lạc, tự nhiên)
-                                               ↓ (Chỉ kích hoạt khi có yêu cầu audit/review)
+                                               ↓ (Khi có review hoặc chạy Cổng 1)
                                       [SIDECAR] REVIEWER (Soi triệu chứng, phân loại, điều hướng)
 ```
 
-- **Reviewer là một Sidecar (Không nằm trên đường đi mặc định):** Reviewer chỉ được kích hoạt khi: (1) người dùng yêu cầu đánh giá, thẩm định hoặc phản biện (Audit / Critique / QA); hoặc (2) chạy formal audit trước release candidate. Tuyệt đối không tự động chèn vào giữa flow viết thông thường gây ức chế sáng tạo.
+- **Reviewer là một Sidecar (Không nằm trên đường đi mặc định):** Reviewer chỉ được kích hoạt khi: (1) người dùng yêu cầu đánh giá, thẩm định hoặc phản biện (Audit / Critique / QA); hoặc (2) chạy Cổng 1 theo SKILL (gồm handoff lời mới/đã sửa) hoặc formal audit trước release candidate. Tuyệt đối không tự động chèn vào giữa flow viết thông thường gây ức chế sáng tạo.
 - **Không ngắt lời Writer:** Reviewer chỉ vào cuộc sau khi bản nháp hoặc section đã được viết trọn vẹn; định vị chính xác vị trí lỗi, không xóa bài để viết lại theo gu cá nhân.
 - **Kích hoạt tối thiểu & Quy tắc dừng (Stop After 1–2 Issues):**
   - Reviewer **không tự động quét toàn bộ** các lăng kính hay checklist.
   - Reviewer: (1) soi xét artifact; (2) nhận diện triệu chứng có bằng chứng rõ nhất; (3) báo cáo tối đa **1–2 vấn đề ưu tiên cao nhất** theo mặc định; (4) điều hướng về canonical owner; (5) **DỪNG**.
-  - Không bới thêm lỗi vụn vặt để làm dày bản review. Khi `CRITICAL = 0` và không có vấn đề `SUGGESTED` đáng kể: **kết luận PASS & STOP ngay lập tức**. Tuyệt đối không tự tạo việc ở nhóm OPTIONAL.
+  - Không bới lỗi vụn vặt. Khi không có vấn đề đáng kể: giữ nguyên và dừng; ở review thường chỉ nói không thấy lỗi đáng sửa, không cấp nhãn xuất bản. Từ đệm, câu chiêm nghiệm hoặc lựa chọn gu không tự tạo finding; chỉ báo khi chỉ được nó làm yếu việc của đoạn.
 - **Kỷ luật bằng chứng âm thanh (Audio Evidence Discipline):**
   - Khi **chưa có audio thực tế / render**: Reviewer chỉ được nhận định rủi ro (`RISK`, `LIKELY`, `UNVERIFIED`); tuyệt đối không khẳng định *"độ ngân tự nhiên"*, *"điểm rơi vang"*, hay stress mismatch từ văn bản trần.
 - **Ngôn ngữ thẩm định khách quan (Evidence-Aware, Not Self-Congratulatory):**
   - Không dùng từ tự khen vô căn cứ (*“hoàn hảo”*, *“tuyệt đối tự nhiên”*). Diễn đạt đúng thực tế bằng chứng: *“Không thấy lỗi đáng kể ở mức lyric-only...”*, *“Có risk nhẹ ở...”*, *“Chưa thể xác nhận điểm rơi nếu chưa có audio...”*.
 - **Phân loại theo 3 cấp độ nghiêm trọng (Severity Classification):**
   - `CRITICAL`: Lỗi sinh tử bắt buộc sửa (Provenance Breach, Forced Rhyme Harm, hoặc Escalated Thesis Line phá vỡ section job).
-  - `SUGGESTED`: Khuyến nghị nâng cấp (Thesis line mặc định, văn xuôi giải thích, camera sweep, dồn đạo cụ, sáo mòn, điểm rơi yếu...).
+  - `SUGGESTED`: Khuyến nghị nâng cấp khi có bằng chứng cụ thể (lời giảng lấn mạch, camera sweep, điểm rơi yếu...). Không hạ cấp một câu chỉ vì nó trực diện hay chiêm nghiệm.
   - `OPTIONAL`: Lựa chọn trau chuốt thêm chỉ khi người dùng chủ động yêu cầu (tuyệt đối không tự động tạo việc khi không được yêu cầu).
 
 ---
@@ -72,13 +72,13 @@ Reviewer nhận diện và báo cáo; việc sửa chi tiết thuộc thẩm quy
 
 ### Chế Độ Phản Biện Xuất Bản (Release Falsification Mode)
 
-- **Kích hoạt:** Kích hoạt khi chạy formal audit trước release candidate hoặc chuẩn bị handoff ca từ mới/biên tập sâu sang đóng gói Suno. (Trong flow review/critique thông thường theo yêu cầu user, reviewer vẫn tuân thủ quy tắc dừng sau 1–2 vấn đề).
+- **Kích hoạt:** Kích hoạt khi chạy formal audit trước release candidate hoặc chuẩn bị handoff Suno cho bản ca từ do skill viết hoặc đã chỉnh, theo [SKILL](../SKILL.md). (Trong flow review/critique thông thường theo yêu cầu user, reviewer vẫn tuân thủ quy tắc dừng sau 1–2 vấn đề).
 - **Mục tiêu phản biện (Adversarial Objective):** Không tìm kiếm sự xác nhận (confirmation bias) để tự khen; mục tiêu là tích cực tìm kiếm bằng chứng nhằm **BÁC BỎ (falsify)** tính sẵn sàng release của bản nháp.
 - **4 bài test phản biện bắt buộc:**
   1. *Backstage Exposure Test:* Có dòng nào đọc to mô hình tâm lý hay cơ chế quan hệ không (kể cả thuyết minh bên ngoài hay **Analytical Self-Diagnosis ở ngôi thứ nhất**)? Cấm cho qua một cụm câu chỉ vì nó mang đại từ `anh/em`, giọng điệu tổn thương hay được gắn nhãn thú nhận (confession).
      - *Self-Diagnosis Strip Test:* Nếu gỡ bỏ đại từ xưng hô, sắc thái tổn thương và vỏ bọc thú nhận, cụm câu/đoạn có còn đọc giống một chuỗi tự chẩn đoán (`nguyên nhân → động cơ → phản xạ né tránh → dán nhãn lại → hậu quả`) không? Nếu CÓ, coi đó là bằng chứng Backstage Exposure.
-     - *Ngưỡng chặn (Blocking threshold):* Đánh FAIL Lyric Readiness khi chuỗi tự chẩn đoán chiếm lĩnh hoặc phá vỡ nhiệm vụ cốt lõi của một section (nhất là Bridge/Chorus). Một câu bộc bạch nguyên nhân đơn lẻ, tức thời (*"Anh tiếc vì đã để em chờ"*) không cấu thành lỗi chặn.
-  2. *Section Essay Test:* Có cả section (nhất là Chorus/Bridge) biến thành chuỗi mệnh đề phân tích, so sánh triết lý hoặc thuyết trình thay vì đẩy cảm xúc?
+     - *Ngưỡng chặn (Blocking threshold):* Đánh FAIL Lyric Readiness khi chuỗi tự chẩn đoán chiếm lĩnh hoặc phá vỡ nhiệm vụ cốt lõi của một section (nhất là Bridge/Chorus). Không đánh FAIL vì một chữ mở đầu, một câu nhận ra hoặc một lời bộc bạch có thể đứng được trong cảm xúc; muốn chặn phải chỉ ra chỗ mạch bị gãy.
+  2. *Section Essay / Scene Report Test:* Có cả section (nhất là Chorus/Bridge) chỉ thuyết trình hoặc đi lần lượt qua cảnh, đồ vật và thao tác thay cho chuyển động ca từ? Nếu bỏ/đổi các chi tiết mà giọng hát, quan hệ hoặc trường cảm xúc không đổi và lỗi làm hỏng nhiệm vụ của đoạn, chặn xuất bản và dẫn về mục IMAGE / STATEMENT BALANCE trong `lyric-refinement.md`. Không đánh trượt lời nói thẳng, cảnh cần cho tự sự, hay phong cảnh dày nhưng các hình ảnh cùng tạo một trường cảm xúc; số danh từ không phải tiêu chí.
   3. *Semantic Escalation / Tứ Drift Test:* Có đoạn nào cố tạo cao trào bằng cách leo thang từ ngữ đao to búa lớn (*vũ trụ, định mệnh, mãi mãi...*) hoặc trôi xa khỏi Tứ cốt lõi?
   4. *Claim Falsification Test:* Cấm reviewer đưa ra nhận định tự kiểm tra suông không bằng chứng, và **cấm tuyệt đối biện minh kiểu "đây là lời thú nhận nên an toàn"**. Nếu tuyên bố *"không có Backstage Exposure đáng chặn"*, bắt buộc trích dẫn cụm câu nghi vấn nhất (kể cả lời thú nhận) và chứng minh bằng chứng đó là lời bộc bạch tức thời, không triển khai mô hình tự chẩn đoán, không dán nhãn cơ chế và không biến section thành bài phân tích.
 - **Phán quyết xuất bản (Release Verdict):**
@@ -88,7 +88,7 @@ Reviewer nhận diện và báo cáo; việc sửa chi tiết thuộc thẩm quy
   ```text
   ### RELEASE FALSIFICATION REPORT
   - BACKSTAGE EXPOSURE:   [PASS / Bằng chứng dòng nghi vấn]
-  - SECTION ESSAY:        [PASS / Bằng chứng dòng nghi vấn]
+  - SECTION ESSAY / SCENE REPORT: [PASS / Bằng chứng dòng nghi vấn]
   - TỨ DRIFT / ESCALATION:[PASS / Bằng chứng dòng nghi vấn]
   - CLAIM INTEGRITY:      [PASS / Trích dẫn dòng kiểm chứng thực tế]
   - VERDICT:              [LYRIC READINESS PASS / LYRIC READINESS FAIL — refinement required]

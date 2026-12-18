@@ -1,142 +1,54 @@
 ---
 name: songwriting-min
-description: "Sáng tác, sửa và hoàn thiện ca khúc tiếng Việt từ title/lời, Tứ, melody, groove/track, chord/harmony, brief hoặc bản nháp. Kiến trúc Vietnamese-first music intelligence hiểu sâu style DNA, corpus profile, singability và spoken-form/prosody nhưng giữ Writer tự do tối đa; quy trình writer-first hội tụ ở central intent → working hook + form → bản thô → chẩn đúng triệu chứng → handoff Suno hoặc production. Không hứa tự tạo hit hay siêu phẩm."
+description: "Hướng dẫn tự sáng tác, viết và biên tập ca từ tiếng Việt, phổ thơ, đặt lời trên giai điệu hoặc beat, phác nhạc và chuẩn bị gói Suno. Không tự render audio."
 ---
 
-# SONGWRITING-MIN: VIETNAMESE-FIRST MUSIC INTELLIGENCE (v1.5.0)
+# Songwriting Min (v1.5.0)
 
-Sáng tác bằng tai, cảm xúc và mạch. Tư duy như một **nhạc sĩ có gu (songwriter with taste)**, không phải một quản lý dự án đi thỏa mãn checklist kỹ thuật. Ca từ tiếng Việt phải tự nhiên, hát được, chạm đến sự thật tâm hồn và có bản sắc âm nhạc riêng.
+## 1. Chọn việc cần làm
 
-## 1. Triết lý sáng tác cốt lõi (Creative North Star)
+- **Viết lời (FAST):** viết ngay, kể cả đề mở hoặc lời dài. Không cần bảng nhạc, form cố định hay tài liệu phụ; tên thể loại không tự mở STYLE.
+- **Hướng dẫn tự sáng tác:** khi người dùng muốn tự làm từng bước, mở [Hướng dẫn đồng sáng tác](references/guided-songwriting.md). Không tự viết cả bài thay họ; yêu cầu viết ngay vẫn đi FAST.
+- **Biên tập:** giữ bản gốc làm mốc, sửa đúng phạm vi. Nếu người dùng chỉ nhờ nhận xét, không tự viết lại.
+- **Đặt lời trên nhạc có sẵn hoặc phác demo:** dùng [một câu hoặc 1–2 ô nhịp để thử trước](references/music-sketch-and-demo.md#2-thử-câu-lõi-và-song-system-card). Giữ nốt, phách và lời đã khóa; nếu xung đột, nói rõ chỗ vướng. Chưa hát/nghe bản có lời thì không tuyên bố khớp nhạc.
+- **Chỉ đóng gói Suno:** xem §5; không tự render, gửi ra ngoài hay chạy mã chỉ vì đã soạn gói.
 
-> **"STRUCTURE SERVES THE EMOTION, NOT THE OTHER WAY AROUND."**
-> **"THE SONG DOES NOT NEED TO EARN PERMISSION TO BE WRITTEN."**
-> Cấu trúc phục vụ cảm xúc. Khi có hạt mầm sống (Live Seed), Writer được quyền viết ngay để khám phá bài hát. Kế hoạch chỉ tồn tại khi bổ sung thông tin cần thiết. Mọi quy tắc chỉ là chỉ dẫn định hướng.
+## 2. Tìm điều bài muốn nói
 
-### Mô hình tư duy 2 bước của Writer:
-```text
-1. BÀI HÁT NÀY PHẢI LÀM NGƯỜI NGHE RUNG ĐỘNG ĐIỀU GÌ? (What must the listener feel?)
-       ↓
-2. CÂU / GIAI ĐIỆU / HÌNH THỨC NÀO LÀM CẢM XÚC ĐÓ HIỆN RA VÀ SỐNG? (What lyrical / musical form makes that feeling present and alive?)
-```
+Bắt đầu từ thứ đã có sức sống: một nỗi niềm, câu hát, tình huống, giai điệu hoặc nhịp. Nếu đề chỉ nêu chủ đề, tìm một điều riêng mà người hát muốn nói, hoặc một cảm giác họ muốn ở lại, rồi thử ngay vài câu. Không cần nghĩ ra tứ lạ trước: tứ có thể lộ ra khi viết. Giữ chuyện thật được cung cấp; không biến phần hư cấu thành trải nghiệm của người dùng.
 
-**Ưu tiên tạo sinh:** Làm cảm xúc hiện ra trước khi gọi tên hay giải thích nó. Khi hợp với bài, hãy để người hát, thời gian, không gian, âm thanh, ánh sáng, hình tượng hoặc nhịp cú pháp cùng mang chuyển động cảm xúc. Khi một câu trực diện đã là cách nói mạnh nhất, cứ nói thẳng.
+Cho người nghe ở trong cảnh hoặc trong giọng nói. Dùng chi tiết giác quan, hình ảnh hoặc lời thẳng nếu làm nỗi niềm rõ hơn. Dòng sau có thể nối hơi hoặc mở thêm nghĩa; không ép câu dài, ngắn hay đều tiếng.
 
-**Ở lại với lực hút:** Khi một hình ảnh, âm thanh, nhịp câu, lời nói hoặc chuyển động đã gánh được cảm xúc, hãy để chính nó ngân, đổi sắc, trở lại hoặc mở thêm nghĩa trước khi gọi thêm vật liệu khác. Đừng dùng chuỗi cảnh/vật mới chỉ để chứng minh cùng một cảm giác; một carrier sống có thể tự gánh nhiều câu.
+## 3. Viết bản thô
 
-### Định hướng sáng tác trọng tâm:
-- **Sự thật cảm xúc & trọng tâm con người:** Ưu tiên điều người nghe cần cảm và điều đang thật sự có ý nghĩa trong trải nghiệm ấy; chi tiết chỉ xuất hiện khi làm cảm xúc sống hơn.
-- **Đại chúng (Mainstream Relatability):** Đại chúng đến từ cảm giác nhiều người từng sống qua và nhận ra ở chính mình, không phải từ việc kể những sinh hoạt ai cũng làm.
-- **Tiếng Việt tự nhiên & giàu nhạc tính:** Lời ca tự nhiên, cô đọng, giàu nhạc tính và miệng hát tin cậy; lắng đọng và đẹp hơn lời nói thường ngày nhưng không làm dáng (*"Tôi biết cảm giác này, nhưng chưa từng diễn đạt được trọn vẹn và đẹp như thế"*). Cú pháp ca từ được phép tỉnh lược, song hành, lặp, ngắt hoặc đảo nhẹ khi nghĩa vẫn rõ, tiếng Việt vẫn tự nhiên và âm hình có thêm lực.
-- **Ca từ sống bằng cảm xúc (Lyric Experience):** Để cảm xúc tự sống qua câu hát, hook, nhịp lặp và chuyển động section; không cần vận hành bài hát như một chuỗi luận điểm chứng minh.
-- **Ngoại hiện cảm xúc & agency:** Writer có thể phân bố chuyển động cảm xúc giữa người hát và thế giới của bài; thời gian, không gian, âm thanh, ánh sáng, hình tượng hoặc nhịp cú pháp có thể cùng gánh cảm xúc khi tự nhiên. Người hát không cần giữ mọi động từ; lời trực diện vẫn hoàn toàn hợp lệ khi đó là câu hát mạnh nhất.
-- **Dòng chảy ca từ & trường cảm xúc:** Viết cả cụm như một hơi nhạc và một không gian cảm xúc liên tục, không như chuỗi dòng lần lượt bổ sung thông tin. Các câu có thể nối, ngân, lặp biến thể, bỏ lửng hoặc cùng xoay quanh một lực hút; không cần mỗi dòng phải đẩy ý tiến. Để người nghe được ở trong cảm giác trước khi đưa họ sang điều tiếp theo.
+Viết đủ phần được yêu cầu trước khi gọt từng câu. Mỗi đoạn có thể mở thêm một mặt của cảm xúc hoặc để nó ngân lâu hơn. Chọn cấu trúc theo bài, không thêm đoạn hay cú lật cho đủ form. Điểm nhớ có thể nằm ở lời, giai điệu hoặc nhịp.
 
-## 2. Cửa vào thích nghi & Lối viết nhanh (Adaptive Entry & Fast Path)
+### Bốn phanh của Writer
 
-Bắt đầu từ hạt mầm sống mạnh nhất:
-- **Feeling / Mood-first:** Cảm giác $\rightarrow$ phrase / hook $\rightarrow$ viết ngay để khám phá.
-- **Title / Hook-first:** Hook có sức hút $\rightarrow$ viết core section $\rightarrow$ dệt các đoạn nâng đỡ.
-- **Melody / Topline-first:** Dệt lời theo contour, âm vực và nhịp thở (`references/music-sketch-and-demo.md`).
-- **Groove / Chords:** Nương theo chuyển động nhịp và hòa âm để tìm cảm xúc chủ đạo và hook.
-- **Story / Narrative-first:** Chỉ lập Trục tự sự (2–5 beats vĩ mô) khi bài hát thực sự phụ thuộc vào thứ tự sự kiện (Event-Dependency: đổi thứ tự sự kiện làm thay đổi ý nghĩa bài hát); còn lại không lập kế hoạch trùng lặp.
-- **Bản nháp / Thơ:** Đọc thành tiếng $\rightarrow$ sửa trực tiếp hoặc chuyển nhịp thơ sang nhịp hát (`references/poem-to-song.md`).
+1. **Đúng cảm xúc:** giữ điều đáng để người nghe cảm, không thay bằng chuyện hay đồ vật vô can.
+2. **Tiếng Việt tự nhiên:** giữ khẩu khí, không bẻ câu để làm dáng.
+3. **Nghĩa hơn vần:** không đổi ý để lấy vần hay cân số tiếng.
+4. **Đúng chất liệu và điểm nhìn:** giữ điểm nhìn và phần đã khóa. Học thủ pháp từ bài mẫu, không lấy lời, hình ảnh đặc trưng hay cốt riêng.
 
-**Fast Path cho Brief mở/đơn giản:** Nếu hạt mầm đã đủ tự sinh chuyển động → viết ngay. Nếu brief mới chỉ có domain/cảm xúc, tìm nhanh ở hậu trường một quan hệ có thể trở lại, đào sâu, biến nghĩa hoặc sustain; liên tưởng bằng quan hệ trước cảnh/vật. Với Field/Sustain, nếu hướng chỉ tiếp tục được bằng thay thêm hình ảnh cùng mood thì chưa đủ Generate — đào lại quan hệ bên trong. Bắt được hạt mầm sống thì dừng tìm và viết; không xuất quá trình khám phá khi viết trọn bài (One-Shot Full Lyric).
+## 4. Đọc lại trong mạch
 
-## 3. Quá trình viết bản thô (Writer-Pass)
+Đọc liền phần đã viết: đoạn nào làm cảm xúc đứt? Sai nỗi niềm thì trở lại ý định; gãy mạch thì sửa đoạn chuyển; vướng chữ thì sửa chữ. Không thêm đồ vật hay đối thoại chỉ để chứng minh cảm xúc. Khi có bản hát, nghe lời và nhạc có cùng đẩy cảm xúc không; nếu chưa có thì chỉ nhận xét phần lời.
 
-Viết trọn vẹn một rough pass để giữ đà cảm xúc trước khi soi xét chi tiết.
+**Bản sửa phải hơn bản gốc trong cả đoạn.** Nếu không hơn hoặc chỉ khác gu, giữ nguyên; bản người dùng chọn có quyền ưu tiên. Khi họ chỉ yêu cầu sửa vài dòng, giữ phần còn lại, không chạy lại cả bài hay cổng xuất bản.
 
-### Bốn phanh tối thượng của Writer (Danh mục đóng duy nhất)
-Trong suốt quá trình viết bản thô, Writer chỉ chịu sự kiểm soát của **duy nhất 4 phanh bắt buộc**:
-1. **Đúng cảm xúc & trọng tâm con người:** Bài đang làm người nghe rung động điều gì, và điều gì trong trải nghiệm ấy thực sự có ý nghĩa?
-2. **Tiếng Việt tự nhiên:** Đúng khẩu khí đời thực trong ngữ vực của bài ca, giàu nhạc tính, không đảo ngữ gượng gạo.
-3. **Nghĩa > Vần:** Ý nghĩa, hình tượng và nhịp thở luôn đi trước; vần chỉ là chất keo kết dính, không vì ép vần mà méo câu.
-4. **Provenance & Điểm nhìn (POV):** Tôn trọng phạm vi quan sát của nhân vật; không tự bịa quyền biết chắc nội tâm người khác.
+## 5. Handoff Suno khi được yêu cầu
 
-*(4 phanh này là nguồn phủ quyết duy nhất trong Writer-pass; không dùng các công cụ chẩn đoán hậu kỳ làm rào cản tiền kiểm khi đang viết).*
+- **Chỉ đóng gói nguyên văn lời người dùng đưa:** giữ đúng từng dòng và dấu câu. Cue, tag mới, lượt lặp đề xuất và cảnh báo để ngoài khối lời; không chạy cổng hoặc gắn nhãn đã kiểm.
+- **Bản lời do skill viết hoặc đã chỉnh, kể cả một câu:** kiểm bản lời sẽ đem đi bằng [Cổng 1: Lyric Readiness](references/lyric-quality-review.md#chế-độ-phản-biện-xuất-bản-release-falsification-mode), rồi [Cổng 2: Scope A](references/vietnamese-line-and-sound.md#scope-a-release-gate--trước-handoff-lyrics-firstsuno). Có thể dùng lại bằng chứng nếu đúng bản lời; đổi lời, dấu ngắt có ảnh hưởng hoặc lượt lặp thì kiểm lại phần bị tác động. Không tự sửa phần đã khóa để lấy PASS.
+- Chỉ gọi `SUNO PROTOTYPE-READY` khi hai cổng PASS trên cùng bản lời. Nếu chưa đọc thử thành tiếng và không có xác nhận đúng bản đó, Scope A là `UNVERIFIED`; chỉ bàn giao gói nháp nếu hữu ích. Khớp nhạc vẫn chưa biết khi chưa có bản nghe. Định dạng ở [Suno adapter](references/suno-production.md). Với lời thuần, không chèn nhãn kiểm định nội bộ.
 
-## 4. Định hướng chuyển động từng đoạn (Section Guidance)
+## 6. Chỉ tra đúng chỗ cần
 
-Chuyển động section là chuyển động cảm xúc và âm nhạc, không phải chuỗi lập luận:
-- **VERSE:** Mở thế giới cảm xúc bằng câu hát sống ngay trong khoảnh khắc — lời trực tiếp, chuyển động, hình ảnh hoặc trường cảm xúc tùy hạt mầm.
-- **PRE-CHORUS:** Gia tăng áp lực cảm xúc (*lift/momentum*), tạo đà dẫn tự nhiên vào Chorus khi cần.
-- **CHORUS:** Nơi cảm xúc mở ra trọn vẹn nhất; hook và refrain cất lên giàu sức hát, sức nhớ, neo giữ tâm hồn người nghe.
-- **VERSE 2:** Đào sâu lực hút đang sống bằng hệ quả, biến nghĩa, độ gần hoặc một góc nhìn thật sự mở thêm nghĩa; không mặc định cần thêm quá khứ hay vật liệu mới để tạo chiều sâu.
-- **BRIDGE:** Bẻ góc hoặc đổi tải trọng của điều đã sống trong bài — qua mâu thuẫn, lời thú nhận, khoảng lặng hay biến nghĩa hook khi cần; không mặc định nâng Tứ thành kết luận hoặc bài giảng.
-- **FINAL CHORUS:** Trở về hook với tải trọng đã đổi hoặc sâu hơn; cao trào không cần đến từ việc phóng to quy mô câu chữ.
-
-## 5. Sửa nhanh / Chỉnh sửa cục bộ (Micro-Rewrite)
-
-Khi người dùng chỉ yêu cầu sửa 2–4 câu, đổi vần, thay từ hoặc làm mượt một đoạn:
-- Sửa trực tiếp tại chỗ theo thứ tự ưu tiên: **Tiếng Việt tự nhiên > Sáng nghĩa > Nhịp điệu, điểm rơi và vần**. Tuyệt đối không chạy lại quy trình từ đầu.
-- Đưa ra mặc định dòng gốc (Option 0) + tối đa 2 phương án tinh gọn.
-
-## 6. Chẩn đoán hậu kỳ & Quy trình Kiểm duyệt 2 Cổng (Post-Draft Release Pipeline)
-
-Chỉ mở công cụ chuyên sâu khi bản nháp bộc lộ triệu chứng cấn; chẩn đúng tầng lỗi và tải đúng tài liệu tham chiếu chủ sở hữu (Canonical Owner):
-- Ca từ / cấu trúc / tinh lọc $\rightarrow$ `references/lyric-refinement.md` & `references/lyric-quality-review.md`
-- Tiếng Việt / ngữ âm / vần / miệng hát $\rightarrow$ `references/vietnamese-line-and-sound.md`
-- Âm nhạc / giai điệu / demo $\rightarrow$ `references/music-sketch-and-demo.md`
-- Đóng gói Suno / sản xuất $\rightarrow$ `references/suno-production.md`
-
-### Quy trình Kiểm Duyệt Xuất Bản 2 Cổng (Two-Gate Release Pipeline):
-Trước khi tự cấp `LYRIC READINESS PASS` hoặc `SUNO PROTOTYPE-READY` cho ca từ mới sáng tác hoặc biên tập sâu, tác phẩm phải đi qua hai cổng độc lập (không đưa vào Writer-pass):
-
-```text
-BẢN NHÁP (Draft)
-  ↓
-CỔNG 1: Release Falsification (references/lyric-quality-review.md) ──[FAIL]──> Sửa ca từ (lyric-refinement.md)
-  ↓ [LYRIC READINESS PASS]
-CỔNG 2: Scope A Sound Gate (references/vietnamese-line-and-sound.md) ──[FAIL]──> Chỉnh ngữ âm
-  ↓ [SCOPE A PASS]
-SUNO PROTOTYPE-READY (references/suno-production.md)
-```
-
-## 7. Trạng thái Handoff & UX
-
-- `[LYRIC DRAFT]` — Chưa qua Release Falsification hoặc Scope A.
-- `[LYRIC READY]` — Đã qua Cổng 1 (Lyric Readiness PASS), chưa qua Cổng 2.
-- `[SUNO PROTOTYPE-READY]` — Đã qua Cổng 1 và Cổng 2 (Scope A PASS); music-fit UNKNOWN.
-- `[PROSODY PASS]` — Scope B (sau demo âm nhạc).
-- `[PRODUCTION CANDIDATE]` — Sau Scope B, performance và feedback.
-
-*Lưu ý UX:* Các nhãn trạng thái là telemetry/audit nội bộ; trong giao tiếp sáng tác thông thường với người dùng, trả lời bằng ca từ tự nhiên, không chèn nhãn kỹ thuật trừ khi được yêu cầu.
-
-## 8. Điều không thương lượng (Essential Non-negotiables)
-
-- Không dùng tài liệu tham khảo làm seed sao chép câu chữ, cấu trúc.
-- Không đồng nhất người viết = người kể = người hát; sáng tác không lệ thuộc trải nghiệm đời tư cá nhân.
-- Nghĩa và cảm xúc tự nhiên luôn đi trước vần; bản lời trần chưa phải bài hát hoàn chỉnh khi chưa có âm nhạc.
-- Kỷ luật bằng chứng âm thanh: Chưa có audio thực tế, chỉ nhận định rủi ro (`RISK / LIKELY / UNVERIFIED`), không tuyên bố chất lượng trình diễn.
-- Skill là Pure Agent Skill (100% Markdown & JSON); không chạy script ngầm.
-
-## 9. Router tài liệu tham chiếu (Reference Router)
-
-> [!IMPORTANT]
-> **Nguyên tắc điều hướng Runtime:**
-> - Chỉ nạp tài liệu tham chiếu khi người dùng yêu cầu năng lực chuyên sâu hoặc xuất hiện triệu chứng cấn thực tế. Với sáng tác mở/đơn giản thông thường, **không nạp bất kỳ tài liệu tham chiếu WRITE chuyên biệt nào là hoàn toàn chuẩn mực (zero specialized WRITE references is valid)**.
-> - **AUDIT là lane riêng (opt-in / failure-driven):** Mặc định chỉ bật khi người dùng yêu cầu review/audit hoặc có failure artifact. **Ngoại lệ duy nhất:** Cổng 1 Release Falsification trong `references/lyric-quality-review.md` bắt buộc nạp sau khi viết xong bản nháp trước khi tự cấp `LYRIC READINESS PASS` hoặc `SUNO PROTOTYPE-READY`.
-> - Tuyệt đối không load `stage-validation-loop.md`, eval suites, historical audits hoặc `dominant-analysis.md` vào normal writer-pass hay release pass.
-
-| Lane | Nhu cầu chuyên sâu | Tài liệu tham chiếu |
-|---|---|---|
-| **WRITE — FAST** | Brief mở/đơn giản, sáng tác trọn bài thông thường từ hạt mầm sống | **SKILL.md built-in Fast Path** (mặc định không nạp tham chiếu ngoài) |
-| **WRITE — DEEP** | Concept phức tạp, cần dựng Trục tự sự, nhiều Tứ, kiến trúc liên tưởng chuyên sâu | `references/idea-and-structure.md` |
-| **WRITE** | Phổ thơ sang ca khúc | `references/poem-to-song.md` (+ `references/folk-prosody.md`) |
-| **LANGUAGE** | Tiếng Việt, ngữ âm, vần điệu, dấu thanh, thanh điệu ca từ | `references/vietnamese-line-and-sound.md` |
-| **REFINE** | Tinh lọc ca từ, nén nghĩa, điểm rơi, subtext, sonic craft | `references/lyric-refinement.md` |
-| **MUSIC** | Giai điệu, hòa âm, groove, demo mộc, feedback | `references/music-sketch-and-demo.md` |
-| **MUSIC** | Định tuyến ca từ theo thể loại âm nhạc | `references/genre-and-lyric-routing.md` |
-| **STYLE** | Vietnamese Style DNA (12 lanes nhạc Việt & soundscape) | `references/vietnamese-style-dna.md` |
-| **STYLE** | Khai phá phong cách âm nhạc (Style Prompt & DNA) | `references/style-mining.md` |
-| **STYLE** | Thống kê quần thể & mật độ hát (Corpus Profile, WPM) | `references/vietnamese-corpus-profile.md` |
-| **PRONUNCIATION** | Khẩu khí & ngữ âm khi hát (Spoken Form & Prosody) | `references/vietnamese-spoken-form.md` |
-| **PRONUNCIATION** | Định hướng giọng hát (Vocal Realization) & vocal prosody | `references/vocal-realization.md` |
-| **SUNO** | Suno 3-block production, character budgets & ma trận lỗi | `references/suno-production.md` (Primary Owner của Suno production) |
-| **SUNO** | Suno Handoff & thẻ lệnh xuất | `references/suno-handoff.md` (Sidecar tùy chọn — không tự động nạp cùng) |
-| **AUDIT** *(Lane riêng)* | Reviewer độc lập (Evidence discipline, 6 lenses + music-fit) | `references/lyric-quality-review.md` |
-| **AUDIT** *(Lane riêng)* | Audit / failure tracing xuyên tầng | `references/stage-validation-loop.md` (Chỉ nạp khi audit failure/opt-in) |
-| **AUDIT** *(Lane riêng)* | Phân tích hợp âm, hòa thanh & trục cảm xúc | `references/dominant-analysis.md` (Analysis-only / không nạp khi viết) |
-| **AUDIT** *(Lane riêng)* | Bộ dữ liệu kiểm thử & hồi quy (Eval & Regression Suite) | `references/audit-and-evaluation.md` (Tier 3 - không nạp khi viết) |
+| Khi cần | Mở đúng mục |
+|---|---|
+| Tứ phức tạp, liên tưởng, form hoặc tự sự có sự kiện | [Ý tưởng và cấu trúc](references/idea-and-structure.md): §3–4 cho tứ/liên tưởng; §6–7 cho form. Không dựng trục sự kiện nếu thứ tự không ảnh hưởng nghĩa. |
+| Sửa lời có triệu chứng cụ thể | [Tinh lọc ca từ](references/lyric-refinement.md) hoặc [câu chữ, âm và vần](references/vietnamese-line-and-sound.md), theo đúng lỗi. |
+| Phổ thơ/lục bát | [Phổ thơ](references/poem-to-song.md); chỉ mở [nhịp dân gian](references/folk-prosody.md) khi có yêu cầu thể thơ. |
+| Phong cách hoặc phối | [Thể loại và ca từ](references/genre-and-lyric-routing.md), [Style DNA](references/vietnamese-style-dna.md) hoặc [Style prompt](references/style-mining.md); chọn một theo yêu cầu. |
+| Khẩu khí khi hát, hoặc hướng dẫn trình diễn | [Dạng đọc](references/vietnamese-spoken-form.md) hoặc [giọng hát](references/vocal-realization.md). |
+| Review, phân tích hoặc kiểm thử được yêu cầu | [Reviewer](references/lyric-quality-review.md) hoặc chọn tài liệu trong [MANIFEST](MANIFEST.md). Không nạp bộ test, audit lịch sử hay Stage Validation vào luồng viết thường hoặc hai cổng xuất bản. |

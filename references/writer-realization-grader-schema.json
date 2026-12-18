@@ -1,6 +1,46 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "const": "PASS"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "hard_failures": {
+            "maxItems": 0
+          },
+          "scores": {
+            "properties": {
+              "natural_vietnamese": {
+                "minimum": 7
+              },
+              "emotional_voice": {
+                "minimum": 7
+              },
+              "image_necessity": {
+                "minimum": 7
+              },
+              "section_realization": {
+                "minimum": 7
+              },
+              "singable_on_page": {
+                "minimum": 7
+              },
+              "lyric_craft": {
+                "minimum": 7
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
   "additionalProperties": false,
   "required": ["verdict", "scores", "hard_failures", "stock_language", "analysis_leakage", "best_evidence", "weak_evidence", "rewrite_count", "confidence"],
   "properties": {

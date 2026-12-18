@@ -124,7 +124,7 @@ Kết quả chỉ là `PASS` hoặc `FAIL: <earliest-stage> · <symptom>`. Nếu
 - **Trong cụm:** câu giữ rộng phải giữ trọn trường nghĩa; câu bản lề chuyển tiêu cự; câu gần chỉ xuất hiện ở vị trí đã chủ ý.
 - **Trong section/toàn bài:** Verse, Chorus và Bridge thực hiện đúng vai `giữ · co · mở`; phần cá nhân là một tiêu điểm trong trường rộng, không âm thầm chiếm lại toàn bộ động từ.
 
-`SCALE-COLLAPSE` thuộc `INTENT/TỨ`, `SONG SYSTEM/CỐT` hoặc section job. Sửa scale role và immediate utterance trước khi sửa chữ. Chỉ sau khi scale đã PASS mới mở `AGENCY-BALANCE` ở `vietnamese-line-and-sound.md` nếu cụm vẫn bị khóa trong chủ thể người hoặc cảnh vật.
+`SCALE-COLLAPSE` thuộc `INTENT/TỨ`, `SONG SYSTEM/CỐT` hoặc section job. Sửa scale role và immediate utterance trước khi sửa chữ. Chỉ sau khi scale đã PASS mới mở `AGENCY-BALANCE` trong mục IMAGE / STATEMENT BALANCE của `lyric-refinement.md` nếu cụm vẫn bị khóa trong chủ thể người hoặc cảnh vật.
 
 Negative control: confession, dialogue hay declaration chủ ý ở `PERSONAL` không cần camera arc. Một lyric gần và thật không fail vì thiếu từ lớn hoặc thiếu phong cảnh.
 

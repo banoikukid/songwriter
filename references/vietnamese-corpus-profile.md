@@ -11,43 +11,15 @@
 
 ---
 
-## 1. Các Chỉ Số Quần Thể Cơ Bản (Corpus Baseline Observations)
+## 1. Đơn vị và giới hạn
 
-| Chỉ số (Metric) | Giá trị trung bình quan sát (Observed Average) | Dải phân bố phổ biến (Common Range) | Ý nghĩa thực hành cho Songwriter (Practical Implication) |
-|---|---|---|---|
-| **Thời lượng ca khúc (Duration)** | **~4.6 phút** (4 phút 36 giây) | **3.2 – 5.5 phút** | Nhạc Việt truyền thống và ballad thường có thời lượng tự sự dài hơn chuẩn streaming phương Tây (2.5 – 3 phút). Không cần cắt gọt cơ học nếu cảm xúc cần không gian phát triển. |
-| **Tốc độ hát (Singing Speed)** | **~90.1 WPM** (Từ/phút) | **65 – 125 WPM** | Tốc độ hát trung bình tiếng Việt chậm hơn đáng kể so với tốc độ nói thông thường (160–200 WPM). Điều này phản ánh độ ngân của nguyên âm và độ luyến của thanh điệu. |
-| **Dung lượng từ ngữ (Token Count)** | **~350 – 450 từ/bài** (Ballad/Pop) | **180 – 700+ từ** | Các bài tự sự (Bolero, Rap, Storytelling Ballad) có mật độ từ cao hơn; các bài Dance/EDM/Indie-wash có dung lượng từ tối giản. |
+- [Metadata VietLyrics](https://github.com/BatmanofZuhandArrgh/VietLyrics) định nghĩa `token_count` theo tokenizer Whisper, không phải số từ hay số âm tiết tiếng Việt. Không quy đổi trực tiếp giữa ba đơn vị.
+- Dữ liệu được chọn cho nghiên cứu chép lời tự động, không đại diện chắc chắn cho mọi thể loại hay mọi cách hát. Các ngưỡng theo genre chỉ hợp lệ nếu lưu nguồn, phiên bản, cỡ mẫu và công thức có thể tái lập.
+- Khi tính mật độ cho một bài cụ thể, ghi đơn vị, có tính đủ điệp khúc lặp không, và mẫu số là toàn track hay chỉ thời gian có giọng. Không so hai phép tính khác mẫu số.
 
----
+## 2. Dùng trong sáng tác
 
-## 2. Heuristic Mối Quan Hệ: Thời Lượng ↔ Số Từ ↔ Mật Độ Hát
-
-Sử dụng tam giác tương quan làm thước đo sanity check khi thiết kế form hoặc thẩm định độ dày ca từ:
-
-$$\text{Tốc độ hát ước tính (WPM)} \approx \frac{\text{Tổng số từ trong lời}}{\text{Thời lượng hát thực tế (phút)}}$$
-
-### Bảng đối chiếu mật độ nhả chữ theo thể loại:
-
-```text
-DENSE (Dày chữ - 110–140 WPM):
-→ Rap Việt, Melodic Hip-hop, Pop-Rock nhanh, R&B dồn chữ.
-→ Cần: câu từ gãy gọn, nhiều phụ âm nảy, hạn chế luyến láy phức tạp.
-
-MODERATE (Vừa phải - 80–105 WPM):
-→ Modern V-Pop, R&B Soul, Acoustic Pop, Nhạc Trữ tình quê hương.
-→ Cần: cân bằng giữa câu tự sự và câu ngân nga giai điệu.
-
-SPACIOUS (Thoáng chữ - 60–80 WPM):
-→ Emotional Ballad chậm, Bolero hoài niệm, Dream Pop, Ambient / Folktronica.
-→ Cần: từ ngữ giàu nguyên âm mở, khoảng nghỉ rộng cho dàn nhạc và hơi thở.
-```
-
-> [!TIP]
-> **Dấu hiệu cảnh báo mật độ (`DENSITY-RISK`):**  
-> Nếu một bài Ballad được dự kiến dài 3.5 phút nhưng chứa đến hơn 550 từ mà không có đoạn rap hay recitation $\rightarrow$ Ca từ đang có nguy cơ quá dày, ca sĩ hoặc AI engine sẽ phải hát vội, nuốt chữ hoặc mất khoảng thở cảm xúc.
-
----
+Dùng dữ liệu chỉ để đặt câu hỏi, chẳng hạn đoạn nào dồn chữ so với nhịp/điểm hơi. Không ép một dải WPM, độ dài hay số từ cho thể loại; không có demo thì chỉ mô tả rủi ro trên văn bản.
 
 ## 3. Các Giới Hạn & Độ Lệch Của Dữ Liệu (Corpus Caveats & Biases)
 
@@ -80,4 +52,4 @@ Từ các phát hiện học thuật của nghiên cứu VietLyrics, hệ thốn
 2. **Khi Thẩm Định Ca Từ (Reviewer Check):** Đối chiếu tổng số dòng và dung lượng từ với lane nhạc dự kiến:
    - Bài ballad quá nhiều chữ $\rightarrow$ nhắc nhở tinh gọn để tạo chỗ thở.
    - Bài dance quá dài dòng $\rightarrow$ nhắc nhở nén lại cho bắt nhịp groove.
-3. **Khi Nghiên Cứu Benchmark:** Dùng phân bố WPM và duration làm ngưỡng tham chiếu khoa học để đánh giá tính khả thi trong thực tế biểu diễn.
+3. **Khi Nghiên Cứu Benchmark:** Chỉ so số đo cùng định nghĩa và cùng mẫu số; dùng demo để xác nhận khả năng hát.

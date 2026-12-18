@@ -1,6 +1,31 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "verdict": {
+            "const": "PASS"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "repetition": {
+            "properties": {
+              "verdict": {
+                "const": "PASS"
+              }
+            }
+          },
+          "naturalness": {
+            "const": "PASS"
+          }
+        }
+      }
+    }
+  ],
   "additionalProperties": false,
   "required": ["verdict", "dominant_movement", "section_movements", "repetition", "naturalness", "evidence", "confidence"],
   "properties": {

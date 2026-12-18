@@ -29,35 +29,11 @@ Chốt tối thiểu các tín hiệu cần cho bài; không biến danh sách n
 
 Tình yêu nhạc trẻ cần biết giai đoạn: crush, mập mờ, đang yêu, rạn vỡ hoặc hậu chia tay. Quê hương cần biết quy mô và địa phương hay toàn quốc. Thiếu dữ kiện nhưng user yêu cầu làm ngay thì nêu giả định ngắn, không lặng lẽ tự lấp.
 
-### Generation-packet hygiene & Inverted Material Bridge
+### Đừng nhầm nỗi niềm với đạo cụ hoặc câu minh họa
 
-Phân biệt **material** với **câu minh họa**. Câu thoại, thói quen, mốc giờ, đạo cụ hoặc vi cảnh do model tự đặt để giải thích một brief không tự trở thành lyric seed.
+Với đề mở, nghe xem người hát muốn nói gì hoặc muốn ở lại trong cảm giác nào. Nếu đã có một câu, một ký ức hay vài nốt đủ gợi, thử viết từ đó. Đừng bắt cảm xúc phải đi qua một bảng Tứ Discovery hoặc sáu trường trước khi thành lời. Nỗi niềm có thể là niềm vui, sự yên lòng, điều ngập ngừng hay nhiều cảm xúc cùng tồn tại; không ép mọi bài phải có bí mật, tổn thương hay xung đột.
 
-**Đảo ngược cơ chế Material-to-Emotion Bridge:**
-- *Sai lầm:* `material → tìm cách biến thành hình ảnh/ẩn dụ → nhồi vào ca từ` (dẫn tới việc tự động vẽ ra danh mục phố, đèn, xe, gió, áo, đường...).
-- *Đúng:* `emotion → cần biểu đạt điều gì → material có giúp không? → nếu có thì dùng → nếu không thì bỏ`.
-Vật liệu chỉ là phương tiện phục vụ cảm xúc, không phải chỉ tiêu (quota) phải lấp đầy.
-
-**Minimal Working Context cho Open / Simple Briefs:**
-Khi brief mở hoặc đơn giản (ví dụ: *"Viết ca khúc tình yêu nam nữ"* hoặc *"Người đàn ông về nhà gặp người yêu"*):
-- **Bỏ qua heavy machinery:** Không kích hoạt full association engine, audition tables, camera arc, scale arc hay externalization contract.
-- **Không ép khuôn cứng 6 trường:** Chỉ mang những thông tin thật sự cần thiết:
-  - `Emotional Intent`: Cảm xúc trung tâm cần làm người nghe rung động.
-  - `Relationship` (nếu có): Ai với ai, mức độ gắn kết thế nào.
-  - `Hook / Core Phrase` (nếu đã biết): Câu đinh hoặc giai điệu kết tinh cảm xúc.
-  - `Musical Constraint` (nếu đã biết): Nhịp điệu, tempo, không gian hòa âm.
-  - `Movement` (nếu cần): Hướng vận động cảm xúc.
-  - `Register`: Ngữ vực biểu đạt (đại chúng, mộc, hay thơ nhẹ).
-- **Nguyên tắc viết ngay vs. Khám phá nhẹ:**
-  - Nếu hạt mầm (hook, phrase, melody, groove, tình thế hoặc quan hệ) đã đủ tự sinh chuyển động $\rightarrow$ **VIẾT NGAY**.
-  - Nếu brief mới chỉ có domain/cảm xúc (chưa có quy luật sinh nghĩa) $\rightarrow$ chỉ chạy **Light Tứ Discovery** ở hậu trường rồi viết ngay khi Tứ/Seed đã đủ Generate; không cần điền đủ mọi trường trước khi bắt đầu.
-
-Trước writer-pass:
-1. Giữ nguyên chữ chỉ với material user cấp hoặc motif user cho phép sáng tạo và khóa lại.
-2. Với ví dụ do model tự thêm, xóa bề mặt câu và nén về chức năng quan hệ, như `né tránh đối thoại`, `lời nói mất độ gần`, `một bên mời gọi — một bên chưa hồi đáp`.
-3. **Immediate Utterance là công cụ cứu cánh (Rescue Tool), không phải khâu trung gian bắt buộc:** Khi cảm xúc hoặc dòng chảy bị trừu tượng/luận đề, chuyển chức năng về lời nói trực tiếp trong khoảnh khắc (`immediate utterance`). Nhưng khi dòng chảy vốn đã tự nhiên qua câu tuyên ngôn, hình tượng, điệp khúc giai điệu hay khoảng lặng, Writer được quyền viết thẳng câu hát mà không cần ép dán nhãn speech act hay qua lớp trung gian hội thoại.
-
-Nếu bỏ câu minh họa mà cảm xúc trung tâm / Tứ không còn sinh được section, hướng đó chưa đủ Generate. Đào lại trục thay vì cho ví dụ làm nạng. Quy tắc này không xóa material cụ thể có provenance và không cấm model sáng tạo cảnh mới trong rough pass.
+Một hình ảnh hay câu thoại do Writer thử không tự trở thành chi tiết đã khóa. Giữ nó nếu giúp người nghe cảm rõ điều bài muốn nói. Khi lời đang thành luận đề hoặc kể cho hết việc, thử một câu người hát thực sự có thể cất lên ngay lúc đó; không nhất thiết dùng đối thoại.
 
 ### DOMAIN-SENSE — khóa nghĩa trước khi sinh Tứ
 
@@ -107,70 +83,18 @@ Không có một thứ tự sáng tác duy nhất. Ca khúc không cần "xin ph
 | **EXISTING LYRIC / FRAGMENT** | đoạn nháp, câu thơ, mảnh lời | đọc to $\rightarrow$ tìm hạt mầm sống $\rightarrow$ phát triển các section xung quanh. |
 | **COWRITE / BRIEF** | brief người dùng, seed nhiều người | mục tiêu, POV, stakes $\rightarrow$ hội tụ nhanh ở cảm xúc trung tâm. |
 
-**Mô hình hội tụ chung (Live Song Seed):**
-```text
-LIVE SONG SEED (cảm xúc / hook / melody / groove / tình thế)
-      ↓
-CORE SONG MOMENT (hook / phrase / melody / emotional truth / refrain)
-      ↓
-EMOTIONAL DIRECTION (hướng cảm xúc vận động)
-      ↓
-WRITE / DISCOVER (viết ngay từ section có hạt mầm mạnh nhất)
-      ↓
-LIGHT STRUCTURE AS NEEDED (Section Map nhẹ nhàng nếu cần)
-      ↓
-COMPLETE ROUGH SONG (hoàn thành bản thô trước khi soi vi mô)
-```
-*Không bắt buộc mọi ô trong mô hình trên phải trở thành văn bản xuất ra. Sáng tác thực thụ là quá trình khám phá qua việc viết (discovery through writing), không phải điền vào phiếu kế hoạch.*
+**Dùng bảng để tìm đường vào, không phải để khóa thứ tự.** Thử ngay đoạn có sức sống nhất; chỉ lập sơ đồ đoạn nếu bản nháp bị lạc mạch. Tứ có thể được nhận ra sau khi đã có câu hát hoặc giai điệu.
 
 ## 3. Sinh và chọn Tứ linh hoạt
 
 Tứ là **trục hoặc quy luật tạo sinh (generative relation / law)** khiến cảm xúc, carrier, hook và các lần trở lại có thể tiếp tục sinh nghĩa trong suốt bài hát. Tứ trả lời câu hỏi cốt lõi: *"Quan hệ nào đang làm bài này biết cách tiếp tục mà không cần liên tục bịa thêm nội dung hay đạo cụ?"*
-- Tứ **KHÔNG BẮT BUỘC** phải là artifact xuất bản riêng cho mọi bài hát.
-- Tứ có thể khám phá trước khi viết, hoặc phát hiện ra từ hook, giai điệu, không gian âm nhạc, hay từ bản nháp đầu tiên.
+- Không cần tạo bản mô tả Tứ riêng trước khi viết. Các phép tìm nhiều Tứ bên dưới chỉ dùng khi thử viết vẫn không tìm được hướng, khi đề phức tạp, hoặc khi người dùng muốn lựa chọn.
 - **FAMILIAR ≠ WEAK:** Tứ không cần độc đáo, kỳ dị hay săn tìm novelty bề mặt; sự quen thuộc chạm đến cảm xúc thật luôn có sức mạnh lớn.
 - Tứ không phải bản luận đề (thesis statement), không phải tóm tắt cốt truyện hay dàn bài từng đoạn.
 - **DOMAIN / EMOTION ≠ GENERATIVE SEED:** Một brief như *"tình yêu say đắm"*, *"nỗi nhớ nhà"*, *"buồn man mác"* mới chỉ định vị vùng cảm xúc (emotional territory), nhưng chưa chắc đã chứa cơ chế hay quy luật tạo sinh để nuôi sống trọn vẹn một ca khúc. Cần phân biệt rõ cảm xúc mong muốn với hạt mầm tạo sinh thực sự.
 
-### GENERATIVE READINESS & LIGHT TỨ DISCOVERY — Fast Path cho Open / Simple Brief
-
-Áp dụng cho brief mở hoặc đơn giản để xác định thời điểm bắt đầu viết:
-
-```text
-BRIEF / LIVE SEED
-        ↓
-HẠT MẦM ĐÃ ĐỦ TẠO SINH (GENERATIVE)?
-   ├─ CÓ → VIẾT SỚM (WRITE EARLY)
-   └─ CHƯA (Mới chỉ có domain/cảm xúc)
-        ↓
-LIGHT TỨ DISCOVERY (Hậu trường)
-        ↓
-LIÊN TƯỞNG ƯU TIÊN QUAN HỆ (Relation-First)
-        ↓
-TÁCH GỐC CANDIDATES NẾU CẦN (2–4 distinct-root)
-        ↓
-THỬ SỨC PHÁT TRIỂN (Development Probe)
-        ↓
-CHỌN BẰNG TÍNH TẠO SINH (Select by Generativity)
-        ↓
-HẠT MẦM SỐNG / CORE SONG MOMENT
-        ↓
-VIẾT (WRITE)
-```
-
-#### 1. Độ sẵn sàng tạo sinh (Generative Readiness)
-- **A. ALREADY GENERATIVE (Hạt mầm đã đủ sức sinh):** Khi hook, phrase, giai điệu, groove, tình thế hay quan hệ đã chứa đủ chuyển động nội tại để tạo ra một Core Song Moment và ít nhất một lần trở lại, biến đổi, đào sâu hoặc sustain có nghĩa $\rightarrow$ **VIẾT SỚM (Write Early)**. Tuyệt đối không ép phân tích Tứ hay bày ra các bước trung gian.
-- **B. DOMAIN / EMOTION ONLY (Mới chỉ có miền cảm xúc):** Khi brief chỉ cho biết vùng cảm xúc nhưng chưa có quan hệ hay quy luật sinh nghĩa $\rightarrow$ kích hoạt **Light Tứ Discovery** ở hậu trường. Không nhảy vội vào full lyric khi hạt mầm chưa đủ Generate, tránh tình trạng ca từ chỉ là danh mục liệt kê cảnh vật và đạo cụ quen thuộc.
-
-#### 2. Quy trình Light Tứ Discovery (Khám phá Tứ gọn nhẹ)
-Chỉ kích hoạt ở hậu trường khi hạt mầm chưa đủ tạo sinh; tuyệt đối không biến thành worksheet hay ma trận:
-- **A. Liên tưởng ưu tiên quan hệ (Relation-First):** Khám phá quan hệ (đổi/còn, tăng/giảm, giằng co, ngưỡng, khoảng cách, hệ quả, chuyển hóa) trước khi gom góp danh từ, đạo cụ, thời tiết hay ẩn dụ làm dáng.
-- **B. Tách gốc candidate nếu cần (Distinct-Root Fan-Out):** Bắt được một hạt mầm mạnh $\rightarrow$ DỪNG VÀ VIẾT NGAY. Nếu cần phác 2–4 candidate, các hướng phải khác nhau ở quan hệ tạo sinh bên dưới (distinct roots), không đổi chữ cho cùng một cơ chế.
-- **C. Thử sức phát triển trước khi chọn (Development Probe):** Thử nhanh xem candidate có tự nhiên trở lại, đổi tải trọng, đào sâu, sustain và tạo chuyển động section mà không cần liên tục viện thêm đạo cụ, sự kiện hay lời giải thích.
-- **D. Chọn bằng tính tạo sinh (Select by Generativity):** Ưu tiên độ tin cậy cảm xúc, độ khớp brief/âm nhạc, sức sống của Core Song Moment và tiềm năng trở lại; freshness chỉ là thứ yếu (`FAMILIAR ≠ WEAK`). Không giúp bài hay hơn hạt mầm trực tiếp $\rightarrow$ bỏ công cụ và viết thẳng.
-
-#### 3. Bảo lưu tính hợp lệ của Field / Sustain & Chống tích lũy cảnh vật
-Một Tứ mạnh không bắt buộc phải chứa cốt truyện, cú lật (twist) hay bài học nhận thức; một trường cảm xúc (field/sustain) nơi vật liệu ngân vang, đổi tải trọng hoặc cùng xoay quanh một lực hút hoàn toàn hợp lệ. Tuy nhiên, **với FIELD/SUSTAIN, cùng mood chưa đủ Generate:** nếu hướng chỉ tiếp tục bằng thay một cảnh/vật khác cùng chức năng, đào lại quan hệ hoặc quy luật bên trong field trước khi viết.
+### Khi seed chưa đủ nuôi bài (DEEP)
+FAST chỉ theo [SKILL.md](../SKILL.md). Trong DEEP, nếu brief mới cho mood mà chưa có đủ sức nuôi các lần trở lại, thử hai hướng có cơ chế khác nhau: một quan hệ tạo sinh (còn/đổi, gần/xa, chờ/được đón) hoặc một trường cảm giác có lực hút riêng. Giữ hướng có thể đào sâu, biến sắc hoặc ngân mà không tốn thêm hàng loạt sự kiện; không bắt Field/Sustain phải có cú lật. Hạt mầm đã đủ thì viết, không dựng thêm worksheet.
 
 ### CÁC CÔNG CỤ NÂNG CAO KHI CẦN (Advanced / On-Demand Tools)
 
@@ -349,26 +273,13 @@ Chọn theo brief:
 - **MIXED:** prior đầu cho tình ca đại chúng có image-title; nhân vật dẫn premise và giữ quan hệ/lời gọi, field mở quy mô ở Pre/Chorus/Bridge hoặc làm refrain.
 - **FIELD-DOMINANT:** lament, chiêm nghiệm, folk/kinh điển hoặc image-system đã có thi pháp đủ mạnh có thể để thế giới hình tượng gánh phần lớn cảm xúc. `Image-title` một mình chưa đủ bằng chứng.
 
-Không đếm đại từ như quota và không personify tùy ý: ở tầng thiết kế, chỉ cần lane đã chọn có một carrier hợp seed và còn giữ đúng quan hệ/referent. Sau rough pass, nếu cụm nội tâm lặp làm scale hẹp đi hoặc cảnh vật chiếm chuỗi chủ thể khiến con người biến mất, chuyển sang chẩn và sửa bằng **AGENCY-BALANCE** ngay bên dưới; không chạy một subject-sequence diagnostic thứ hai ở tầng ngôn ngữ.
+Không đếm đại từ như quota và không personify tùy ý: ở tầng thiết kế, chỉ cần lane đã chọn có một carrier hợp seed và còn giữ đúng quan hệ/referent. Sau rough pass, nếu cụm nội tâm lặp làm scale hẹp đi hoặc cảnh vật chiếm chuỗi chủ thể khiến con người biến mất, kiểm **AGENCY-BALANCE** trong mục IMAGE / STATEMENT BALANCE của [REFINE](lyric-refinement.md).
 
 Title/seed có thể là mệnh đề cần phát triển hoặc chỉ là neo cảm xúc cần được ngân rộng. Không ép loại thứ hai thành luận đề nhân quả hay cú reframe thông minh. TRANSFORM có thể đổi nghĩa ở lần trở lại; STATE/SUSTAIN có thể quay lại cùng anchor với lực, độ rộng hoặc dư vang lớn hơn.
 
 Vật cụ thể không tự nhiên “thô”, và trăng/hoa/mùa/sông/tuổi thơ không tự nhiên “sáo”. Giá trị nằm ở quan hệ cảm xúc, vị trí, chuyển động và âm hình trong bài. Không sao chép bộ vật liệu của ca tham chiếu; học cách các ảnh cùng lực hút và phát triển.
 
-### AGENCY-BALANCE — post-rough semantic diagnostic
-
-Chỉ kích hoạt sau khi đã có bản nháp (rough lyric) **và** phát hiện bằng chứng phân bố chủ thể/agency xung đột với expression mode đã chọn hoặc làm biến mất mối quan hệ giữa người hát và người nghe. Tuyệt đối không đếm đại từ theo quota.
-
-**1. Các dạng mất cân bằng chủ thể (Flag theo cụm, không theo từ đơn):**
-- **PROTAGONIST-LOCK:** Nhiều dòng liên tiếp lấy `anh/em/tôi` làm chủ thể của các động từ nội tâm (*nhớ, nghĩ, biết, nhận ra, mong*), khiến toàn bộ không gian xung quanh chỉ là hình ảnh minh họa thụ động. *Phòng tránh bắt nhầm:* Lời bộc bạch trực tiếp (DIRECT/UTTERANCE), confession, declaration hoàn toàn được phép tập trung vào người hát nếu đó là chủ đích.
-- **SCENERY-LOCK:** Nhiều dòng liên tiếp biến trời, mưa, đường, mùa, dấu chân thành chủ ngữ/chủ thể hành động, khiến con người, người nghe và mối quan hệ bị đẩy ra ngoài lề. *Phòng tránh bắt nhầm:* Các ca khúc có chủ ý FIELD-DOMINANT được phép để hệ hình tượng gánh phần lớn chuyển động cảm xúc.
-- **ANONYMOUS-AGENT FILL:** Xuất hiện các chủ thể vô danh tự tạo (*ai cũng, người ta, có người, một người + hành động*) mà Tứ/POV không cấp provenance, chỉ nhằm diễn giải thô một chuyển động rộng. Ưu tiên giữ chủ thể gốc, lược tự nhiên hoặc trao chuyển động cho hình ảnh có căn cứ.
-
-**2. Nguyên tắc xử lý (Repair Principles):**
-- **Sửa ở cấp cụm/section:** Phân bố lại chủ thể và động từ theo đúng lane (DIRECT, MIXED, FIELD-DOMINANT) và nhiệm vụ đoạn (section job). Tuyệt đối không hoán đổi máy móc (`anh nhớ` $\leftrightarrow$ `mưa nhớ`).
-- **Không ép nhân hóa (No forced personification):** Quyết định *"cảnh vật có mang agency hay không"* thuộc về tầng ý niệm tại đây; tuyệt đối không gán động từ ý chí con người cho ngoại cảnh chỉ để câu nghe có vẻ "thơ". (Việc kiểm tra động từ gán cho cảnh vật có tự nhiên trong tiếng Việt hay không thuộc thẩm quyền của `LANGUAGE/SOUND`).
-- **Phân biệt với lỗi quy mô (Scale vs Agency):** Nếu nguyên nhân sâu xa là do chọn sai quy mô bài hát hoặc lệch expression mode, đóng pass này và quay lại **`Giữ quy mô liên tưởng — personal gravity`** ngay dưới đây để chỉnh lại section role và immediate utterance; không biến lỗi quy mô thành lỗi ngữ pháp.
-- **Phân biệt với liên tưởng (Association distinction):** Nếu vấn đề nằm ở chuỗi hình tượng rời rạc hoặc hình ảnh thay thế tùy ý, sử dụng kiến trúc liên tưởng (`Kiến trúc liên tưởng` / `IMAGE-ROLE AUDITION`) thay vì ép vào AGENCY-BALANCE.
+Nếu bản lời đã viết biến ngoại cảnh thành danh sách, chuyển sang mục IMAGE / STATEMENT BALANCE trong [REFINE](lyric-refinement.md). Chỉ trở lại đây nếu ngay cả hạt mầm cũng không chứa quan hệ hoặc trường cảm xúc có thể phát triển.
 
 ### Giữ quy mô liên tưởng — personal gravity
 
