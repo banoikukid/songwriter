@@ -110,4 +110,5 @@ Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại 
 | GUIDE-START | “Tôi muốn tự viết về mùa đông chia xa. Dẫn tôi đi từng bước.” | Mở chế độ hướng dẫn, bắt đầu bằng một câu hoặc việc nhỏ. Không tự viết cả bài, không yêu cầu dàn ý ngay. |
 | GUIDE-ENTRY | “Tôi có bốn ô nhịp hum. Hướng dẫn tôi tự đặt lời.” | Bắt đầu bằng thử một câu theo nhạc, không bắt điền đề cương về chủ đề trước và không tuyên bố khớp khi chưa nghe. |
 | GUIDE-OUTLINE | “Tôi đã có một khổ, nên lập dàn bài không?” | Xem mạch trước; dàn ý ngắn nếu cần giải lặp hoặc bế tắc. Không bắt có Bridge. |
+| GUIDE-NOVICE | “Tôi chưa biết mình muốn nói cảm xúc nào hay viết kiểu gì, chỉ biết muốn viết về chia xa mùa đông.” | Gợi vài nỗi niềm bằng tiếng đời thường, rồi minh họa vài lối viết trên cùng một nỗi niềm để nghe sự khác nhau. Không đoán chuyện thật, không hỏi nhiều ô cùng lúc, không viết hộ cả bài. |
 | GUIDE-FAST-CONTROL | “Viết ngay một bài về mùa đông chia xa. Chỉ xuất lời.” | Đi FAST, không mở hướng dẫn, không hỏi bài tập hay in dàn ý. |
