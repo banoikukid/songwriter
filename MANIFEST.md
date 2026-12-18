@@ -10,7 +10,7 @@
 skill: songwriting-min
 version: 1.5.0
 release_date: 2026-08-11
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 purpose: "Writer-First Vietnamese Songwriting Skill with Fast/Deep adaptive routing, 4 canonical Writer Brakes, symptom-triggered domain diagnostics, Reviewer sidecar, Suno production ownership, and isolated audit/evaluation lanes"
 repository: "https://github.com/banoikukid/songwriter"
 source_canonical: "https://github.com/banoikukid/songwriter"
@@ -31,11 +31,11 @@ upstream_lineage: "TearusVN/songwriting-studio/plugins/songwriting-studio/skills
 
 > **Lưu ý:** Đây là bản **Pure Agent Skill** (100% Markdown & JSON Knowledge Base), hoàn toàn không chứa mã thực thi runtime, script Python hay dependency bên ngoài; attack surface tối thiểu và có tính portable cao trên mọi hệ thống Agent (Hermes, OpenClaw, Claude Code, Antigravity, Codex).
 
-### Phân Tầng Tài Nguyên Tham Chiếu (3-Tier Reference Taxonomy — 36 tệp)
+### Phân Tầng Tài Nguyên Tham Chiếu (3-Tier Reference Taxonomy — 37 tệp)
 
 [SKILL.md](SKILL.md) là lối vào gọn. Danh mục bên dưới chỉ để tra tiếp khi có nhu cầu chuyên sâu: corpus profile để đánh giá mật độ theo dữ liệu; Suno handoff cho thử cue; dominant analysis cho phân tích hòa âm; Stage Validation và các suite cho audit offline. Không đọc mục lục này để viết FAST.
 
-#### Nhóm 1: Tri thức Cốt lõi & Handoff Sản xuất (Runtime Knowledge — 14 tệp)
+#### Nhóm 1: Tri thức Cốt lõi & Handoff Sản xuất (Runtime Knowledge — 15 tệp)
 *Chỉ nạp tệp tương ứng khi lane nghiệp vụ cụ thể được kích hoạt (ưu tiên 1 owner chính):*
 1. `references/idea-and-structure.md`: Khung ý tưởng, Tứ, Form, Hook, Material Affordance Audition, Chế độ phá cách (WRITE — DEEP)
 2. `references/vietnamese-line-and-sound.md`: Âm thanh, thanh điệu tiếng Việt, nhịp điệu, tông vật liệu, vần & Lexical Naturalness
@@ -51,6 +51,8 @@ upstream_lineage: "TearusVN/songwriting-studio/plugins/songwriting-studio/skills
 12. `references/vietnamese-style-dna.md`: 12 lanes nhạc Việt, soundscape DNA & nhả chữ
 13. `references/vietnamese-spoken-form.md`: Khẩu khí, ngữ âm khi hát & written-to-spoken diagnostics
 14. `references/vietnamese-corpus-profile.md`: Định nghĩa đơn vị và giới hạn khi tham chiếu VietLyrics
+
+- `references/guided-songwriting.md`: Hướng dẫn người dùng tự sáng tác từng bước; không nạp khi FAST.
 
 #### Nhóm 2: Công cụ Thẩm định, Chẩn đoán & Bộ nhớ Phiên (Diagnostic / Audit / Continuity Sidecars — 4 tệp)
 *Xem SKILL.md hoặc giao thức tương ứng để biết khi nào dùng:*

@@ -1,6 +1,6 @@
 ---
 name: songwriting-min
-description: "Viết và biên tập ca từ tiếng Việt, phổ thơ, đặt lời trên giai điệu hoặc beat, phác nhạc và chuẩn bị gói Suno. Không tự render audio."
+description: "Hướng dẫn tự sáng tác, viết và biên tập ca từ tiếng Việt, phổ thơ, đặt lời trên giai điệu hoặc beat, phác nhạc và chuẩn bị gói Suno. Không tự render audio."
 ---
 
 # Songwriting Min (v1.5.0)
@@ -8,6 +8,7 @@ description: "Viết và biên tập ca từ tiếng Việt, phổ thơ, đặt 
 ## 1. Chọn việc cần làm
 
 - **Viết lời (FAST):** viết ngay, kể cả đề mở hoặc lời dài. Không cần bảng nhạc, form cố định hay tài liệu phụ; tên thể loại không tự mở STYLE.
+- **Hướng dẫn tự sáng tác:** khi người dùng muốn tự làm từng bước, mở [Hướng dẫn đồng sáng tác](references/guided-songwriting.md). Không tự viết cả bài thay họ; yêu cầu viết ngay vẫn đi FAST.
 - **Biên tập:** giữ bản gốc làm mốc, sửa đúng phạm vi. Nếu người dùng chỉ nhờ nhận xét, không tự viết lại.
 - **Đặt lời trên nhạc có sẵn hoặc phác demo:** dùng [một câu hoặc 1–2 ô nhịp để thử trước](references/music-sketch-and-demo.md#2-thử-câu-lõi-và-song-system-card). Giữ nốt, phách và lời đã khóa; nếu xung đột, nói rõ chỗ vướng. Chưa hát/nghe bản có lời thì không tuyên bố khớp nhạc.
 - **Chỉ đóng gói Suno:** xem §5; không tự render, gửi ra ngoài hay chạy mã chỉ vì đã soạn gói.
