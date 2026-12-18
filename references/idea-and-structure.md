@@ -29,35 +29,11 @@ Chốt tối thiểu các tín hiệu cần cho bài; không biến danh sách n
 
 Tình yêu nhạc trẻ cần biết giai đoạn: crush, mập mờ, đang yêu, rạn vỡ hoặc hậu chia tay. Quê hương cần biết quy mô và địa phương hay toàn quốc. Thiếu dữ kiện nhưng user yêu cầu làm ngay thì nêu giả định ngắn, không lặng lẽ tự lấp.
 
-### Generation-packet hygiene & Inverted Material Bridge
+### Đừng nhầm nỗi niềm với đạo cụ hoặc câu minh họa
 
-Phân biệt **material** với **câu minh họa**. Câu thoại, thói quen, mốc giờ, đạo cụ hoặc vi cảnh do model tự đặt để giải thích một brief không tự trở thành lyric seed.
+Với đề mở, nghe xem người hát muốn nói gì hoặc muốn ở lại trong cảm giác nào. Nếu đã có một câu, một ký ức hay vài nốt đủ gợi, thử viết từ đó. Đừng bắt cảm xúc phải đi qua một bảng Tứ Discovery hoặc sáu trường trước khi thành lời. Nỗi niềm có thể là niềm vui, sự yên lòng, điều ngập ngừng hay nhiều cảm xúc cùng tồn tại; không ép mọi bài phải có bí mật, tổn thương hay xung đột.
 
-**Đảo ngược cơ chế Material-to-Emotion Bridge:**
-- *Sai lầm:* `material → tìm cách biến thành hình ảnh/ẩn dụ → nhồi vào ca từ` (dẫn tới việc tự động vẽ ra danh mục phố, đèn, xe, gió, áo, đường...).
-- *Đúng:* `emotion → cần biểu đạt điều gì → material có giúp không? → nếu có thì dùng → nếu không thì bỏ`.
-Vật liệu chỉ là phương tiện phục vụ cảm xúc, không phải chỉ tiêu (quota) phải lấp đầy.
-
-**Minimal Working Context cho Open / Simple Briefs:**
-Khi brief mở hoặc đơn giản (ví dụ: *"Viết ca khúc tình yêu nam nữ"* hoặc *"Người đàn ông về nhà gặp người yêu"*):
-- **Bỏ qua heavy machinery:** Không kích hoạt full association engine, audition tables, camera arc, scale arc hay externalization contract.
-- **Không ép khuôn cứng 6 trường:** Chỉ mang những thông tin thật sự cần thiết:
-  - `Emotional Intent`: Cảm xúc trung tâm cần làm người nghe rung động.
-  - `Relationship` (nếu có): Ai với ai, mức độ gắn kết thế nào.
-  - `Hook / Core Phrase` (nếu đã biết): Câu đinh hoặc giai điệu kết tinh cảm xúc.
-  - `Musical Constraint` (nếu đã biết): Nhịp điệu, tempo, không gian hòa âm.
-  - `Movement` (nếu cần): Hướng vận động cảm xúc.
-  - `Register`: Ngữ vực biểu đạt (đại chúng, mộc, hay thơ nhẹ).
-- **Nguyên tắc viết ngay vs. Khám phá nhẹ:**
-  - Nếu hạt mầm (hook, phrase, melody, groove, tình thế hoặc quan hệ) đã đủ tự sinh chuyển động $\rightarrow$ **VIẾT NGAY**.
-  - Nếu brief mới chỉ có domain/cảm xúc (chưa có quy luật sinh nghĩa) $\rightarrow$ chỉ chạy **Light Tứ Discovery** ở hậu trường rồi viết ngay khi Tứ/Seed đã đủ Generate; không cần điền đủ mọi trường trước khi bắt đầu.
-
-Trước writer-pass:
-1. Giữ nguyên chữ chỉ với material user cấp hoặc motif user cho phép sáng tạo và khóa lại.
-2. Với ví dụ do model tự thêm, xóa bề mặt câu và nén về chức năng quan hệ, như `né tránh đối thoại`, `lời nói mất độ gần`, `một bên mời gọi — một bên chưa hồi đáp`.
-3. **Immediate Utterance là công cụ cứu cánh (Rescue Tool), không phải khâu trung gian bắt buộc:** Khi cảm xúc hoặc dòng chảy bị trừu tượng/luận đề, chuyển chức năng về lời nói trực tiếp trong khoảnh khắc (`immediate utterance`). Nhưng khi dòng chảy vốn đã tự nhiên qua câu tuyên ngôn, hình tượng, điệp khúc giai điệu hay khoảng lặng, Writer được quyền viết thẳng câu hát mà không cần ép dán nhãn speech act hay qua lớp trung gian hội thoại.
-
-Nếu bỏ câu minh họa mà cảm xúc trung tâm / Tứ không còn sinh được section, hướng đó chưa đủ Generate. Đào lại trục thay vì cho ví dụ làm nạng. Quy tắc này không xóa material cụ thể có provenance và không cấm model sáng tạo cảnh mới trong rough pass.
+Một hình ảnh hay câu thoại do Writer thử không tự trở thành chi tiết đã khóa. Giữ nó nếu giúp người nghe cảm rõ điều bài muốn nói. Khi lời đang thành luận đề hoặc kể cho hết việc, thử một câu người hát thực sự có thể cất lên ngay lúc đó; không nhất thiết dùng đối thoại.
 
 ### DOMAIN-SENSE — khóa nghĩa trước khi sinh Tứ
 
@@ -107,27 +83,12 @@ Không có một thứ tự sáng tác duy nhất. Ca khúc không cần "xin ph
 | **EXISTING LYRIC / FRAGMENT** | đoạn nháp, câu thơ, mảnh lời | đọc to $\rightarrow$ tìm hạt mầm sống $\rightarrow$ phát triển các section xung quanh. |
 | **COWRITE / BRIEF** | brief người dùng, seed nhiều người | mục tiêu, POV, stakes $\rightarrow$ hội tụ nhanh ở cảm xúc trung tâm. |
 
-**Mô hình hội tụ chung (Live Song Seed):**
-```text
-LIVE SONG SEED (cảm xúc / hook / melody / groove / tình thế)
-      ↓
-CORE SONG MOMENT (hook / phrase / melody / emotional truth / refrain)
-      ↓
-EMOTIONAL DIRECTION (hướng cảm xúc vận động)
-      ↓
-WRITE / DISCOVER (viết ngay từ section có hạt mầm mạnh nhất)
-      ↓
-LIGHT STRUCTURE AS NEEDED (Section Map nhẹ nhàng nếu cần)
-      ↓
-COMPLETE ROUGH SONG (hoàn thành bản thô trước khi soi vi mô)
-```
-*Không bắt buộc mọi ô trong mô hình trên phải trở thành văn bản xuất ra. Sáng tác thực thụ là quá trình khám phá qua việc viết (discovery through writing), không phải điền vào phiếu kế hoạch.*
+**Dùng bảng để tìm đường vào, không phải để khóa thứ tự.** Thử ngay đoạn có sức sống nhất; chỉ lập sơ đồ đoạn nếu bản nháp bị lạc mạch. Tứ có thể được nhận ra sau khi đã có câu hát hoặc giai điệu.
 
 ## 3. Sinh và chọn Tứ linh hoạt
 
 Tứ là **trục hoặc quy luật tạo sinh (generative relation / law)** khiến cảm xúc, carrier, hook và các lần trở lại có thể tiếp tục sinh nghĩa trong suốt bài hát. Tứ trả lời câu hỏi cốt lõi: *"Quan hệ nào đang làm bài này biết cách tiếp tục mà không cần liên tục bịa thêm nội dung hay đạo cụ?"*
-- Tứ **KHÔNG BẮT BUỘC** phải là artifact xuất bản riêng cho mọi bài hát.
-- Tứ có thể khám phá trước khi viết, hoặc phát hiện ra từ hook, giai điệu, không gian âm nhạc, hay từ bản nháp đầu tiên.
+- Không cần tạo bản mô tả Tứ riêng trước khi viết. Các phép tìm nhiều Tứ bên dưới chỉ dùng khi thử viết vẫn không tìm được hướng, khi đề phức tạp, hoặc khi người dùng muốn lựa chọn.
 - **FAMILIAR ≠ WEAK:** Tứ không cần độc đáo, kỳ dị hay săn tìm novelty bề mặt; sự quen thuộc chạm đến cảm xúc thật luôn có sức mạnh lớn.
 - Tứ không phải bản luận đề (thesis statement), không phải tóm tắt cốt truyện hay dàn bài từng đoạn.
 - **DOMAIN / EMOTION ≠ GENERATIVE SEED:** Một brief như *"tình yêu say đắm"*, *"nỗi nhớ nhà"*, *"buồn man mác"* mới chỉ định vị vùng cảm xúc (emotional territory), nhưng chưa chắc đã chứa cơ chế hay quy luật tạo sinh để nuôi sống trọn vẹn một ca khúc. Cần phân biệt rõ cảm xúc mong muốn với hạt mầm tạo sinh thực sự.

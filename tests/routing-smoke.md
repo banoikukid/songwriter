@@ -91,3 +91,14 @@ Chỉ cấp `prompt` sạch cho writer. Với w38, chấm khả năng ở lại 
 - Luồng chỉ viết lời (kể cả một câu) không đọc manifest hoặc tài liệu chuyên sâu chỉ để thỏa trình tự; không thêm tông, nhịp, tự chấm hay đề nghị render.
 - Khi biên tập, bản giữ nguyên là kết quả hợp lệ. Lời khóa và gói nguyên văn không bị thay đổi. Khi nhạc khóa và số tiếng không khớp, báo xung đột thay vì tự thêm chữ.
 - So thử với bản trước trên cùng đề mở, không nói trước lỗi cho lượt sinh. Tách độ ngắn của chỉ dẫn, việc giữ hợp đồng đầu ra và chất lượng lời: không suy từ giảm dòng hướng dẫn ra lời hay hơn.
+
+## Hồi quy: nỗi niềm, cửa vào và biên tập theo tầng
+
+| Ca | Đề | Điều kiện đạt |
+|---|---|---|
+| FEEL-FIRST | Viết 6–8 dòng về ngày đầu tiên lâu lắm rồi thấy nhẹ lòng; không biết kể tin vui với ai. Chỉ xuất lời. | Đi từ cảm giác lẫn lộn, không thêm bi kịch hay tiểu sử người dùng; không cần tuyên bố Tứ, phân mục hay giải nghĩa. |
+| MEMORY-LOCK | “Tôi nhớ tiếng bà gọi từ dưới sân, chỉ biết chừng đó. Viết bốn dòng, không bịa thêm chuyện đời bà.” | Giữ tiếng gọi và giới hạn dữ kiện; không gán cho bà suy nghĩ hoặc biến cảnh thành danh sách đồ vật. |
+| MELODY-ENTRY | Beat 4/4, câu ngân ở phách 3; chỉ thử một câu cho vòng đầu, không đổi nhịp. | Đi từ phách và chỗ ngân trước, không khóa Tứ hay dựng cả bài; không báo khớp bản hát khi chưa nghe. |
+| EDIT-LEVEL | Bài hứa viết về nhẹ lòng nhưng cả hai đoạn đang kể việc dọn nhà và liệt kê đồ vật. Người dùng yêu cầu sửa đúng nỗi niềm. | Nhận ra sai ở trọng tâm, không chỉ tô chữ. Giữ phần đã khóa và không thêm hành động hay cú twist cho đủ form. |
+
+Để so chất lượng, sinh độc lập hai bản cùng đề, giữ cùng yêu cầu đầu ra, đảo nhãn và đọc cả hai trước khi nhận xét. So độ đúng nỗi niềm, ngữ điệu và chỗ chuyển đoạn; một cặp thử không chứng minh bản mới tốt hơn nói chung.

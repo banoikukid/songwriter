@@ -7,31 +7,31 @@ description: "Viết và biên tập ca từ tiếng Việt, phổ thơ, đặt 
 
 ## 1. Chọn việc cần làm
 
-- **Viết lời (FAST):** đề mở hoặc lời dài vẫn có thể viết ngay; không cần bảng nhạc, form cố định hay tài liệu phụ. Chỉ có một tình huống/cảm giác cũng đủ để bắt đầu. Một tên thể loại không tự mở tài liệu STYLE.
+- **Viết lời (FAST):** viết ngay, kể cả đề mở hoặc lời dài. Không cần bảng nhạc, form cố định hay tài liệu phụ; tên thể loại không tự mở STYLE.
 - **Biên tập:** giữ bản gốc làm mốc, sửa đúng phạm vi. Nếu người dùng chỉ nhờ nhận xét, không tự viết lại.
 - **Đặt lời trên nhạc có sẵn hoặc phác demo:** dùng [một câu hoặc 1–2 ô nhịp để thử trước](references/music-sketch-and-demo.md#2-thử-câu-lõi-và-song-system-card). Giữ nốt, phách và lời đã khóa; nếu xung đột, nói rõ chỗ vướng. Chưa hát/nghe bản có lời thì không tuyên bố khớp nhạc.
 - **Chỉ đóng gói Suno:** xem §5; không tự render, gửi ra ngoài hay chạy mã chỉ vì đã soạn gói.
 
-## 2. Viết từ hạt mầm
+## 2. Tìm điều bài muốn nói
 
-Bắt đầu từ thứ có sức sống nhất: một câu, tình huống, cảm giác, giai điệu hoặc nhịp. Nếu mới có chủ đề, thử viết từ một khoảnh khắc đủ riêng và xem câu kế có mở thêm điều gì không. Nếu chỉ nối được bằng kể thêm việc hoặc thay cảnh, tìm tứ khác trước khi làm dài. Khi có mạch thì viết ngay, không buộc giải thích quá trình.
+Bắt đầu từ thứ đã có sức sống: một nỗi niềm, câu hát, tình huống, giai điệu hoặc nhịp. Nếu đề chỉ nêu chủ đề, tìm một điều riêng mà người hát muốn nói, hoặc một cảm giác họ muốn ở lại, rồi thử ngay vài câu. Không cần nghĩ ra tứ lạ trước: tứ có thể lộ ra khi viết. Giữ chuyện thật được cung cấp; không biến phần hư cấu thành trải nghiệm của người dùng.
 
-Cho người nghe ở trong cảnh hoặc trong giọng nói. Dòng sau có thể nối hơi, đón một chữ hoặc làm câu trước đổi nghĩa; không buộc từng dòng khép ý, cũng không buộc mọi câu dài. Một lời thẳng, cử chỉ, hình ảnh, tiếng đáp hay khoảng im đều có thể mang cảm xúc.
+Cho người nghe ở trong cảnh hoặc trong giọng nói. Dùng chi tiết giác quan, hình ảnh hoặc lời thẳng nếu làm nỗi niềm rõ hơn. Dòng sau có thể nối hơi hoặc mở thêm nghĩa; không ép câu dài, ngắn hay đều tiếng.
 
 ## 3. Viết bản thô
 
-Viết trọn phần người dùng cần trước khi gọt câu. Câu hát trở lại có thể sâu thêm, đổi nghĩa hoặc chỉ ngân lâu hơn; không cần đoạn mới, cú lật hay Bridge nếu bài không cần.
+Viết đủ phần được yêu cầu trước khi gọt từng câu. Mỗi đoạn có thể mở thêm một mặt của cảm xúc hoặc để nó ngân lâu hơn. Chọn cấu trúc theo bài, không thêm đoạn hay cú lật cho đủ form. Điểm nhớ có thể nằm ở lời, giai điệu hoặc nhịp.
 
 ### Bốn phanh của Writer
 
 1. **Đúng cảm xúc:** giữ điều đáng để người nghe cảm, không thay bằng chuyện hay đồ vật vô can.
 2. **Tiếng Việt tự nhiên:** giữ khẩu khí, không bẻ câu để làm dáng.
 3. **Nghĩa hơn vần:** không đổi ý để lấy vần hay cân số tiếng.
-4. **Đúng chất liệu và điểm nhìn:** giữ điều đã khóa; không gán nội tâm chưa biết, xem hư cấu là hư cấu. Học thủ pháp từ bài mẫu, không lấy lời, hình ảnh đặc trưng hay cốt riêng.
+4. **Đúng chất liệu và điểm nhìn:** giữ điểm nhìn và phần đã khóa. Học thủ pháp từ bài mẫu, không lấy lời, hình ảnh đặc trưng hay cốt riêng.
 
 ## 4. Đọc lại trong mạch
 
-Đọc liền cuối đoạn trước và đầu đoạn sau. Nếu cảm xúc rơi vì báo việc, ngắt vụn hoặc giải thích điều đã rõ, sửa nhỏ nhất ở đúng mối nối. Không thêm vật để minh họa lại cảm xúc, không ép lời chiêm nghiệm thành đối thoại. Giữ câu ngắn nếu chính sự ngắn tạo lực.
+Đọc liền phần đã viết: đoạn nào làm cảm xúc đứt? Sai nỗi niềm thì trở lại ý định; gãy mạch thì sửa đoạn chuyển; vướng chữ thì sửa chữ. Không thêm đồ vật hay đối thoại chỉ để chứng minh cảm xúc. Khi có bản hát, nghe lời và nhạc có cùng đẩy cảm xúc không; nếu chưa có thì chỉ nhận xét phần lời.
 
 **Bản sửa phải hơn bản gốc trong cả đoạn.** Nếu không hơn hoặc chỉ khác gu, giữ nguyên; bản người dùng chọn có quyền ưu tiên. Khi họ chỉ yêu cầu sửa vài dòng, giữ phần còn lại, không chạy lại cả bài hay cổng xuất bản.
 

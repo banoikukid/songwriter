@@ -11,7 +11,7 @@
 
 ## 1. Nguyên tắc kích hoạt (Activation Gate)
 
-- **Khi nào mở:** Chỉ kích hoạt khi đã có bản nháp thô hoàn chỉnh (`rough lyric`), ngữ nghĩa trung tâm (`central meaning`) và Tứ đã ổn định, nhưng phát hiện ca từ còn mang tính báo cáo, giải thích hoặc giống văn xuôi xuống dòng.
+- **Khi nào mở:** Có đoạn hoặc bản nháp đã đúng nỗi niềm, nhưng còn nghe như báo cáo, giải thích hay văn xuôi xuống dòng. Không đợi chốt Tứ hoặc xong cả bài nếu chỉ cần biên tập một đoạn. Nếu bản nháp đang nói sai điều người hát cần nói, trở lại ý định; đừng chữa bằng đổi chữ.
 - **Không làm gì:**
   - Không viết lại Tứ, POV, concept hay form của bài;
   - Không thêm drama hay kịch tính hóa giả tạo;
@@ -22,21 +22,9 @@
 
 ---
 
-## 2. Ba trụ cột tinh lọc (The Three Pillars)
+## 2. Chọn đúng chỗ để sửa
 
-```
-                       LYRIC REFINEMENT
-                              │
-     ┌────────────────────────┼────────────────────────┐
-     ▼                        ▼                        ▼
-[1] LYRIC CRAFT       [2] LANGUAGE REALIZATION  [3] SONIC REALIZATION
-├── Rough → Lyric     ├── Conversational ≠ Flat ├── Line Landing
-├── Compression       ├── Freshness             ├── Sonic Craft
-├── Lyric Carrying    ├── Romantic vs Household └── Mouth-Feel Spot Check
-└── Pop Compression   └── Emotional Precision
-```
-
----
+Dùng các mục bên dưới như bộ tra theo triệu chứng, không chạy cả ba nhóm. Câu vốn có lực thì giữ, kể cả khi không có hình ảnh hay vần.
 
 ## 3. Trụ cột 1: LYRIC CRAFT (Kỹ nghệ câu lời)
 
